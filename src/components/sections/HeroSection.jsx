@@ -56,7 +56,7 @@ export function HeroSection({ onJumpToContact, onJumpToCalculator }) {
     <>
       <section
         id="home"
-        className="relative min-h-[100dvh] sm:min-h-[680px] sm:h-screen sm:max-h-[920px] w-full flex flex-col justify-between pt-20 sm:pt-24 pb-5 sm:pb-7 overflow-hidden bg-[#1b3654]"
+        className="relative min-h-[100svh] sm:min-h-[680px] sm:h-screen sm:max-h-[920px] w-full flex flex-col justify-between pt-[72px] sm:pt-24 pb-5 sm:pb-7 overflow-hidden bg-[#1b3654]"
       >
         {/* Full-Bleed Architectural Solar Background Carousel */}
         <AnimatePresence mode="sync">
@@ -71,7 +71,7 @@ export function HeroSection({ onJumpToContact, onJumpToCalculator }) {
             <img
               src={currentSlide.bgImage}
               alt={currentSlide.bgAlt}
-              className="w-full h-full object-cover object-[70%_center] sm:object-center"
+              className="w-full h-full object-cover object-[72%_bottom] sm:object-center"
             />
             {/* Balanced Sky + Text Readability Scrim */}
             <div
@@ -85,9 +85,9 @@ export function HeroSection({ onJumpToContact, onJumpToCalculator }) {
           </motion.div>
         </AnimatePresence>
 
-        {/* Center-Left Editorial Typography (Responsive without Horizontal Overflow) */}
-        <div className="relative z-10 w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14 my-auto py-4 sm:py-5">
-          <div className="w-full max-w-full sm:max-w-3xl min-w-0 space-y-3.5 sm:space-y-4">
+        {/* Center-Left Editorial Typography (Positioned cleanly in clear upper sky on mobile) */}
+        <div className="relative z-10 w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14 mt-2 mb-auto sm:my-auto py-1 sm:py-5">
+          <div className="w-full max-w-full sm:max-w-3xl min-w-0 space-y-2.5 sm:space-y-4">
             <motion.div
               initial={shouldReduceMotion ? {} : { opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
@@ -109,7 +109,7 @@ export function HeroSection({ onJumpToContact, onJumpToCalculator }) {
                 transition={{ duration: 0.3 }}
                 className="space-y-2.5 sm:space-y-3"
               >
-                <h1 className="font-display text-[2rem] leading-[1.1] sm:text-5xl lg:text-[3.35rem] xl:text-[3.9rem] font-semibold tracking-tight text-white drop-shadow-[0_4px_24px_rgba(7,20,38,0.45)] break-words">
+                <h1 className="font-display text-[1.85rem] leading-[1.08] sm:text-5xl lg:text-[3.35rem] xl:text-[3.9rem] font-semibold tracking-tight text-white drop-shadow-[0_4px_24px_rgba(7,20,38,0.45)] break-words">
                   {currentSlide.title}
                   <br />
                   {currentSlide.titleLine2}

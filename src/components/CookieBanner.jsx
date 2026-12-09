@@ -11,18 +11,14 @@ export function CookieBanner() {
       const consent = localStorage.getItem('sundawn-cookie-consent');
       if (!consent) {
         const show = () => setOpen(true);
-        const timer = setTimeout(show, 6000);
         const onScroll = () => {
-          if (window.scrollY > 140) {
+          if (window.scrollY > 180) {
             show();
             window.removeEventListener('scroll', onScroll);
           }
         };
         window.addEventListener('scroll', onScroll, { passive: true });
-        return () => {
-          clearTimeout(timer);
-          window.removeEventListener('scroll', onScroll);
-        };
+        return () => window.removeEventListener('scroll', onScroll);
       }
     } catch {
       // ignore
