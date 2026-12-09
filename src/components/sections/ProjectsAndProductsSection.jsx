@@ -42,7 +42,7 @@ export function ProjectsAndProductsSection({ onEnquireProduct, onEnquireProject 
       {/* Real Rooftop Installations Section */}
       <section
         id="projects"
-        className="relative py-20 lg:py-24 bg-[#bcc8be] solar-glow-light overflow-hidden transition-colors"
+        className="relative py-20 lg:py-24 bg-[#dbe7f4] solar-glow-light overflow-hidden transition-colors"
       >
         <div className="w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14">
           <SectionHeader
@@ -63,7 +63,7 @@ export function ProjectsAndProductsSection({ onEnquireProduct, onEnquireProject 
                 whileHover={{ y: -4 }}
                 transition={{ type: 'spring', stiffness: 240, damping: 24, delay: idx * 0.04 }}
                 onClick={() => setLightboxIndex(idx)}
-                className="group cursor-pointer rounded-3xl overflow-hidden bg-[#dde5de] border border-[#96a99a] hover:bg-[#c3dcc9] hover:border-[#2e7d5b] shadow-sm hover:shadow-xl transition-all"
+                className="group cursor-pointer rounded-3xl overflow-hidden bg-[#f3f7fc] border border-[#b6cbe2] hover:bg-[#e1eefb] hover:border-[#1078e8] shadow-sm hover:shadow-xl transition-all"
               >
                 <div className="relative h-60 overflow-hidden">
                   <img
@@ -72,15 +72,15 @@ export function ProjectsAndProductsSection({ onEnquireProduct, onEnquireProject 
                     loading="lazy"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#0b1015]/80 via-transparent to-transparent" />
-                  <div className="absolute inset-0 bg-[#0b1015]/35 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                    <span className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-[#f4f6f4] text-[#141f18] font-semibold text-xs shadow-md">
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#0b1b2e]/85 via-transparent to-transparent" />
+                  <div className="absolute inset-0 bg-[#0b1b2e]/35 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                    <span className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white text-[#0f1f33] font-semibold text-xs shadow-md">
                       <Eye className="w-3.5 h-3.5" />
                       View Full Photo
                     </span>
                   </div>
                   <div className="absolute bottom-3.5 left-4 right-4 text-white">
-                    <p className="text-[11px] text-[#86e3b7] font-medium flex items-center gap-1">
+                    <p className="text-[11px] text-[#93c5fd] font-medium flex items-center gap-1">
                       <MapPin className="w-3 h-3" />
                       {project.location} • {project.category}
                     </p>
@@ -88,7 +88,7 @@ export function ProjectsAndProductsSection({ onEnquireProduct, onEnquireProject 
                   </div>
                 </div>
                 <div className="p-4">
-                  <p className="text-xs text-[#2c3b32] leading-relaxed">
+                  <p className="text-xs text-[#374c63] leading-relaxed">
                     {project.summary}
                   </p>
                 </div>
@@ -101,7 +101,7 @@ export function ProjectsAndProductsSection({ onEnquireProduct, onEnquireProject 
             <button
               type="button"
               onClick={() => setShowAllPhotos((v) => !v)}
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs font-semibold bg-[#dde5de] border border-[#96a99a] text-[#141f18] hover:bg-[#c3dcc9] hover:border-[#2e7d5b] transition-all cursor-pointer"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs font-semibold bg-[#f3f7fc] border border-[#b6cbe2] text-[#0f1f33] hover:bg-[#e1eefb] hover:border-[#1078e8] transition-all cursor-pointer"
             >
               <span>
                 {showAllPhotos
@@ -123,12 +123,12 @@ export function ProjectsAndProductsSection({ onEnquireProduct, onEnquireProject 
                 transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
                 className="overflow-hidden"
               >
-                <div className="mt-10 pt-8 border-t border-[#96a99a]">
+                <div className="mt-10 pt-8 border-t border-[#b6cbe2]">
                   <div className="flex items-center justify-between gap-2 mb-5">
-                    <h3 className="font-display text-lg sm:text-xl font-bold text-[#141f18]">
+                    <h3 className="font-display text-lg sm:text-xl font-bold text-[#0f1f33]">
                       More On-Site Installation Photos
                     </h3>
-                    <span className="text-xs font-medium text-[#2c3b32]">
+                    <span className="text-xs font-medium text-[#374c63]">
                       Click any photo to enlarge
                     </span>
                   </div>
@@ -143,7 +143,7 @@ export function ProjectsAndProductsSection({ onEnquireProduct, onEnquireProject 
                         whileHover={{ y: -3 }}
                         transition={{ duration: 0.25, delay: idx * 0.02 }}
                         onClick={() => setLightboxIndex(PROJECTS_SHOWCASE.length + idx)}
-                        className="group relative rounded-2xl overflow-hidden bg-[#dde5de] border border-[#96a99a] hover:border-[#2e7d5b] text-left cursor-pointer shadow-sm"
+                        className="group relative rounded-2xl overflow-hidden bg-[#f3f7fc] border border-[#b6cbe2] hover:border-[#1078e8] text-left cursor-pointer shadow-sm"
                       >
                         <div className="relative h-44 sm:h-52 overflow-hidden">
                           <img
@@ -172,7 +172,7 @@ export function ProjectsAndProductsSection({ onEnquireProduct, onEnquireProject 
       {/* Minimal Tabbed Products & Technology Explorer */}
       <section
         id="products"
-        className="relative py-20 lg:py-24 bg-[#b0beb3] overflow-hidden transition-colors"
+        className="relative py-20 lg:py-24 bg-[#cedceb] overflow-hidden transition-colors"
       >
         <div className="w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14">
           <SectionHeader
@@ -191,8 +191,8 @@ export function ProjectsAndProductsSection({ onEnquireProduct, onEnquireProject 
                   onClick={() => setActiveProductIndex(idx)}
                   className={`px-4 py-2 rounded-full text-xs font-semibold transition-all cursor-pointer border ${
                     active
-                      ? 'bg-[#1c4d38] text-white border-transparent'
-                      : 'bg-[#dde5de] text-[#2c3b32] border-[#96a99a] hover:bg-[#c3dcc9] hover:border-[#2e7d5b]'
+                      ? 'bg-[#1078e8] text-white border-transparent'
+                      : 'bg-[#f3f7fc] text-[#374c63] border-[#b6cbe2] hover:bg-[#e1eefb] hover:border-[#1078e8]'
                   }`}
                 >
                   {prod.title.split('(')[0].trim()}
@@ -208,7 +208,7 @@ export function ProjectsAndProductsSection({ onEnquireProduct, onEnquireProject 
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -12 }}
               transition={{ duration: 0.22 }}
-              className="grid lg:grid-cols-12 gap-6 items-center p-5 sm:p-8 rounded-3xl bg-[#dde5de] border border-[#96a99a] hover:bg-[#cbe0d0] hover:border-[#2e7d5b] shadow-sm transition-colors"
+              className="grid lg:grid-cols-12 gap-6 items-center p-5 sm:p-8 rounded-3xl bg-[#f3f7fc] border border-[#b6cbe2] hover:bg-[#e9f2fc] hover:border-[#1078e8] shadow-sm transition-colors"
             >
               <div className="lg:col-span-5 h-60 sm:h-72 rounded-2xl overflow-hidden">
                 <img
@@ -220,22 +220,22 @@ export function ProjectsAndProductsSection({ onEnquireProduct, onEnquireProject 
 
               <div className="lg:col-span-7 space-y-5">
                 <div>
-                  <span className="text-[11px] font-semibold uppercase tracking-widest text-[#184431]">
+                  <span className="text-[11px] font-semibold uppercase tracking-widest text-[#1078e8]">
                     {currentProduct.tag}
                   </span>
-                  <h3 className="font-display text-2xl sm:text-3xl font-bold text-[#141f18] mt-1">
+                  <h3 className="font-display text-2xl sm:text-3xl font-bold text-[#0f1f33] mt-1">
                     {currentProduct.title}
                   </h3>
-                  <p className="mt-2 text-sm sm:text-base text-[#2c3b32] leading-relaxed">
+                  <p className="mt-2 text-sm sm:text-base text-[#374c63] leading-relaxed">
                     {currentProduct.description}
                   </p>
                 </div>
 
-                <div className="grid sm:grid-cols-3 gap-3 pt-2 border-t border-[#b4c2b7]">
+                <div className="grid sm:grid-cols-3 gap-3 pt-2 border-t border-[#d0e0f0]">
                   {currentProduct.specs.map((sp) => (
-                    <div key={sp.label} className="p-3 rounded-xl bg-[#ced8d0]">
-                      <p className="text-[11px] text-[#2c3b32]">{sp.label}</p>
-                      <p className="text-xs sm:text-sm font-bold text-[#141f18] mt-0.5">
+                    <div key={sp.label} className="p-3 rounded-xl bg-[#e4edf8]">
+                      <p className="text-[11px] text-[#374c63]">{sp.label}</p>
+                      <p className="text-xs sm:text-sm font-bold text-[#0f1f33] mt-0.5">
                         {sp.value}
                       </p>
                     </div>
@@ -244,7 +244,7 @@ export function ProjectsAndProductsSection({ onEnquireProduct, onEnquireProject 
 
                 <button
                   onClick={() => onEnquireProduct(currentProduct.title)}
-                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs font-semibold bg-[#1c4d38] text-white hover:opacity-95 transition-opacity cursor-pointer"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs font-semibold bg-[#1078e8] hover:bg-[#0b5ec2] text-white transition-colors cursor-pointer"
                 >
                   <span>Request Specifications &amp; Quote</span>
                   <ArrowRight className="w-3.5 h-3.5" />
@@ -271,21 +271,21 @@ export function ProjectsAndProductsSection({ onEnquireProduct, onEnquireProject 
               exit={{ opacity: 0, scale: 0.94, y: 16 }}
               transition={{ type: 'spring', stiffness: 280, damping: 24 }}
               onClick={(e) => e.stopPropagation()}
-              className="relative w-full max-w-3xl rounded-3xl overflow-hidden bg-[#dde5de] border border-[#96a99a] shadow-2xl"
+              className="relative w-full max-w-3xl rounded-3xl overflow-hidden bg-[#f3f7fc] border border-[#b6cbe2] shadow-2xl"
             >
-              <div className="flex items-center justify-between px-6 py-4 border-b border-[#b4c2b7]">
+              <div className="flex items-center justify-between px-6 py-4 border-b border-[#d0e0f0]">
                 <div>
-                  <span className="text-[11px] font-semibold uppercase tracking-wider text-[#184431]">
+                  <span className="text-[11px] font-semibold uppercase tracking-wider text-[#1078e8]">
                     {activePhoto.category} • {activePhoto.location}
                   </span>
-                  <h3 className="font-display text-lg sm:text-xl font-bold text-[#141f18]">
+                  <h3 className="font-display text-lg sm:text-xl font-bold text-[#0f1f33]">
                     {activePhoto.title}
                   </h3>
                 </div>
                 <button
                   onClick={() => setLightboxIndex(null)}
                   aria-label="Close installation photo"
-                  className="w-9 h-9 rounded-full bg-[#c9d6cc] flex items-center justify-center text-[#141f18] cursor-pointer"
+                  className="w-9 h-9 rounded-full bg-[#e4edf8] flex items-center justify-center text-[#0f1f33] cursor-pointer"
                 >
                   <X className="w-4 h-4" />
                 </button>
@@ -314,7 +314,7 @@ export function ProjectsAndProductsSection({ onEnquireProduct, onEnquireProject 
               </div>
 
               <div className="p-5 flex flex-wrap items-center justify-between gap-3">
-                <p className="text-xs sm:text-sm text-[#435248] dark:text-[#b4c0cc]">
+                <p className="text-xs sm:text-sm text-[#374c63]">
                   {activePhoto.caption}
                 </p>
                 {onEnquireProject && (
@@ -324,7 +324,7 @@ export function ProjectsAndProductsSection({ onEnquireProduct, onEnquireProject 
                       setLightboxIndex(null);
                       onEnquireProject(p);
                     }}
-                    className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs font-semibold bg-[#1c4d38] dark:bg-[#e2a84b] text-white dark:text-[#0b1015] cursor-pointer"
+                    className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs font-semibold bg-[#1078e8] text-white cursor-pointer"
                   >
                     <span>Request Similar Setup</span>
                     <ArrowRight className="w-3.5 h-3.5" />

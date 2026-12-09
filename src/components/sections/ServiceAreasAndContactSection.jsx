@@ -114,7 +114,7 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
       {/* Single Branch Location & Interactive Map: Trimurti Nagar, Nagpur */}
       <section
         id="service-areas"
-        className="relative py-20 lg:py-24 bg-[#bcc8be] overflow-hidden transition-colors"
+        className="relative py-20 lg:py-24 bg-[#dbe7f4] overflow-hidden transition-colors"
       >
         <div className="w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14">
           <SectionHeader
@@ -125,34 +125,34 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
           />
 
           <div className="grid lg:grid-cols-12 gap-6 items-stretch">
-            <div className="lg:col-span-5 flex flex-col justify-between p-6 sm:p-8 rounded-3xl bg-[#dde5de] border border-[#96a99a] hover:bg-[#c3dcc9] hover:border-[#2e7d5b] transition-all">
+            <div className="lg:col-span-5 flex flex-col justify-between p-6 sm:p-8 rounded-3xl bg-[#f3f7fc] border border-[#b6cbe2] hover:bg-[#e1eefb] hover:border-[#1078e8] transition-all">
               <div className="space-y-4">
-                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-semibold uppercase tracking-wider bg-[#1c4d38] text-white">
+                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-semibold uppercase tracking-wider bg-[#1078e8] text-white">
                   <MapPin className="w-3.5 h-3.5" />
                   {officeArea.badge}
                 </span>
 
-                <h3 className="font-display text-2xl font-bold text-[#141f18]">
+                <h3 className="font-display text-2xl font-bold text-[#0f1f33]">
                   {officeArea.name}
                 </h3>
 
-                <p className="text-sm text-[#2c3b32] leading-relaxed">
+                <p className="text-sm text-[#374c63] leading-relaxed">
                   {officeArea.coverage}
                 </p>
 
-                <div className="pt-3 border-t border-[#b4c2b7] space-y-2.5 text-sm">
-                  <div className="flex items-start gap-2.5 text-[#141f18]">
-                    <UserCheck className="w-4 h-4 text-[#184431] shrink-0 mt-1" />
+                <div className="pt-3 border-t border-[#d0e0f0] space-y-2.5 text-sm">
+                  <div className="flex items-start gap-2.5 text-[#0f1f33]">
+                    <UserCheck className="w-4 h-4 text-[#1078e8] shrink-0 mt-1" />
                     <span>
                       <strong>{COMPANY_INFO.director}</strong> ({COMPANY_INFO.directorRole})
                     </span>
                   </div>
-                  <div className="flex items-start gap-2.5 text-[#141f18]">
-                    <Clock className="w-4 h-4 text-[#184431] shrink-0 mt-1" />
+                  <div className="flex items-start gap-2.5 text-[#0f1f33]">
+                    <Clock className="w-4 h-4 text-[#1078e8] shrink-0 mt-1" />
                     <span>{COMPANY_INFO.hours} • {officeArea.responseTime}</span>
                   </div>
-                  <div className="flex items-start gap-2.5 text-[#141f18]">
-                    <PhoneCall className="w-4 h-4 text-[#184431] shrink-0 mt-1" />
+                  <div className="flex items-start gap-2.5 text-[#0f1f33]">
+                    <PhoneCall className="w-4 h-4 text-[#1078e8] shrink-0 mt-1" />
                     <a href={COMPANY_INFO.phoneHref} className="font-semibold hover:underline">
                       {COMPANY_INFO.phoneDisplay} ({COMPANY_INFO.phoneRaw})
                     </a>
@@ -160,14 +160,14 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
                 </div>
               </div>
 
-              <div className="pt-6 mt-6 border-t border-[#b4c2b7] flex flex-wrap gap-3">
+              <div className="pt-6 mt-6 border-t border-[#d0e0f0] flex flex-wrap gap-3">
                 <button
                   type="button"
                   onClick={() => {
                     setForm((prev) => ({ ...prev, city: 'Trimurti Nagar, Nagpur' }));
                     document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
                   }}
-                  className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full text-xs font-semibold bg-[#1c4d38] text-white hover:opacity-95 cursor-pointer"
+                  className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full text-xs font-semibold bg-[#1078e8] hover:bg-[#0b5ec2] text-white transition-colors cursor-pointer"
                 >
                   <span>Book Site Survey</span>
                   <ArrowRight className="w-3.5 h-3.5" />
@@ -176,7 +176,7 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
                   href={`https://www.google.com/maps/search/?api=1&query=${OFFICE_MAP_QUERY}`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full text-xs font-semibold border border-[#96a99a] text-[#141f18] hover:bg-black/5"
+                  className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full text-xs font-semibold border border-[#b6cbe2] text-[#0f1f33] hover:bg-[#e1eefb]"
                 >
                   <span>Directions</span>
                   <ExternalLink className="w-3.5 h-3.5" />
@@ -184,24 +184,24 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
               </div>
             </div>
 
-            <div className="lg:col-span-7 flex flex-col rounded-3xl overflow-hidden bg-[#dde5de] border border-[#96a99a] shadow-sm">
-              <div className="px-5 py-3.5 border-b border-[#b4c2b7] flex flex-wrap items-center justify-between gap-3">
-                <div className="flex items-center gap-2 text-xs font-semibold text-[#141f18]">
-                  <MapPin className="w-4 h-4 text-[#184431]" />
+            <div className="lg:col-span-7 flex flex-col rounded-3xl overflow-hidden bg-[#f3f7fc] border border-[#b6cbe2] shadow-sm">
+              <div className="px-5 py-3.5 border-b border-[#d0e0f0] flex flex-wrap items-center justify-between gap-3">
+                <div className="flex items-center gap-2 text-xs font-semibold text-[#0f1f33]">
+                  <MapPin className="w-4 h-4 text-[#1078e8]" />
                   <span>{COMPANY_INFO.address}</span>
                 </div>
                 <a
                   href={`https://www.google.com/maps/search/?api=1&query=${OFFICE_MAP_QUERY}`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 text-xs font-semibold text-[#184431] hover:underline"
+                  className="inline-flex items-center gap-1 text-xs font-semibold text-[#1078e8] hover:underline"
                 >
                   <span>Open in Maps</span>
                   <ExternalLink className="w-3.5 h-3.5" />
                 </a>
               </div>
 
-              <div className="relative flex-1 min-h-[340px] sm:min-h-[380px] bg-[#b0beb3]">
+              <div className="relative flex-1 min-h-[340px] sm:min-h-[380px] bg-[#cedceb]">
                 <iframe
                   title="Sun Dawn Power Solutions - Trimurti Nagar Nagpur Map"
                   src={`https://maps.google.com/maps?q=${OFFICE_MAP_QUERY}&t=&z=15&ie=UTF8&iwloc=&output=embed`}
@@ -218,7 +218,7 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
       {/* Contact & Free Solar Quote Section */}
       <section
         id="contact"
-        className="relative py-20 lg:py-28 bg-[#b0beb3] solar-glow-light overflow-hidden transition-colors"
+        className="relative py-20 lg:py-28 bg-[#cedceb] solar-glow-light overflow-hidden transition-colors"
       >
         <div className="w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14">
           <SectionHeader
@@ -231,9 +231,9 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
           <div className="grid lg:grid-cols-12 gap-8 items-start">
             {/* Left Direct Contact Card */}
             <SolarReveal direction="right" className="lg:col-span-5">
-              <div className="p-6 sm:p-8 rounded-3xl bg-[#163128] dark:bg-[#151e28] text-[#f4f6f4] border border-[#284b3e] dark:border-white/15 shadow-lg space-y-6">
+              <div className="p-6 sm:p-8 rounded-3xl bg-[#0f243d] text-white border border-[#1d395b] shadow-lg space-y-6">
                 <div>
-                  <span className="text-[11px] font-semibold uppercase tracking-widest text-[#e8b85f]">
+                  <span className="text-[11px] font-semibold uppercase tracking-widest text-[#60a5fa]">
                     Direct Contact
                   </span>
                   <h3 className="font-display text-2xl font-bold mt-1">{COMPANY_INFO.name}</h3>
@@ -244,7 +244,7 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
 
                 <div className="space-y-4 text-sm">
                   <div className="flex items-start gap-3">
-                    <UserCheck className="w-4 h-4 text-[#e8b85f] shrink-0 mt-1" />
+                    <UserCheck className="w-4 h-4 text-[#60a5fa] shrink-0 mt-1" />
                     <div>
                       <p className="text-xs text-slate-300">Director</p>
                       <p className="font-semibold">{COMPANY_INFO.director}</p>
@@ -252,27 +252,27 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
                   </div>
 
                   <a href={COMPANY_INFO.phoneHref} className="flex items-start gap-3 group">
-                    <PhoneCall className="w-4 h-4 text-[#e8b85f] shrink-0 mt-1" />
+                    <PhoneCall className="w-4 h-4 text-[#60a5fa] shrink-0 mt-1" />
                     <div>
                       <p className="text-xs text-slate-300">Mobile / WhatsApp</p>
-                      <p className="font-semibold group-hover:text-[#e8b85f] transition-colors">
+                      <p className="font-semibold group-hover:text-[#60a5fa] transition-colors">
                         {COMPANY_INFO.phoneDisplay} ({COMPANY_INFO.phoneRaw})
                       </p>
                     </div>
                   </a>
 
                   <a href={COMPANY_INFO.emailHref} className="flex items-start gap-3 group">
-                    <Mail className="w-4 h-4 text-[#e8b85f] shrink-0 mt-1" />
+                    <Mail className="w-4 h-4 text-[#60a5fa] shrink-0 mt-1" />
                     <div className="break-all">
                       <p className="text-xs text-slate-300">Email</p>
-                      <p className="font-semibold group-hover:text-[#e8b85f] transition-colors">
+                      <p className="font-semibold group-hover:text-[#60a5fa] transition-colors">
                         {COMPANY_INFO.email}
                       </p>
                     </div>
                   </a>
 
                   <div className="flex items-start gap-3">
-                    <MapPin className="w-4 h-4 text-[#e8b85f] shrink-0 mt-1" />
+                    <MapPin className="w-4 h-4 text-[#60a5fa] shrink-0 mt-1" />
                     <div>
                       <p className="text-xs text-slate-300">Office Address</p>
                       <p className="text-sm leading-relaxed">{COMPANY_INFO.address}</p>
@@ -280,7 +280,7 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
                   </div>
 
                   <div className="flex items-start gap-3">
-                    <Clock className="w-4 h-4 text-[#e8b85f] shrink-0 mt-1" />
+                    <Clock className="w-4 h-4 text-[#60a5fa] shrink-0 mt-1" />
                     <div>
                       <p className="text-xs text-slate-300">Hours</p>
                       <p className="text-sm">{COMPANY_INFO.hours}</p>
@@ -291,7 +291,7 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
                 <div className="pt-2 grid grid-cols-2 gap-3">
                   <a
                     href={COMPANY_INFO.phoneHref}
-                    className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl font-semibold text-xs bg-[#f4f6f4] text-[#141f18] hover:opacity-95"
+                    className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl font-semibold text-xs bg-white text-[#0f1f33] hover:bg-[#e1eefb]"
                   >
                     <PhoneCall className="w-3.5 h-3.5" />
                     <span>Call Now</span>
@@ -300,7 +300,7 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
                     href={buildWhatsappSummaryUrl()}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl font-semibold text-xs bg-[#e2a84b] text-[#0b1015] hover:bg-[#eab864]"
+                    className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl font-semibold text-xs bg-[#1078e8] text-white hover:bg-[#0b5ec2]"
                   >
                     <MessageCircle className="w-3.5 h-3.5" />
                     <span>WhatsApp</span>
@@ -314,11 +314,11 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
               <form
                 onSubmit={handleSubmit}
                 noValidate
-                className="p-6 sm:p-8 rounded-3xl bg-[#dde5de] border border-[#96a99a] shadow-sm space-y-5"
+                className="p-6 sm:p-8 rounded-3xl bg-[#f3f7fc] border border-[#b6cbe2] shadow-sm space-y-5"
               >
                 {prefillData?.sourceLabel && (
-                  <div className="flex items-center justify-between gap-3 px-4 py-2.5 rounded-xl bg-[#c3dcc9] border border-[#84a98f] text-xs">
-                    <span className="inline-flex items-center gap-2 font-medium text-[#184431]">
+                  <div className="flex items-center justify-between gap-3 px-4 py-2.5 rounded-xl bg-[#e1eefb] border border-[#9cc2ea] text-xs">
+                    <span className="inline-flex items-center gap-2 font-medium text-[#1078e8]">
                       <Link2 className="w-3.5 h-3.5 shrink-0" />
                       Linked from: <strong>{prefillData.sourceLabel}</strong>
                     </span>
@@ -327,7 +327,7 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
                         type="button"
                         onClick={onClearPrefill}
                         aria-label="Clear linked selection"
-                        className="text-[#2c3b32] hover:text-[#141f18] cursor-pointer"
+                        className="text-[#374c63] hover:text-[#0f1f33] cursor-pointer"
                       >
                         <X className="w-3.5 h-3.5" />
                       </button>
@@ -338,7 +338,7 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
                 <div className="grid sm:grid-cols-2 gap-4">
                   {/* Full Name */}
                   <div>
-                    <label className="block text-xs font-semibold text-[#141f18] mb-1.5">
+                    <label className="block text-xs font-semibold text-[#0f1f33] mb-1.5">
                       Full Name <span className="text-rose-600">*</span>
                     </label>
                     <input
@@ -347,7 +347,7 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
                       placeholder="e.g. Rahul Deshmukh"
                       value={form.fullName}
                       onChange={(e) => setForm({ ...form, fullName: e.target.value })}
-                      className="w-full px-4 py-3 rounded-xl text-sm bg-[#ecf1ed] border border-[#96a99a] text-[#141f18] placeholder:text-[#55665c] focus:outline-none focus:ring-2 focus:ring-[#16a34a]"
+                      className="w-full px-4 py-3 rounded-xl text-sm bg-white border border-[#b6cbe2] text-[#0f1f33] placeholder:text-[#647b94] focus:outline-none focus:ring-2 focus:ring-[#1078e8]"
                     />
                     {errors.fullName && (
                       <p className="mt-1 text-xs text-rose-600 flex items-center gap-1">
@@ -359,7 +359,7 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
 
                   {/* Phone Number */}
                   <div>
-                    <label className="block text-xs font-semibold text-[#141f18] mb-1.5">
+                    <label className="block text-xs font-semibold text-[#0f1f33] mb-1.5">
                       Phone Number <span className="text-rose-600">*</span>
                     </label>
                     <input
@@ -368,7 +368,7 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
                       placeholder="10-digit mobile number"
                       value={form.mobile}
                       onChange={(e) => setForm({ ...form, mobile: e.target.value })}
-                      className="w-full px-4 py-3 rounded-xl text-sm bg-[#ecf1ed] border border-[#96a99a] text-[#141f18] placeholder:text-[#55665c] focus:outline-none focus:ring-2 focus:ring-[#16a34a]"
+                      className="w-full px-4 py-3 rounded-xl text-sm bg-white border border-[#b6cbe2] text-[#0f1f33] placeholder:text-[#647b94] focus:outline-none focus:ring-2 focus:ring-[#1078e8]"
                     />
                     {errors.mobile && (
                       <p className="mt-1 text-xs text-rose-600 flex items-center gap-1">
@@ -380,7 +380,7 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
 
                   {/* Email */}
                   <div>
-                    <label className="block text-xs font-semibold text-[#141f18] mb-1.5">
+                    <label className="block text-xs font-semibold text-[#0f1f33] mb-1.5">
                       Email <span className="text-rose-600">*</span>
                     </label>
                     <input
@@ -389,7 +389,7 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
                       placeholder="you@example.com"
                       value={form.email}
                       onChange={(e) => setForm({ ...form, email: e.target.value })}
-                      className="w-full px-4 py-3 rounded-xl text-sm bg-[#ecf1ed] border border-[#96a99a] text-[#141f18] placeholder:text-[#55665c] focus:outline-none focus:ring-2 focus:ring-[#16a34a]"
+                      className="w-full px-4 py-3 rounded-xl text-sm bg-white border border-[#b6cbe2] text-[#0f1f33] placeholder:text-[#647b94] focus:outline-none focus:ring-2 focus:ring-[#1078e8]"
                     />
                     {errors.email && (
                       <p className="mt-1 text-xs text-rose-600 flex items-center gap-1">
@@ -401,7 +401,7 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
 
                   {/* City / Area */}
                   <div>
-                    <label className="block text-xs font-semibold text-[#141f18] mb-1.5">
+                    <label className="block text-xs font-semibold text-[#0f1f33] mb-1.5">
                       City / Area <span className="text-rose-600">*</span>
                     </label>
                     <input
@@ -410,7 +410,7 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
                       placeholder="e.g. Manish Nagar, Nagpur"
                       value={form.city}
                       onChange={(e) => setForm({ ...form, city: e.target.value })}
-                      className="w-full px-4 py-3 rounded-xl text-sm bg-[#ecf1ed] border border-[#96a99a] text-[#141f18] placeholder:text-[#55665c] focus:outline-none focus:ring-2 focus:ring-[#16a34a]"
+                      className="w-full px-4 py-3 rounded-xl text-sm bg-white border border-[#b6cbe2] text-[#0f1f33] placeholder:text-[#647b94] focus:outline-none focus:ring-2 focus:ring-[#1078e8]"
                     />
                     {errors.city && (
                       <p className="mt-1 text-xs text-rose-600 flex items-center gap-1">
@@ -422,14 +422,14 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
 
                   {/* Service Required */}
                   <div>
-                    <label className="block text-xs font-semibold text-[#141f18] mb-1.5">
+                    <label className="block text-xs font-semibold text-[#0f1f33] mb-1.5">
                       Service Required <span className="text-rose-600">*</span>
                     </label>
                     <select
                       required
                       value={form.serviceRequired}
                       onChange={(e) => setForm({ ...form, serviceRequired: e.target.value })}
-                      className="w-full px-4 py-3 rounded-xl text-sm bg-[#ecf1ed] border border-[#96a99a] text-[#141f18] focus:outline-none focus:ring-2 focus:ring-[#16a34a]"
+                      className="w-full px-4 py-3 rounded-xl text-sm bg-white border border-[#b6cbe2] text-[#0f1f33] focus:outline-none focus:ring-2 focus:ring-[#1078e8]"
                     >
                       {SOLAR_SERVICES.map((svc) => (
                         <option key={svc.id} value={svc.title}>
@@ -447,14 +447,14 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
 
                   {/* Monthly Electricity Bill */}
                   <div>
-                    <label className="block text-xs font-semibold text-[#141f18] mb-1.5">
+                    <label className="block text-xs font-semibold text-[#0f1f33] mb-1.5">
                       Monthly Electricity Bill <span className="text-rose-600">*</span>
                     </label>
                     <select
                       required
                       value={form.monthlyBill}
                       onChange={(e) => setForm({ ...form, monthlyBill: e.target.value })}
-                      className="w-full px-4 py-3 rounded-xl text-sm bg-[#ecf1ed] border border-[#96a99a] text-[#141f18] focus:outline-none focus:ring-2 focus:ring-[#16a34a]"
+                      className="w-full px-4 py-3 rounded-xl text-sm bg-white border border-[#b6cbe2] text-[#0f1f33] focus:outline-none focus:ring-2 focus:ring-[#1078e8]"
                     >
                       <option value="">Select your average bill</option>
                       {BILL_OPTIONS.map((opt) => (
@@ -474,15 +474,15 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
 
                 {/* Message (optional) */}
                 <div>
-                  <label className="block text-xs font-semibold text-[#141f18] mb-1.5">
-                    Message <span className="text-[#3f5046] font-normal">(optional)</span>
+                  <label className="block text-xs font-semibold text-[#0f1f33] mb-1.5">
+                    Message <span className="text-[#4e657d] font-normal">(optional)</span>
                   </label>
                   <textarea
                     rows={4}
                     placeholder="Tell us about your site, load requirement or any questions"
                     value={form.message}
                     onChange={(e) => setForm({ ...form, message: e.target.value })}
-                    className="w-full px-4 py-3 rounded-xl text-sm bg-[#ecf1ed] border border-[#96a99a] text-[#141f18] placeholder:text-[#55665c] focus:outline-none focus:ring-2 focus:ring-[#16a34a]"
+                    className="w-full px-4 py-3 rounded-xl text-sm bg-white border border-[#b6cbe2] text-[#0f1f33] placeholder:text-[#647b94] focus:outline-none focus:ring-2 focus:ring-[#1078e8]"
                   />
                 </div>
 
@@ -490,15 +490,15 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
                   <motion.div
                     initial={{ opacity: 0, y: 10 }}
                     animate={{ opacity: 1, y: 0 }}
-                    className="p-4 rounded-2xl bg-[#c3dcc9] border border-[#16a34a]/40 space-y-2.5"
+                    className="p-4 rounded-2xl bg-[#e1eefb] border border-[#1078e8]/40 space-y-2.5"
                   >
                     <div className="flex items-start gap-2.5">
-                      <CheckCircle2 className="w-5 h-5 text-[#15803d] shrink-0 mt-0.5" />
-                      <div className="text-xs sm:text-sm text-[#141f18]">
+                      <CheckCircle2 className="w-5 h-5 text-[#1078e8] shrink-0 mt-0.5" />
+                      <div className="text-xs sm:text-sm text-[#0f1f33]">
                         <p className="font-bold">
                           Enquiry Ready (Frontend Demo Mode — {submittedPreview.timestamp})
                         </p>
-                        <p className="text-[#2c3b32] mt-0.5">
+                        <p className="text-[#374c63] mt-0.5">
                           This site has no backend server; click below to send your request directly to <strong>{COMPANY_INFO.name}</strong>:
                         </p>
                       </div>
@@ -508,14 +508,14 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
                         href={buildWhatsappSummaryUrl()}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-semibold bg-[#16a34a] text-white"
+                        className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-semibold bg-[#1078e8] text-white"
                       >
                         <MessageCircle className="w-4 h-4" />
                         Send via WhatsApp ({COMPANY_INFO.phoneRaw})
                       </a>
                       <a
                         href={buildMailtoUrl()}
-                        className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-semibold bg-[#1c4d38] text-white"
+                        className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-semibold bg-[#0f243d] text-white"
                       >
                         <Mail className="w-4 h-4" />
                         Send via Email App
@@ -524,10 +524,10 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
                   </motion.div>
                 )}
 
-                {/* Full-Width Vibrant Green Submit Button */}
+                {/* Full-Width Electric Blue Submit Button Synced to Reference */}
                 <MagneticButton
                   type="submit"
-                  className="w-full inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-full font-bold text-sm sm:text-base bg-[#16c25b] hover:bg-[#13aa50] text-[#052e16] shadow-md transition-colors cursor-pointer"
+                  className="w-full inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-full font-bold text-sm sm:text-base bg-[#1078e8] hover:bg-[#0b5ec2] text-white shadow-md transition-colors cursor-pointer"
                 >
                   <Send className="w-4 h-4" />
                   <span>Get My Free Quote</span>

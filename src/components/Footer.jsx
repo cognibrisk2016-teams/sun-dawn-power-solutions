@@ -24,11 +24,13 @@ export function Footer() {
       <div className="w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14 py-14 lg:py-16">
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
           <div className="space-y-4">
-            <div className="inline-flex items-center gap-3.5 bg-white/[0.04] px-3.5 py-2.5 rounded-2xl border border-white/10">
+            <div className="inline-flex items-center gap-3.5 bg-white/95 px-3.5 py-2.5 rounded-2xl border border-white shadow-lg">
               <SunDawnLogo size="md" showText={false} />
-              <div className="leading-[1.1]">
-                <p className="font-display font-bold text-base sm:text-lg text-white">SUN DAWN</p>
-                <p className="font-display font-bold text-base sm:text-lg tracking-tight text-[#e5aa3d] uppercase">
+              <div className="leading-[1.08]">
+                <p className="font-display font-extrabold text-base sm:text-lg text-[#0b1f38]">
+                  SUN DAWN
+                </p>
+                <p className="font-display font-extrabold text-base sm:text-lg tracking-tight text-[#1078e8] uppercase">
                   POWER SOLUTIONS
                 </p>
               </div>
@@ -51,7 +53,7 @@ export function Footer() {
                   rel={social.href.startsWith('http') ? 'noopener noreferrer' : undefined}
                   aria-label={social.label}
                   title={social.label}
-                  className="w-9 h-9 rounded-full bg-white/[0.06] hover:bg-[#e5aa3d] hover:text-[#0b1118] border border-white/10 flex items-center justify-center transition-colors"
+                  className="w-9 h-9 rounded-full bg-white/[0.08] hover:bg-[#1078e8] hover:text-white border border-white/15 flex items-center justify-center transition-colors"
                 >
                   <social.icon className="w-4 h-4" />
                 </a>
@@ -60,7 +62,7 @@ export function Footer() {
           </div>
 
           <div>
-            <h4 className="font-display font-semibold text-sm uppercase tracking-wider text-[#e5aa3d] mb-4">
+            <h4 className="font-display font-semibold text-sm uppercase tracking-wider text-[#60a5fa] mb-4">
               Quick Links
             </h4>
             <ul className="space-y-2.5 text-sm text-slate-300/85">

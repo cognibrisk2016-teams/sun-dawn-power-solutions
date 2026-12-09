@@ -10,30 +10,30 @@ export function TermsPage() {
   }, []);
 
   return (
-    <main className="min-h-screen pt-28 pb-20 bg-[#b0beb3] text-[#141f18]">
+    <main className="min-h-screen pt-28 pb-20 bg-[#dbe7f4] text-[#0f1f33]">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <Link
           to="/"
-          className="inline-flex items-center gap-2 text-sm font-semibold text-[#184431] hover:underline mb-6"
+          className="inline-flex items-center gap-2 text-sm font-semibold text-[#1078e8] hover:underline mb-6"
         >
           <ArrowLeft className="w-4 h-4" />
           Back to Home
         </Link>
 
-        <div className="p-6 sm:p-10 rounded-3xl bg-[#dde5de] border border-[#96a99a] shadow-xl space-y-6">
+        <div className="p-6 sm:p-10 rounded-3xl bg-[#f3f7fc] border border-[#b6cbe2] shadow-xl space-y-6">
           <div className="flex items-center gap-3">
-            <div className="w-11 h-11 rounded-2xl bg-[#e5aa3d]/20 text-[#a66c14] flex items-center justify-center">
+            <div className="w-11 h-11 rounded-2xl bg-[#1078e8]/15 text-[#1078e8] flex items-center justify-center">
               <FileText className="w-6 h-6" />
             </div>
             <div>
               <h1 className="font-display text-3xl font-bold">Terms &amp; Conditions</h1>
-              <p className="text-xs text-[#2c3b32]">
+              <p className="text-xs text-[#374c63]">
                 Effective Date: December 2026 • {COMPANY_INFO.name}
               </p>
             </div>
           </div>
 
-          <section className="space-y-3 text-sm sm:text-base text-[#2c3b32] leading-relaxed">
+          <section className="space-y-3 text-sm sm:text-base text-[#374c63] leading-relaxed">
             <h2 className="font-display text-xl font-bold text-[#0f2417] dark:text-white">
               1. Indicative Calculator Estimates
             </h2>

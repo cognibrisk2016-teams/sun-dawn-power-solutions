@@ -70,7 +70,7 @@ export function BenefitsAndProcessSection({ onJumpToContact, onJumpToCalculator 
       {/* Why Choose Rooftop Solar — Interactive Infographic + Minimal Grid */}
       <section
         id="benefits"
-        className="relative py-20 lg:py-28 bg-[#bcc8be] overflow-hidden transition-colors"
+        className="relative py-20 lg:py-28 bg-[#dbe7f4] overflow-hidden transition-colors"
       >
         <div className="w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14">
           <SectionHeader
@@ -84,7 +84,7 @@ export function BenefitsAndProcessSection({ onJumpToContact, onJumpToCalculator 
           <div className="grid lg:grid-cols-12 gap-8 items-center mb-12">
             {/* Visual House Diagram with Interactive Callouts */}
             <SolarReveal direction="right" className="lg:col-span-7">
-              <div className="relative rounded-3xl overflow-hidden border border-[#96a99a] shadow-lg bg-[#14232c]">
+              <div className="relative rounded-3xl overflow-hidden border border-[#b6cbe2] shadow-lg bg-[#0f243d]">
                 <img
                   src="/images/residential-solar.jpg"
                   alt="Why Choose Rooftop Solar diagram"
@@ -106,13 +106,13 @@ export function BenefitsAndProcessSection({ onJumpToContact, onJumpToCalculator 
                       whileHover={{ scale: 1.06 }}
                       className={`hidden sm:flex absolute ${pillar.pinStyle} items-center gap-2 px-3 py-2 rounded-full border backdrop-blur-md transition-all cursor-pointer shadow-lg ${
                         active
-                          ? 'bg-[#1c4d38] border-[#69c49b] text-white'
-                          : 'bg-[#f4f6f4]/92 border-[#c7d1c8] text-[#141f18] hover:bg-[#1c4d38] hover:text-white hover:border-[#69c49b]'
+                          ? 'bg-[#1078e8] border-[#7cc0fb] text-white'
+                          : 'bg-[#f3f7fc]/92 border-[#b6cbe2] text-[#0f1f33] hover:bg-[#1078e8] hover:text-white hover:border-[#7cc0fb]'
                       }`}
                     >
                       <span
                         className={`w-6 h-6 rounded-full flex items-center justify-center ${
-                          active ? 'bg-[#69c49b] text-[#0b1015]' : 'bg-[#e2a84b] text-[#0b1015]'
+                          active ? 'bg-white text-[#1078e8]' : 'bg-[#1078e8] text-white'
                         }`}
                       >
                         <Icon className="w-3.5 h-3.5" />
@@ -122,16 +122,16 @@ export function BenefitsAndProcessSection({ onJumpToContact, onJumpToCalculator 
                   );
                 })}
 
-                <div className="absolute bottom-4 left-4 right-4 p-4 rounded-2xl bg-[#0b1015]/75 backdrop-blur-md border border-white/15 text-white flex flex-wrap items-center justify-between gap-2">
+                <div className="absolute bottom-4 left-4 right-4 p-4 rounded-2xl bg-[#0b1b2e]/80 backdrop-blur-md border border-white/15 text-white flex flex-wrap items-center justify-between gap-2">
                   <div>
-                    <p className="text-[11px] uppercase tracking-wider text-[#7ee0b3] font-semibold">
+                    <p className="text-[11px] uppercase tracking-wider text-[#60a5fa] font-semibold">
                       {activePillar.short}
                     </p>
                     <p className="font-display font-bold text-base">{activePillar.title}</p>
                   </div>
                   <button
                     onClick={onJumpToCalculator}
-                    className="text-xs font-semibold text-[#e8b85f] hover:underline cursor-pointer"
+                    className="text-xs font-semibold text-[#93c5fd] hover:underline cursor-pointer"
                   >
                     See Your kW Size →
                   </button>
@@ -152,24 +152,24 @@ export function BenefitsAndProcessSection({ onJumpToContact, onJumpToCalculator 
                     onClick={() => setActivePillar(pillar)}
                     className={`text-left p-4 rounded-2xl border transition-all cursor-pointer flex items-start gap-3.5 ${
                       active
-                        ? 'bg-[#c3dcc9] border-[#2e7d5b]'
-                        : 'bg-[#dde5de] border-[#96a99a] hover:bg-[#cbe0d0] hover:border-[#2e7d5b]'
+                        ? 'bg-[#e1eefb] border-[#1078e8]'
+                        : 'bg-[#f3f7fc] border-[#b6cbe2] hover:bg-[#e1eefb] hover:border-[#1078e8]'
                     }`}
                   >
                     <div
                       className={`w-9 h-9 rounded-xl flex items-center justify-center shrink-0 transition-colors ${
                         active
-                          ? 'bg-[#1c4d38] text-white'
-                          : 'bg-[#c9d6cc] text-[#184431]'
+                          ? 'bg-[#1078e8] text-white'
+                          : 'bg-[#e1ecf8] text-[#1078e8]'
                       }`}
                     >
                       <Icon className="w-4 h-4" />
                     </div>
                     <div>
-                      <h3 className="font-display font-bold text-sm sm:text-base text-[#141f18]">
+                      <h3 className="font-display font-bold text-sm sm:text-base text-[#0f1f33]">
                         {pillar.title}
                       </h3>
-                      <p className="text-xs text-[#2c3b32] mt-1 leading-relaxed">
+                      <p className="text-xs text-[#374c63] mt-1 leading-relaxed">
                         {pillar.detail}
                       </p>
                     </div>
@@ -179,20 +179,20 @@ export function BenefitsAndProcessSection({ onJumpToContact, onJumpToCalculator 
             </SolarReveal>
           </div>
 
-          {/* 8-Point Benefits Grid (Grey-Green cards turning rich green on hover) */}
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 border-t border-l border-[#96a99a] rounded-2xl overflow-hidden bg-[#dde5de]">
+          {/* 8-Point Benefits Grid (Cool slate cards turning vibrant sky-blue on hover) */}
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 border-t border-l border-[#b6cbe2] rounded-2xl overflow-hidden bg-[#f3f7fc]">
             {BENEFITS_LIST.map((item) => {
               const Icon = BENEFIT_ICONS[item.iconName] || Sun;
               return (
                 <div
                   key={item.title}
-                  className="group p-6 border-r border-b border-[#96a99a] hover:bg-[#c3dcc9] transition-colors"
+                  className="group p-6 border-r border-b border-[#b6cbe2] hover:bg-[#e1eefb] transition-colors"
                 >
-                  <Icon className="w-5 h-5 text-[#184431] group-hover:text-[#143d2b] mb-3 transition-colors" />
-                  <h3 className="font-display text-base font-bold text-[#141f18] group-hover:text-[#143d2b] transition-colors">
+                  <Icon className="w-5 h-5 text-[#1078e8] group-hover:text-[#0b5ec2] mb-3 transition-colors" />
+                  <h3 className="font-display text-base font-bold text-[#0f1f33] group-hover:text-[#0b5ec2] transition-colors">
                     {item.title}
                   </h3>
-                  <p className="mt-1.5 text-xs sm:text-sm text-[#2c3b32] leading-relaxed">
+                  <p className="mt-1.5 text-xs sm:text-sm text-[#374c63] leading-relaxed">
                     {item.desc}
                   </p>
                 </div>
@@ -205,7 +205,7 @@ export function BenefitsAndProcessSection({ onJumpToContact, onJumpToCalculator 
       {/* Clean Minimal 7-Step Process */}
       <section
         id="process"
-        className="relative py-20 lg:py-24 bg-[#b0beb3] overflow-hidden transition-colors"
+        className="relative py-20 lg:py-24 bg-[#cedceb] overflow-hidden transition-colors"
       >
         <div className="w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14">
           <SectionHeader
@@ -220,16 +220,16 @@ export function BenefitsAndProcessSection({ onJumpToContact, onJumpToCalculator 
               <SolarReveal
                 key={item.step}
                 delay={idx * 0.03}
-                className="group p-5 rounded-2xl bg-[#dde5de] border border-[#96a99a] hover:bg-[#c3dcc9] hover:border-[#2e7d5b] transition-all flex flex-col justify-between"
+                className="group p-5 rounded-2xl bg-[#f3f7fc] border border-[#b6cbe2] hover:bg-[#e1eefb] hover:border-[#1078e8] transition-all flex flex-col justify-between"
               >
                 <div>
-                  <span className="font-display text-xs font-bold tracking-widest text-[#184431]">
+                  <span className="font-display text-xs font-bold tracking-widest text-[#1078e8]">
                     STEP {item.step}
                   </span>
-                  <h3 className="font-display text-base font-bold text-[#141f18] mt-1.5">
+                  <h3 className="font-display text-base font-bold text-[#0f1f33] mt-1.5">
                     {item.title}
                   </h3>
-                  <p className="mt-1.5 text-xs text-[#2c3b32] leading-relaxed">
+                  <p className="mt-1.5 text-xs text-[#374c63] leading-relaxed">
                     {item.desc}
                   </p>
                 </div>
@@ -237,7 +237,7 @@ export function BenefitsAndProcessSection({ onJumpToContact, onJumpToCalculator 
                 {idx === 0 && onJumpToContact && (
                   <button
                     onClick={onJumpToContact}
-                    className="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-[#184431] hover:underline cursor-pointer"
+                    className="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-[#1078e8] hover:underline cursor-pointer"
                   >
                     <span>Book Step 01 Survey</span>
                     <ArrowRight className="w-3 h-3" />
@@ -246,7 +246,7 @@ export function BenefitsAndProcessSection({ onJumpToContact, onJumpToCalculator 
                 {idx === 1 && onJumpToCalculator && (
                   <button
                     onClick={onJumpToCalculator}
-                    className="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-[#184431] hover:underline cursor-pointer"
+                    className="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-[#1078e8] hover:underline cursor-pointer"
                   >
                     <span>Estimate in Calculator</span>
                     <ArrowRight className="w-3 h-3" />
@@ -257,10 +257,10 @@ export function BenefitsAndProcessSection({ onJumpToContact, onJumpToCalculator 
 
             <SolarReveal
               delay={0.22}
-              className="p-5 rounded-2xl bg-[#1c4d38] dark:bg-[#182430] text-[#f4f6f4] border border-transparent dark:border-white/10 flex flex-col justify-between"
+              className="p-5 rounded-2xl bg-[#0f243d] text-white border border-[#1d395b] flex flex-col justify-between"
             >
               <div>
-                <span className="text-[11px] font-semibold uppercase tracking-widest text-[#e8b85f]">
+                <span className="text-[11px] font-semibold uppercase tracking-widest text-[#60a5fa]">
                   Ready to Begin?
                 </span>
                 <h3 className="font-display text-lg font-bold mt-1.5">
@@ -273,7 +273,7 @@ export function BenefitsAndProcessSection({ onJumpToContact, onJumpToCalculator 
               {onJumpToContact && (
                 <button
                   onClick={onJumpToContact}
-                  className="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-[#e8b85f] hover:underline cursor-pointer"
+                  className="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-[#60a5fa] hover:underline cursor-pointer"
                 >
                   <span>Schedule Now</span>
                   <ArrowRight className="w-3.5 h-3.5" />

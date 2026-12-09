@@ -5,14 +5,14 @@
   :root {
     --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
     --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
-    /* Rich Cool-Grey & Sage-Green Day Mode (2 shades deeper for grounded contrast) */
-    --bg-primary: #bcc8be;
-    --bg-secondary: #b0beb3;
-    --bg-card: #dde5de;
-    --text-primary: #141f18;
-    --text-secondary: #2e3d34;
-    --accent-gold: #a66c14;
-    --accent-green: #184431;
+    /* Sky Blue, Atmospheric Slate & Deep Navy Theme (Synced to Reference) */
+    --bg-primary: #dbe7f4;
+    --bg-secondary: #cedceb;
+    --bg-card: #f3f7fc;
+    --text-primary: #0f1f33;
+    --text-secondary: #374c63;
+    --accent-gold: #1078e8;
+    --accent-green: #0f2947;
   }
 
   .dark {
@@ -60,12 +60,12 @@
 .solar-glow-light {
   background: radial-gradient(
       50% 40% at 85% 15%,
-      rgba(46, 125, 91, 0.07) 0%,
+      rgba(16, 120, 232, 0.08) 0%,
       transparent 75%
     ),
     radial-gradient(
       40% 35% at 15% 85%,
-      rgba(28, 77, 56, 0.05) 0%,
+      rgba(15, 41, 71, 0.06) 0%,
       transparent 70%
     );
 }
@@ -85,9 +85,9 @@ input[type="range"].solar-slider::-webkit-slider-thumb {
   width: 18px;
   height: 18px;
   border-radius: 9999px;
-  background: linear-gradient(135deg, #2e7d5b, #1c4d38);
-  border: 2px solid #f4f6f4;
-  box-shadow: 0 3px 10px rgba(28, 77, 56, 0.3);
+  background: linear-gradient(135deg, #2589f5, #1078e8);
+  border: 2px solid #f3f7fc;
+  box-shadow: 0 3px 10px rgba(16, 120, 232, 0.35);
   cursor: pointer;
   transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
@@ -105,9 +105,9 @@ input[type="range"].solar-slider::-moz-range-thumb {
   width: 18px;
   height: 18px;
   border-radius: 9999px;
-  background: linear-gradient(135deg, #2e7d5b, #1c4d38);
-  border: 2px solid #f4f6f4;
-  box-shadow: 0 3px 10px rgba(28, 77, 56, 0.3);
+  background: linear-gradient(135deg, #2589f5, #1078e8);
+  border: 2px solid #f3f7fc;
+  box-shadow: 0 3px 10px rgba(16, 120, 232, 0.35);
   cursor: pointer;
 }
 

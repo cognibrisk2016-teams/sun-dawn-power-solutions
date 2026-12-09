@@ -1,7 +1,13 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 
-export function SunDawnLogo({ showText = true, size = 'md', lightOnDark = false, className = '' }) {
+export function SunDawnLogo({
+  showText = true,
+  size = 'md',
+  lightOnDark = false,
+  highlighted = false,
+  className = '',
+}) {
   const iconSizes = {
     sm: 'w-11 h-11',
     md: 'w-12 h-12 sm:w-14 sm:h-14',
@@ -9,11 +15,17 @@ export function SunDawnLogo({ showText = true, size = 'md', lightOnDark = false,
   };
 
   return (
-    <div className={`inline-flex items-center gap-3.5 select-none ${className}`}>
+    <div
+      className={`inline-flex items-center gap-3.5 select-none ${
+        highlighted
+          ? 'bg-white/95 backdrop-blur-md px-3.5 py-1.5 rounded-2xl shadow-[0_10px_28px_-6px_rgba(10,32,62,0.38)] ring-2 ring-[#1078e8]/30 border border-white'
+          : ''
+      } ${className}`}
+    >
       <motion.div
-        whileHover={{ rotate: 5, scale: 1.05 }}
+        whileHover={{ rotate: 5, scale: 1.06 }}
         transition={{ type: 'spring', stiffness: 320, damping: 20 }}
-        className={`${iconSizes[size]} relative shrink-0 rounded-2xl overflow-hidden bg-[#eef2ee] p-1 shadow-sm ring-1 ring-[#141f18]/15 flex items-center justify-center`}
+        className={`${iconSizes[size]} relative shrink-0 rounded-xl overflow-hidden bg-gradient-to-br from-[#f8fbff] to-[#e4effc] p-1 shadow-sm ring-1 ring-[#1078e8]/25 flex items-center justify-center`}
       >
         <svg viewBox="0 0 120 120" className="w-full h-full" fill="none" aria-hidden="true">
           <path d="M60 8L63.8 26H56.2L60 8Z" fill="#E5A93B" />
@@ -44,17 +56,17 @@ export function SunDawnLogo({ showText = true, size = 'md', lightOnDark = false,
       </motion.div>
 
       {showText && (
-        <div className="flex flex-col leading-[1.08]">
+        <div className="flex flex-col leading-[1.06]">
           <span
-            className={`font-display font-bold tracking-tight text-base sm:text-lg transition-colors ${
-              lightOnDark ? 'text-white' : 'text-[#141f18]'
+            className={`font-display font-extrabold tracking-tight text-base sm:text-lg transition-colors ${
+              lightOnDark ? 'text-white' : 'text-[#0b1f38]'
             }`}
           >
             SUN DAWN
           </span>
           <span
-            className={`font-display font-bold tracking-tight text-base sm:text-lg uppercase ${
-              lightOnDark ? 'text-[#f0c264]' : 'text-[#9e640e]'
+            className={`font-display font-extrabold tracking-tight text-base sm:text-lg uppercase ${
+              lightOnDark ? 'text-[#60a5fa]' : 'text-[#1078e8]'
             }`}
           >
             POWER SOLUTIONS

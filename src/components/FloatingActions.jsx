@@ -28,7 +28,7 @@ export function FloatingActions() {
             whileTap={{ scale: 0.94 }}
             onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
             aria-label="Back to top"
-            className="w-10 h-10 rounded-full flex items-center justify-center bg-[#dde5de]/95 backdrop-blur-md border border-[#96a99a] text-[#141f18] shadow-md cursor-pointer"
+            className="w-10 h-10 rounded-full flex items-center justify-center bg-[#f3f7fc]/95 backdrop-blur-md border border-[#b6cbe2] text-[#0f1f33] shadow-md cursor-pointer"
           >
             <ArrowUp className="w-4 h-4" />
           </motion.button>
@@ -42,7 +42,7 @@ export function FloatingActions() {
         aria-label="Chat on WhatsApp"
         whileHover={{ scale: 1.05, y: -2 }}
         whileTap={{ scale: 0.95 }}
-        className="flex items-center gap-2 pl-3.5 pr-4 py-2.5 rounded-full bg-[#1b6e4b] hover:bg-[#175c3f] text-white font-semibold text-xs sm:text-sm shadow-lg border border-white/15 transition-colors"
+        className="flex items-center gap-2 pl-3.5 pr-4 py-2.5 rounded-full bg-[#1078e8] hover:bg-[#0b5ec2] text-white font-semibold text-xs sm:text-sm shadow-lg border border-white/25 transition-colors"
       >
         <MessageCircle className="w-4 h-4 shrink-0" />
         <span className="hidden sm:inline">WhatsApp Enquiry</span>

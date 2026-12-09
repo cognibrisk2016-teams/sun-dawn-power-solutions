@@ -12,7 +12,7 @@ export function ScrollProgressBar() {
   return (
     <motion.div
       style={{ scaleX }}
-      className="fixed top-0 left-0 right-0 h-[2px] z-[60] origin-left bg-gradient-to-r from-[#b87a1e] via-[#e2a84b] to-[#1c4535] pointer-events-none"
+      className="fixed top-0 left-0 right-0 h-[2px] z-[60] origin-left bg-gradient-to-r from-[#1078e8] via-[#38bdf8] to-[#0f2947] pointer-events-none"
     />
   );
 }
@@ -181,20 +181,20 @@ export function SectionHeader({ badge, title, highlight, subtitle, align = 'cent
       }`}
     >
       {badge && (
-        <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-[11px] font-semibold tracking-widest uppercase mb-3.5 bg-[#184431]/12 text-[#184431] border border-[#184431]/22">
+        <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-[11px] font-semibold tracking-widest uppercase mb-3.5 bg-[#1078e8]/12 text-[#1078e8] border border-[#1078e8]/25">
           {badge}
         </span>
       )}
-      <h2 className="font-display text-3xl sm:text-4xl font-bold tracking-tight text-[#141f18] leading-[1.16]">
+      <h2 className="font-display text-3xl sm:text-4xl font-bold tracking-tight text-[#0f1f33] leading-[1.16]">
         {title}{' '}
         {highlight && (
-          <span className="text-[#965f0c]">
+          <span className="text-[#1078e8]">
             {highlight}
           </span>
         )}
       </h2>
       {subtitle && (
-        <p className="mt-3.5 text-sm sm:text-base text-[#2c3b32] leading-relaxed">
+        <p className="mt-3.5 text-sm sm:text-base text-[#374c63] leading-relaxed">
           {subtitle}
         </p>
       )}

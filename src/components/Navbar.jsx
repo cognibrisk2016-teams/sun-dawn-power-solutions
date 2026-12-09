@@ -68,8 +68,8 @@ export function Navbar() {
     <header
       className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${
         isOverHero
-          ? 'py-3 bg-gradient-to-b from-[#c4d0c6]/90 to-transparent'
-          : 'py-2 bg-[#bcc8be]/95 backdrop-blur-xl border-b border-[#92a596]'
+          ? 'py-3 bg-gradient-to-b from-[#0b2342]/28 via-[#0b2342]/8 to-transparent'
+          : 'py-2.5 bg-[#dbe7f4]/94 backdrop-blur-xl border-b border-[#b6cbe2] shadow-sm'
       }`}
     >
       <div className="w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14 flex items-center justify-between gap-4">
@@ -79,15 +79,15 @@ export function Navbar() {
             e.preventDefault();
             handleNavClick('home');
           }}
-          className="focus:outline-none focus-visible:ring-2 focus-visible:ring-[#2e7d5b] rounded-xl"
+          className="focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1078e8] rounded-2xl"
         >
-          <SunDawnLogo size="md" />
+          <SunDawnLogo size="md" highlighted />
         </a>
 
-        {/* Minimal Desktop Nav */}
+        {/* Reference-Matched Pill Nav Items */}
         <nav
           aria-label="Primary Navigation"
-          className="hidden xl:flex items-center gap-1 px-2 py-1 rounded-full bg-[#dde5de]/90 backdrop-blur-md border border-[#9aab9d]"
+          className="hidden xl:flex items-center gap-2"
         >
           {NAV_ITEMS.map((item) => {
             const isActive = location.pathname === '/' && activeSection === item.id;
@@ -95,17 +95,17 @@ export function Navbar() {
               <button
                 key={item.id}
                 onClick={() => handleNavClick(item.id)}
-                className={`relative px-3.5 py-1.5 rounded-full text-[13px] font-medium transition-colors cursor-pointer ${
+                className={`relative px-4 py-2 rounded-full text-[13px] font-semibold transition-all cursor-pointer shadow-sm ${
                   isActive
-                    ? 'text-[#f4f6f4] font-semibold'
-                    : 'text-[#2c3b32] hover:text-[#184431]'
+                    ? 'text-white shadow-[#1078e8]/30'
+                    : 'bg-white/95 text-[#10233a] hover:bg-[#e5f1fd] hover:text-[#1078e8]'
                 }`}
               >
                 {isActive && (
                   <motion.span
                     layoutId="activeNavPill"
                     transition={{ type: 'spring', stiffness: 360, damping: 28 }}
-                    className="absolute inset-0 rounded-full bg-[#1c4d38]"
+                    className="absolute inset-0 rounded-full bg-[#1078e8]"
                   />
                 )}
                 <span className="relative z-10">{item.label}</span>
@@ -117,10 +117,12 @@ export function Navbar() {
         <div className="flex items-center gap-2.5">
           <MagneticButton
             onClick={() => handleNavClick('contact')}
-            className="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-[#1c4d38] text-[#f4f6f4] hover:bg-[#163d2c] transition-all cursor-pointer"
+            className="hidden sm:inline-flex items-center gap-2.5 pl-4 pr-1.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-white text-[#10233a] hover:bg-[#eef5fd] shadow-md border border-white/80 transition-all cursor-pointer"
           >
             <span>Get Free Quote</span>
-            <ArrowUpRight className="w-4 h-4" />
+            <span className="w-7 h-7 rounded-full bg-[#1078e8] text-white flex items-center justify-center">
+              <ArrowUpRight className="w-4 h-4" />
+            </span>
           </MagneticButton>
 
           <motion.button
@@ -128,7 +130,7 @@ export function Navbar() {
             onClick={() => setMobileOpen((v) => !v)}
             aria-label="Toggle Menu"
             aria-expanded={mobileOpen}
-            className="xl:hidden w-9 h-9 rounded-full flex items-center justify-center border bg-[#dde5de] border-[#9aab9d] text-[#141f18] cursor-pointer"
+            className="xl:hidden w-10 h-10 rounded-full flex items-center justify-center border bg-white/95 border-[#b6cbe2] text-[#10233a] shadow-sm cursor-pointer"
           >
             {mobileOpen ? <X className="w-4 h-4" /> : <Menu className="w-4 h-4" />}
           </motion.button>
@@ -143,7 +145,7 @@ export function Navbar() {
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }}
-            className="xl:hidden overflow-hidden bg-[#d4ded5]/98 backdrop-blur-xl border-b border-[#9aab9d]"
+            className="xl:hidden overflow-hidden bg-[#f3f7fc]/98 backdrop-blur-xl border-b border-[#b6cbe2]"
           >
             <div className="w-full max-w-[1600px] mx-auto px-4 sm:px-6 py-4 flex flex-col gap-1">
               {NAV_ITEMS.map((item, idx) => {
@@ -157,8 +159,8 @@ export function Navbar() {
                     onClick={() => handleNavClick(item.id)}
                     className={`w-full text-left px-4 py-2.5 rounded-xl font-medium text-sm flex items-center justify-between cursor-pointer ${
                       isActive
-                        ? 'bg-[#1c4d38]/12 text-[#1c4d38] font-semibold'
-                        : 'text-[#435248]'
+                        ? 'bg-[#1078e8]/12 text-[#1078e8] font-semibold'
+                        : 'text-[#374c63]'
                     }`}
                   >
                     <span>{item.label}</span>
@@ -166,17 +168,17 @@ export function Navbar() {
                 );
               })}
 
-              <div className="pt-3 mt-2 border-t border-[#c7d1c8] flex flex-col sm:flex-row gap-2">
+              <div className="pt-3 mt-2 border-t border-[#b6cbe2] flex flex-col sm:flex-row gap-2">
                 <a
                   href={COMPANY_INFO.phoneHref}
-                  className="flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl font-semibold text-sm border border-[#c7d1c8] text-[#141f18]"
+                  className="flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl font-semibold text-sm border border-[#b6cbe2] text-[#10233a]"
                 >
                   <PhoneCall className="w-4 h-4" />
                   {COMPANY_INFO.phoneDisplay}
                 </a>
                 <button
                   onClick={() => handleNavClick('contact')}
-                  className="flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl font-semibold text-sm bg-[#1c4d38] text-[#f4f6f4] cursor-pointer"
+                  className="flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl font-semibold text-sm bg-[#1078e8] text-white cursor-pointer"
                 >
                   Get Free Quote
                 </button>

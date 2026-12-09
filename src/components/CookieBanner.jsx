@@ -35,19 +35,19 @@ export function CookieBanner() {
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0, y: 24 }}
           transition={{ type: 'spring', stiffness: 220, damping: 24 }}
-          className="fixed bottom-4 left-4 right-4 sm:left-auto sm:right-5 sm:bottom-20 sm:max-w-xs z-40 p-3.5 rounded-2xl bg-[#dde5de]/95 backdrop-blur-xl border border-[#96a99a] shadow-lg"
+          className="fixed bottom-4 left-4 right-4 sm:left-1/2 sm:-translate-x-1/2 sm:right-auto sm:bottom-5 sm:w-full sm:max-w-sm z-40 p-3.5 rounded-2xl bg-[#f3f7fc]/95 backdrop-blur-xl border border-[#b6cbe2] shadow-lg"
         >
           <div className="flex items-start gap-3">
-            <div className="w-8 h-8 rounded-lg bg-[#e5aa3d]/20 text-[#a66c14] flex items-center justify-center shrink-0">
+            <div className="w-8 h-8 rounded-lg bg-[#1078e8]/15 text-[#1078e8] flex items-center justify-center shrink-0">
               <Cookie className="w-4 h-4" />
             </div>
-            <div className="flex-1 text-xs text-[#2c3b32]">
-              <p className="font-semibold text-[#141f18] mb-1">
+            <div className="flex-1 text-xs text-[#374c63]">
+              <p className="font-semibold text-[#0f1f33] mb-1">
                 Preference Storage
               </p>
               <p>
                 We store only your consent preference locally. View{' '}
-                <Link to="/privacy-policy" className="underline text-[#184431] font-medium">
+                <Link to="/privacy-policy" className="underline text-[#1078e8] font-medium">
                   Privacy Policy
                 </Link>
                 .
@@ -55,13 +55,13 @@ export function CookieBanner() {
               <div className="mt-2.5 flex items-center gap-2">
                 <button
                   onClick={() => handleChoice('accepted')}
-                  className="px-3 py-1.5 rounded-lg text-[11px] font-semibold bg-[#1c4d38] text-white cursor-pointer"
+                  className="px-3 py-1.5 rounded-lg text-[11px] font-semibold bg-[#1078e8] text-white cursor-pointer"
                 >
                   Accept
                 </button>
                 <button
                   onClick={() => handleChoice('essential')}
-                  className="px-3 py-1.5 rounded-lg text-[11px] font-medium bg-[#141f18]/10 text-[#141f18] cursor-pointer"
+                  className="px-3 py-1.5 rounded-lg text-[11px] font-medium bg-[#0f1f33]/10 text-[#0f1f33] cursor-pointer"
                 >
                   Essential Only
                 </button>
