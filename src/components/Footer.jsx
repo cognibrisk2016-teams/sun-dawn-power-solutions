@@ -24,17 +24,7 @@ export function Footer() {
       <div className="w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14 py-14 lg:py-16">
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
           <div className="space-y-4">
-            <div className="inline-flex items-center gap-3.5 bg-white/95 px-3.5 py-2.5 rounded-2xl border border-white shadow-lg">
-              <SunDawnLogo size="md" showText={false} />
-              <div className="leading-[1.08]">
-                <p className="font-display font-extrabold text-base sm:text-lg text-[#0b1f38]">
-                  SUN DAWN
-                </p>
-                <p className="font-display font-extrabold text-base sm:text-lg tracking-tight text-[#1078e8] uppercase">
-                  POWER SOLUTIONS
-                </p>
-              </div>
-            </div>
+            <SunDawnLogo size="md" lightOnDark />
             <p className="text-sm text-slate-300/85 leading-relaxed">
               Reliable rooftop solar EPC solutions for homes, commercial spaces, and industries across Nagpur &amp; Vidarbha. Directed by {COMPANY_INFO.director}.
             </p>

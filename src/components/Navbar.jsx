@@ -79,15 +79,19 @@ export function Navbar() {
             e.preventDefault();
             handleNavClick('home');
           }}
-          className="focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1078e8] rounded-2xl"
+          className="focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1078e8] rounded-xl"
         >
-          <SunDawnLogo size="md" highlighted />
+          <SunDawnLogo size="md" lightOnDark={isOverHero} />
         </a>
 
-        {/* Reference-Matched Pill Nav Items */}
+        {/* Clean Translucent Frosted Nav Strip (Zero heavy white boxes) */}
         <nav
           aria-label="Primary Navigation"
-          className="hidden xl:flex items-center gap-2"
+          className={`hidden xl:flex items-center gap-1 px-2 py-1 rounded-full backdrop-blur-md border transition-colors ${
+            isOverHero
+              ? 'bg-white/15 border-white/25'
+              : 'bg-[#eaf2fc]/90 border-[#b6cbe2] shadow-sm'
+          }`}
         >
           {NAV_ITEMS.map((item) => {
             const isActive = location.pathname === '/' && activeSection === item.id;
@@ -95,17 +99,19 @@ export function Navbar() {
               <button
                 key={item.id}
                 onClick={() => handleNavClick(item.id)}
-                className={`relative px-4 py-2 rounded-full text-[13px] font-semibold transition-all cursor-pointer shadow-sm ${
+                className={`relative px-4 py-1.5 rounded-full text-[13px] font-semibold transition-colors cursor-pointer ${
                   isActive
-                    ? 'text-white shadow-[#1078e8]/30'
-                    : 'bg-white/95 text-[#10233a] hover:bg-[#e5f1fd] hover:text-[#1078e8]'
+                    ? 'text-white'
+                    : isOverHero
+                    ? 'text-white/95 hover:text-white'
+                    : 'text-[#10233a] hover:text-[#1078e8]'
                 }`}
               >
                 {isActive && (
                   <motion.span
                     layoutId="activeNavPill"
                     transition={{ type: 'spring', stiffness: 360, damping: 28 }}
-                    className="absolute inset-0 rounded-full bg-[#1078e8]"
+                    className="absolute inset-0 rounded-full bg-[#1078e8] shadow-sm"
                   />
                 )}
                 <span className="relative z-10">{item.label}</span>
@@ -117,7 +123,11 @@ export function Navbar() {
         <div className="flex items-center gap-2.5">
           <MagneticButton
             onClick={() => handleNavClick('contact')}
-            className="hidden sm:inline-flex items-center gap-2.5 pl-4 pr-1.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-white text-[#10233a] hover:bg-[#eef5fd] shadow-md border border-white/80 transition-all cursor-pointer"
+            className={`hidden sm:inline-flex items-center gap-2.5 pl-4 pr-1.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition-all cursor-pointer ${
+              isOverHero
+                ? 'bg-white/18 hover:bg-white/28 text-white border border-white/35 backdrop-blur-md shadow-md'
+                : 'bg-[#0f243d] hover:bg-[#17365a] text-white shadow-md'
+            }`}
           >
             <span>Get Free Quote</span>
             <span className="w-7 h-7 rounded-full bg-[#1078e8] text-white flex items-center justify-center">
@@ -130,7 +140,11 @@ export function Navbar() {
             onClick={() => setMobileOpen((v) => !v)}
             aria-label="Toggle Menu"
             aria-expanded={mobileOpen}
-            className="xl:hidden w-10 h-10 rounded-full flex items-center justify-center border bg-white/95 border-[#b6cbe2] text-[#10233a] shadow-sm cursor-pointer"
+            className={`xl:hidden w-10 h-10 rounded-full flex items-center justify-center border cursor-pointer transition-colors ${
+              isOverHero
+                ? 'bg-white/18 border-white/35 text-white backdrop-blur-md'
+                : 'bg-[#f3f7fc] border-[#b6cbe2] text-[#10233a]'
+            }`}
           >
             {mobileOpen ? <X className="w-4 h-4" /> : <Menu className="w-4 h-4" />}
           </motion.button>

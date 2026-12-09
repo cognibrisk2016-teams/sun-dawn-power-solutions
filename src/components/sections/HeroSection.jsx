@@ -92,9 +92,9 @@ export function HeroSection({ onJumpToContact, onJumpToCalculator }) {
               initial={shouldReduceMotion ? {} : { opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ type: 'spring', stiffness: 150, damping: 22 }}
-              className="inline-flex max-w-full items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white/95 backdrop-blur-md text-[#0b1f38] shadow-md text-[11px] sm:text-xs font-bold tracking-wide"
+              className="inline-flex max-w-full items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-[#0f243d]/55 backdrop-blur-md border border-white/25 text-white shadow-md text-[11px] sm:text-xs font-semibold tracking-wide"
             >
-              <span className="w-2 h-2 rounded-full bg-[#1078e8] shrink-0" />
+              <span className="w-2 h-2 rounded-full bg-[#FCD34D] shrink-0" />
               <span className="truncate">
                 SUN DAWN POWER SOLUTIONS • Nagpur’s Trusted Solar EPC
               </span>
