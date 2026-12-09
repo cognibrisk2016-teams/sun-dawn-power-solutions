@@ -77,7 +77,7 @@ export function BouncyCard({ children, className = '', delay = 0 }) {
     <motion.div
       initial={shouldReduceMotion ? { opacity: 1 } : { opacity: 0, y: 18 }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.1 }}
+      viewport={{ once: true, amount: 0.02 }}
       whileHover={shouldReduceMotion ? {} : { y: -3, transition: { type: 'spring', stiffness: 300, damping: 24 } }}
       transition={{
         type: 'spring',
@@ -107,7 +107,7 @@ export function SolarReveal({ children, className = '', delay = 0, direction = '
     <motion.div
       initial={shouldReduceMotion ? { opacity: 1 } : { opacity: 0, ...offset }}
       whileInView={{ opacity: 1, x: 0, y: 0 }}
-      viewport={{ once: true, amount: 0.1 }}
+      viewport={{ once: true, amount: 0.02 }}
       transition={{
         type: 'spring',
         stiffness: 140,

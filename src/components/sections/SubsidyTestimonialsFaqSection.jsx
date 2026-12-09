@@ -30,7 +30,7 @@ export function SubsidyTestimonialsFaqSection({ onEnquireSubsidy, onJumpToCalcul
         id="subsidy"
         className="relative py-20 lg:py-24 bg-[#e7ebe7] dark:bg-[#0b1015] overflow-hidden transition-colors"
       >
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14">
           <SectionHeader
             badge="Government Subsidy"
             title="PM Surya Ghar:"
@@ -202,7 +202,7 @@ export function SubsidyTestimonialsFaqSection({ onEnquireSubsidy, onJumpToCalcul
         id="faqs"
         className="relative py-20 lg:py-24 bg-[#cdd7cf] dark:bg-[#101720] overflow-hidden transition-colors"
       >
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14">
           <SectionHeader
             badge="FAQs"
             title="Common Solar"
@@ -210,15 +210,18 @@ export function SubsidyTestimonialsFaqSection({ onEnquireSubsidy, onJumpToCalcul
             subtitle="Concise answers on costs, subsidies, net metering, warranties, and maintenance."
           />
 
-          <div className="divide-y divide-[#c7d1c8] dark:divide-white/10 rounded-3xl bg-[#f4f6f4] dark:bg-[#151e28] border border-[#c7d1c8] dark:border-white/10 overflow-hidden">
+          <div className="grid lg:grid-cols-2 gap-4 items-start">
             {FAQ_ITEMS.map((item, idx) => {
               const isOpen = openFaq === idx;
               return (
-                <div key={item.q}>
+                <div
+                  key={item.q}
+                  className="rounded-2xl bg-[#f4f6f4] dark:bg-[#151e28] border border-[#c7d1c8] dark:border-white/10 overflow-hidden"
+                >
                   <button
                     onClick={() => setOpenFaq(isOpen ? -1 : idx)}
                     aria-expanded={isOpen}
-                    className="w-full px-6 py-4 text-left flex items-center justify-between gap-4 cursor-pointer hover:bg-[#e1ede4] dark:hover:bg-[#13261e] transition-colors"
+                    className="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between gap-4 cursor-pointer hover:bg-[#e1ede4] dark:hover:bg-[#13261e] transition-colors"
                   >
                     <span className="font-display font-semibold text-sm sm:text-base text-[#141f18] dark:text-white">
                       {item.q}
@@ -241,7 +244,7 @@ export function SubsidyTestimonialsFaqSection({ onEnquireSubsidy, onJumpToCalcul
                         transition={{ duration: 0.22 }}
                         className="overflow-hidden"
                       >
-                        <div className="px-6 pb-5 text-sm text-[#435248] dark:text-[#9aa7b4] leading-relaxed">
+                        <div className="px-5 sm:px-6 pb-4 pt-1 text-sm text-[#435248] dark:text-[#9aa7b4] leading-relaxed border-t border-[#d6ded7] dark:border-white/10">
                           {item.a}
                         </div>
                       </motion.div>

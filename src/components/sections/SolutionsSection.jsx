@@ -66,7 +66,7 @@ export function SolutionsSection({ onSelectServiceEnquiry }) {
       id="solutions"
       className="relative py-20 lg:py-28 bg-[#d8dfd9] dark:bg-[#0b1015] solar-glow-light dark:solar-glow-dark transition-colors"
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14">
         <SectionHeader
           badge="Solar Solutions"
           title="End-to-End Solar"

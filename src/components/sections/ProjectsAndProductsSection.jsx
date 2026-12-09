@@ -44,7 +44,7 @@ export function ProjectsAndProductsSection({ onEnquireProduct, onEnquireProject 
         id="projects"
         className="relative py-20 lg:py-24 bg-[#d8dfd9] dark:bg-[#0b1015] solar-glow-light dark:solar-glow-dark overflow-hidden transition-colors"
       >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14">
           <SectionHeader
             badge="Real Site Work"
             title="Rooftop Solar"
@@ -174,7 +174,7 @@ export function ProjectsAndProductsSection({ onEnquireProduct, onEnquireProject 
         id="products"
         className="relative py-20 lg:py-24 bg-[#cdd7cf] dark:bg-[#101720] overflow-hidden transition-colors"
       >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14">
           <SectionHeader
             badge="Technology & Hardware"
             title="Solar Products &"

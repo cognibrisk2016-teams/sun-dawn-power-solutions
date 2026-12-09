@@ -116,7 +116,7 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
         id="service-areas"
         className="relative py-20 lg:py-24 bg-[#e7ebe7] dark:bg-[#0b1015] overflow-hidden transition-colors"
       >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14">
           <SectionHeader
             badge="Our Office & Coverage"
             title="Visit Our Trimurti Nagar"
@@ -220,7 +220,7 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
         id="contact"
         className="relative py-20 lg:py-28 bg-[#cdd7cf] dark:bg-[#101720] solar-glow-light dark:solar-glow-dark overflow-hidden transition-colors"
       >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14">
           <SectionHeader
             badge="Free Consultation"
             title="Get Your Free"

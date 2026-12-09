@@ -31,7 +31,12 @@
     scroll-behavior: smooth;
     background-color: var(--bg-primary);
     color: var(--text-primary);
+    overflow-x: clip;
     transition: background-color 0.35s ease, color 0.35s ease;
+  }
+
+  body {
+    overflow-x: clip;
   }
 
   h1, h2, h3, h4, .font-display {

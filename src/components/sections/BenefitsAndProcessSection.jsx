@@ -72,7 +72,7 @@ export function BenefitsAndProcessSection({ onJumpToContact, onJumpToCalculator 
         id="benefits"
         className="relative py-20 lg:py-28 bg-[#d8dfd9] dark:bg-[#0b1015] overflow-hidden transition-colors"
       >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14">
           <SectionHeader
             badge="Why Choose Rooftop Solar?"
             title="Why Choose"
@@ -207,7 +207,7 @@ export function BenefitsAndProcessSection({ onJumpToContact, onJumpToCalculator 
         id="process"
         className="relative py-20 lg:py-24 bg-[#cdd7cf] dark:bg-[#101720] overflow-hidden transition-colors"
       >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14">
           <SectionHeader
             badge="How It Works"
             title="7-Step Solar"

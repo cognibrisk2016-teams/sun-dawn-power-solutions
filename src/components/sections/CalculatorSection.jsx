@@ -134,7 +134,7 @@ export function CalculatorSection({ onUseQuoteInForm }) {
       id="calculator"
       className="relative py-20 lg:py-24 bg-[#cdd7cf] dark:bg-[#101720] overflow-hidden transition-colors"
     >
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14">
         <SectionHeader
           badge="Solar Calculator"
           title="Solar Savings &"

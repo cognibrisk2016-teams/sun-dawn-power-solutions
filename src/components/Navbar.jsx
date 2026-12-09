@@ -72,7 +72,7 @@ export function Navbar() {
           : 'py-2.5 bg-[#d8dfd9]/94 backdrop-blur-xl border-b border-[#b3c2b6]'
       }`}
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4">
+      <div className="w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14 flex items-center justify-between gap-4">
         <a
           href="#home"
           onClick={(e) => {
@@ -145,7 +145,7 @@ export function Navbar() {
             transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }}
             className="xl:hidden overflow-hidden bg-[#f4f6f4]/98 backdrop-blur-xl border-b border-[#c7d1c8]"
           >
-            <div className="max-w-7xl mx-auto px-4 py-4 flex flex-col gap-1">
+            <div className="w-full max-w-[1600px] mx-auto px-4 sm:px-6 py-4 flex flex-col gap-1">
               {NAV_ITEMS.map((item, idx) => {
                 const isActive = location.pathname === '/' && activeSection === item.id;
                 return (
