@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <rect width="120" height="120" rx="28" fill="#0B1610"/>
+  <!-- Sun rays -->
+  <path d="M60 12L63.5 28H56.5L60 12Z" fill="#F5B81D"/>
+  <path d="M40 16L48 30L42 32.5L40 16Z" fill="#F5B81D"/>
+  <path d="M80 16L78 32.5L72 30L80 16Z" fill="#F5B81D"/>
+  <path d="M24 27L38 37.5L33.5 42L24 27Z" fill="#F5B81D"/>
+  <path d="M96 27L86.5 42L82 37.5L96 27Z" fill="#F5B81D"/>
+  <!-- Rising Sun Dome -->
+  <path d="M38 56C38 43.8497 47.8497 34 60 34C72.1503 34 82 43.8497 82 56H38Z" fill="#F5B81D"/>
+  <!-- Emerald Leaf -->
+  <path d="M22 46C22 72 36 94 56 100C54 78 44 62 22 46Z" fill="#16A34A"/>
+  <path d="M27 56C38 66 47 80 51 95" stroke="#0B1610" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Solar Panel Grid -->
+  <path d="M58 60H96C94 82 79 98 59 101L58 60Z" fill="#14532D"/>
+  <path d="M58 72H94M59 85H87M72 60L69 98M84 60L80 93" stroke="#84CC16" stroke-width="2.4" stroke-linecap="round"/>
+</svg>
