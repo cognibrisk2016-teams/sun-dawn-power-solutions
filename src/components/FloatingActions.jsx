@@ -28,7 +28,7 @@ export function FloatingActions() {
             whileTap={{ scale: 0.94 }}
             onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
             aria-label="Back to top"
-            className="w-10 h-10 rounded-full flex items-center justify-center bg-white/95 dark:bg-[#141d28]/95 backdrop-blur-md border border-slate-900/10 dark:border-white/15 text-[#141c24] dark:text-[#e5aa3d] shadow-md cursor-pointer"
+            className="w-10 h-10 rounded-full flex items-center justify-center bg-[#dde5de]/95 backdrop-blur-md border border-[#96a99a] text-[#141f18] shadow-md cursor-pointer"
           >
             <ArrowUp className="w-4 h-4" />
           </motion.button>

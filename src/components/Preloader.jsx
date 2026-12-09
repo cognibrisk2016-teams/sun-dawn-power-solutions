@@ -20,7 +20,7 @@ export function Preloader() {
         <motion.div
           initial={{ opacity: 1 }}
           exit={{ opacity: 0, transition: { duration: 0.28, ease: 'easeOut' } }}
-          className="fixed inset-0 z-[100] pointer-events-none flex flex-col items-center justify-center bg-[#efece6] dark:bg-[#0b1015]"
+          className="fixed inset-0 z-[100] pointer-events-none flex flex-col items-center justify-center bg-[#bcc8be]"
           aria-hidden="true"
         >
           <motion.div
@@ -31,10 +31,10 @@ export function Preloader() {
           >
             <SunDawnLogo size="lg" showText={false} />
             <div className="text-center">
-              <p className="font-display font-semibold tracking-widest text-sm text-[#141c24] dark:text-[#f3f6f9]">
+              <p className="font-display font-semibold tracking-widest text-sm text-[#141f18]">
                 SUN DAWN POWER SOLUTIONS
               </p>
-              <div className="mt-2.5 w-36 h-1 rounded-full bg-slate-900/10 dark:bg-white/10 overflow-hidden mx-auto">
+              <div className="mt-2.5 w-36 h-1 rounded-full bg-[#141f18]/15 overflow-hidden mx-auto">
                 <motion.div
                   initial={{ x: '-100%' }}
                   animate={{ x: '0%' }}

@@ -132,7 +132,7 @@ export function CalculatorSection({ onUseQuoteInForm }) {
   return (
     <section
       id="calculator"
-      className="relative py-20 lg:py-24 bg-[#cdd7cf] dark:bg-[#101720] overflow-hidden transition-colors"
+      className="relative py-20 lg:py-24 bg-[#b0beb3] overflow-hidden transition-colors"
     >
       <div className="w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14">
         <SectionHeader
@@ -146,15 +146,15 @@ export function CalculatorSection({ onUseQuoteInForm }) {
           {/* Left Minimal Inputs Card */}
           <SolarReveal
             direction="right"
-            className="lg:col-span-5 p-6 sm:p-7 rounded-3xl bg-[#f4f6f4] dark:bg-[#151e28] border border-[#b6c4b9] dark:border-white/10 hover:border-[#2e7d5b] dark:hover:border-[#4caf82] transition-colors flex flex-col justify-between space-y-6"
+            className="lg:col-span-5 p-6 sm:p-7 rounded-3xl bg-[#dde5de] border border-[#96a99a] hover:border-[#2e7d5b] transition-colors flex flex-col justify-between space-y-6"
           >
             <div className="space-y-6">
               {/* Property Type */}
               <div>
-                <span className="block text-[11px] font-semibold uppercase tracking-wider text-[#435248] dark:text-[#9aa7b4] mb-2.5">
+                <span className="block text-[11px] font-semibold uppercase tracking-wider text-[#2c3b32] mb-2.5">
                   Property Type
                 </span>
-                <div className="grid grid-cols-3 gap-1.5 p-1 rounded-2xl bg-[#dfe6e0] dark:bg-[#0b1015] border border-[#c7d1c8] dark:border-white/10">
+                <div className="grid grid-cols-3 gap-1.5 p-1 rounded-2xl bg-[#c9d6cc] border border-[#96a99a]">
                   {PROPERTY_TYPES.map((pt) => {
                     const Icon = pt.icon;
                     const active = propertyType === pt.id;
@@ -169,8 +169,8 @@ export function CalculatorSection({ onUseQuoteInForm }) {
                         }}
                         className={`flex items-center justify-center gap-1.5 py-2.5 px-2 rounded-xl text-xs font-semibold transition-all cursor-pointer ${
                           active
-                            ? 'bg-[#1c4d38] dark:bg-[#e2a84b] text-white dark:text-[#0b1015] shadow-sm'
-                            : 'text-[#435248] dark:text-[#9aa7b4] hover:text-[#141f18] dark:hover:text-white'
+                            ? 'bg-[#1c4d38] text-white shadow-sm'
+                            : 'text-[#2c3b32] hover:text-[#141f18]'
                         }`}
                       >
                         <Icon className="w-3.5 h-3.5" />
@@ -186,12 +186,12 @@ export function CalculatorSection({ onUseQuoteInForm }) {
                 <div className="flex items-center justify-between gap-2 mb-2.5">
                   <label
                     htmlFor="calc-bill"
-                    className="text-[11px] font-semibold uppercase tracking-wider text-[#435248] dark:text-[#9aa7b4]"
+                    className="text-[11px] font-semibold uppercase tracking-wider text-[#2c3b32]"
                   >
                     Monthly Electricity Bill
                   </label>
-                  <div className="flex items-center gap-1 px-3 py-1.5 rounded-xl bg-[#e7ebe7] dark:bg-[#0b1015] border border-[#c7d1c8] dark:border-white/15">
-                    <span className="text-xs font-semibold text-[#435248] dark:text-[#9aa7b4]">₹</span>
+                  <div className="flex items-center gap-1 px-3 py-1.5 rounded-xl bg-[#ced8d0] border border-[#96a99a]">
+                    <span className="text-xs font-semibold text-[#2c3b32]">₹</span>
                     <input
                       id="calc-bill-num"
                       type="number"
@@ -200,7 +200,7 @@ export function CalculatorSection({ onUseQuoteInForm }) {
                       step={500}
                       value={monthlyBill}
                       onChange={(e) => setMonthlyBill(Math.max(500, Number(e.target.value) || 0))}
-                      className="w-20 bg-transparent text-right font-display font-bold text-sm text-[#141f18] dark:text-white focus:outline-none"
+                      className="w-20 bg-transparent text-right font-display font-bold text-sm text-[#141f18] focus:outline-none"
                     />
                   </div>
                 </div>
@@ -213,7 +213,7 @@ export function CalculatorSection({ onUseQuoteInForm }) {
                   step={500}
                   value={Math.min(monthlyBill, propertyType === 'home' ? 20000 : 200000)}
                   onChange={(e) => setMonthlyBill(Number(e.target.value))}
-                  className="w-full solar-slider bg-[#c7d1c8] dark:bg-white/15"
+                  className="w-full solar-slider bg-[#a3b5a7]"
                 />
 
                 {/* Quick Preset Chips */}
@@ -227,8 +227,8 @@ export function CalculatorSection({ onUseQuoteInForm }) {
                         onClick={() => setMonthlyBill(val)}
                         className={`px-2.5 py-1 rounded-full text-[11px] font-semibold border transition-colors cursor-pointer ${
                           isSelected
-                            ? 'bg-[#1c4d38] dark:bg-[#e2a84b] text-white dark:text-[#0b1015] border-transparent'
-                            : 'bg-[#e7ebe7] dark:bg-white/[0.04] text-[#435248] dark:text-[#9aa7b4] border-[#c7d1c8] dark:border-white/10 hover:border-[#2e7d5b]'
+                            ? 'bg-[#1c4d38] text-white border-transparent'
+                            : 'bg-[#ced8d0] text-[#2c3b32] border-[#96a99a] hover:border-[#2e7d5b]'
                         }`}
                       >
                         ₹{val.toLocaleString('en-IN')}
@@ -239,19 +239,19 @@ export function CalculatorSection({ onUseQuoteInForm }) {
               </div>
 
               {/* Per-Unit Rate */}
-              <div className="pt-4 border-t border-[#d6ded7] dark:border-white/10">
+              <div className="pt-4 border-t border-[#b4c2b7]">
                 <div className="flex items-center justify-between gap-2 mb-2">
-                  <span className="text-[11px] font-semibold uppercase tracking-wider text-[#435248] dark:text-[#9aa7b4]">
+                  <span className="text-[11px] font-semibold uppercase tracking-wider text-[#2c3b32]">
                     Per-Unit Rate
                   </span>
-                  <div className="inline-flex rounded-full p-0.5 bg-[#dfe6e0] dark:bg-[#0b1015] border border-[#c7d1c8] dark:border-white/10 text-[11px] font-semibold">
+                  <div className="inline-flex rounded-full p-0.5 bg-[#c9d6cc] border border-[#96a99a] text-[11px] font-semibold">
                     <button
                       type="button"
                       onClick={() => setRateMode('auto')}
                       className={`px-2.5 py-1 rounded-full cursor-pointer transition-colors ${
                         rateMode === 'auto'
-                          ? 'bg-[#1c4d38] dark:bg-[#e2a84b] text-white dark:text-[#0b1015]'
-                          : 'text-[#435248] dark:text-[#9aa7b4]'
+                          ? 'bg-[#1c4d38] text-white'
+                          : 'text-[#2c3b32]'
                       }`}
                     >
                       Auto ₹{propertyType === 'home' ? '12.5' : '18.5'}
@@ -261,8 +261,8 @@ export function CalculatorSection({ onUseQuoteInForm }) {
                       onClick={() => setRateMode('custom')}
                       className={`px-2.5 py-1 rounded-full cursor-pointer transition-colors ${
                         rateMode === 'custom'
-                          ? 'bg-[#1c4d38] dark:bg-[#e2a84b] text-white dark:text-[#0b1015]'
-                          : 'text-[#435248] dark:text-[#9aa7b4]'
+                          ? 'bg-[#1c4d38] text-white'
+                          : 'text-[#2c3b32]'
                       }`}
                     >
                       Custom
@@ -279,18 +279,18 @@ export function CalculatorSection({ onUseQuoteInForm }) {
                     value={customRate}
                     onChange={(e) => setCustomRate(e.target.value)}
                     placeholder="Bill ÷ units from your MSEDCL bill"
-                    className="w-full px-3.5 py-2 rounded-xl font-semibold text-sm bg-[#e7ebe7] dark:bg-[#0b1015] border border-[#c7d1c8] dark:border-white/15 text-[#141f18] dark:text-white focus:outline-none focus:ring-2 focus:ring-[#2e7d5b]"
+                    className="w-full px-3.5 py-2 rounded-xl font-semibold text-sm bg-[#ced8d0] border border-[#96a99a] text-[#141f18] focus:outline-none focus:ring-2 focus:ring-[#2e7d5b]"
                   />
                 ) : (
-                  <p className="text-xs text-[#435248] dark:text-[#9aa7b4]">
+                  <p className="text-xs text-[#2c3b32]">
                     Estimated usage: <strong>~{results.monthlyUnitsUsed} units/month</strong> at ₹{activeRate}/unit
                   </p>
                 )}
               </div>
             </div>
 
-            <div className="pt-4 border-t border-[#d6ded7] dark:border-white/10 flex items-start gap-2 text-[11px] text-[#55645a] dark:text-[#8e9ba8]">
-              <Info className="w-3.5 h-3.5 text-[#1c4d38] dark:text-[#e2a84b] shrink-0 mt-0.5" />
+            <div className="pt-4 border-t border-[#b4c2b7] flex items-start gap-2 text-[11px] text-[#3f5046]">
+              <Info className="w-3.5 h-3.5 text-[#1c4d38] shrink-0 mt-0.5" />
               <span>
                 Indicative estimates only. Final capacity, pricing, and subsidy are confirmed after a free rooftop site survey.
               </span>
@@ -300,34 +300,34 @@ export function CalculatorSection({ onUseQuoteInForm }) {
           {/* Right Standard Executive Summary Card */}
           <SolarReveal
             direction="left"
-            className="lg:col-span-7 p-6 sm:p-8 rounded-3xl bg-[#f4f6f4] dark:bg-[#151e28] border border-[#b6c4b9] dark:border-white/10 hover:border-[#2e7d5b] dark:hover:border-[#4caf82] transition-colors flex flex-col justify-between"
+            className="lg:col-span-7 p-6 sm:p-8 rounded-3xl bg-[#dde5de] border border-[#96a99a] hover:border-[#2e7d5b] transition-colors flex flex-col justify-between"
           >
             <div>
               {/* Top Recommendation Row */}
-              <div className="flex flex-wrap items-start justify-between gap-4 pb-6 border-b border-[#d6ded7] dark:border-white/10">
+              <div className="flex flex-wrap items-start justify-between gap-4 pb-6 border-b border-[#b4c2b7]">
                 <div>
-                  <span className="text-[11px] font-semibold uppercase tracking-widest text-[#1c4d38] dark:text-[#e2a84b]">
+                  <span className="text-[11px] font-semibold uppercase tracking-widest text-[#184431]">
                     Recommended Solar System
                   </span>
-                  <div className="font-display text-3xl sm:text-4xl font-bold text-[#141f18] dark:text-white mt-1">
+                  <div className="font-display text-3xl sm:text-4xl font-bold text-[#141f18] mt-1">
                     <AnimatedCounter
                       value={results.recommendedKw}
                       decimals={results.recommendedKw % 1 === 0 ? 0 : 1}
                       suffix=" kW"
                     />
                   </div>
-                  <p className="text-xs text-[#435248] dark:text-[#9aa7b4] mt-1">
+                  <p className="text-xs text-[#2c3b32] mt-1">
                     ~{results.generatedMonthlyUnits} units/mo generation • {results.roofSpaceSqFt} sq ft shadow-free roof
                   </p>
                 </div>
 
-                <div className="px-4 py-2.5 rounded-2xl bg-[#e1ede4] dark:bg-[#13261e] border border-[#b6c4b9] dark:border-[#4caf82]/40 text-right">
-                  <p className="text-[11px] font-semibold uppercase tracking-wider text-[#1c4d38] dark:text-[#69c49b]">
+                <div className="px-4 py-2.5 rounded-2xl bg-[#c3dcc9] border border-[#84a98f] text-right">
+                  <p className="text-[11px] font-semibold uppercase tracking-wider text-[#184431]">
                     Payback Period
                   </p>
-                  <p className="font-display text-xl font-bold text-[#141f18] dark:text-white">
+                  <p className="font-display text-xl font-bold text-[#141f18]">
                     {results.paybackMonths} mos{' '}
-                    <span className="text-xs font-medium text-[#435248] dark:text-[#9aa7b4]">
+                    <span className="text-xs font-medium text-[#2c3b32]">
                       ({results.paybackYears} yrs)
                     </span>
                   </p>
@@ -335,19 +335,19 @@ export function CalculatorSection({ onUseQuoteInForm }) {
               </div>
 
               {/* Clean 3-Line Financial Table */}
-              <div className="py-5 space-y-3 border-b border-[#d6ded7] dark:border-white/10 text-sm">
+              <div className="py-5 space-y-3 border-b border-[#b4c2b7] text-sm">
                 <div className="flex items-center justify-between">
-                  <span className="text-[#435248] dark:text-[#9aa7b4]">Estimated System Price</span>
-                  <span className="font-display font-semibold text-[#141f18] dark:text-white">
+                  <span className="text-[#2c3b32]">Estimated System Price</span>
+                  <span className="font-display font-semibold text-[#141f18]">
                     <AnimatedCounter value={results.systemPrice} prefix="₹" />
                   </span>
                 </div>
 
                 <div className="flex items-center justify-between">
-                  <span className="text-[#435248] dark:text-[#9aa7b4]">
+                  <span className="text-[#2c3b32]">
                     {propertyType === 'home' ? 'PM Surya Ghar Subsidy*' : 'Government Subsidy (Home Only)'}
                   </span>
-                  <span className="font-display font-semibold text-[#1c4d38] dark:text-[#69c49b]">
+                  <span className="font-display font-semibold text-[#184431]">
                     {propertyType === 'home' ? (
                       <AnimatedCounter value={results.subsidy} prefix="- ₹" />
                     ) : (
@@ -356,11 +356,11 @@ export function CalculatorSection({ onUseQuoteInForm }) {
                   </span>
                 </div>
 
-                <div className="pt-2.5 border-t border-dashed border-[#c7d1c8] dark:border-white/15 flex items-center justify-between">
-                  <span className="font-semibold text-[#141f18] dark:text-white">
+                <div className="pt-2.5 border-t border-dashed border-[#96a99a] flex items-center justify-between">
+                  <span className="font-semibold text-[#141f18]">
                     Net Cost (Customer Pays)
                   </span>
-                  <span className="font-display text-2xl font-bold text-[#1c4d38] dark:text-[#e2a84b]">
+                  <span className="font-display text-2xl font-bold text-[#184431]">
                     <AnimatedCounter value={results.customerPays} prefix="₹" />
                   </span>
                 </div>
@@ -369,39 +369,39 @@ export function CalculatorSection({ onUseQuoteInForm }) {
               {/* Minimal 4-Metric Hairline Strip */}
               <div className="py-5 grid grid-cols-2 sm:grid-cols-4 gap-4">
                 <div>
-                  <p className="text-[11px] text-[#55645a] dark:text-[#8e9ba8]">Monthly Saving</p>
-                  <p className="font-display text-base sm:text-lg font-bold text-[#141f18] dark:text-white mt-0.5">
+                  <p className="text-[11px] text-[#3f5046]">Monthly Saving</p>
+                  <p className="font-display text-base sm:text-lg font-bold text-[#141f18] mt-0.5">
                     <AnimatedCounter value={results.monthlySaving} prefix="₹" />
                   </p>
-                  <p className="text-[11px] text-[#1c4d38] dark:text-[#69c49b]">
+                  <p className="text-[11px] text-[#184431]">
                     ₹{results.yearlySaving.toLocaleString('en-IN')}/yr
                   </p>
                 </div>
 
                 <div>
-                  <p className="text-[11px] text-[#55645a] dark:text-[#8e9ba8]">30-Yr Saving</p>
-                  <p className="font-display text-base sm:text-lg font-bold text-[#141f18] dark:text-white mt-0.5">
+                  <p className="text-[11px] text-[#3f5046]">30-Yr Saving</p>
+                  <p className="font-display text-base sm:text-lg font-bold text-[#141f18] mt-0.5">
                     <AnimatedCounter value={results.lifetimeSaving} prefix="₹" />
                   </p>
-                  <p className="text-[11px] text-[#55645a] dark:text-[#8e9ba8]">Lifetime output</p>
+                  <p className="text-[11px] text-[#3f5046]">Lifetime output</p>
                 </div>
 
                 <div>
-                  <p className="text-[11px] text-[#55645a] dark:text-[#8e9ba8]">Easy EMI*</p>
-                  <p className="font-display text-base sm:text-lg font-bold text-[#141f18] dark:text-white mt-0.5">
+                  <p className="text-[11px] text-[#3f5046]">Easy EMI*</p>
+                  <p className="font-display text-base sm:text-lg font-bold text-[#141f18] mt-0.5">
                     <AnimatedCounter value={results.monthlyEmi} prefix="₹" suffix="/mo" />
                   </p>
-                  <p className="text-[11px] text-[#55645a] dark:text-[#8e9ba8]">
+                  <p className="text-[11px] text-[#3f5046]">
                     10% down (₹{results.downPayment.toLocaleString('en-IN')})
                   </p>
                 </div>
 
                 <div>
-                  <p className="text-[11px] text-[#55645a] dark:text-[#8e9ba8]">CO₂ Impact / Yr</p>
-                  <p className="font-display text-base sm:text-lg font-bold text-[#141f18] dark:text-white mt-0.5">
+                  <p className="text-[11px] text-[#3f5046]">CO₂ Impact / Yr</p>
+                  <p className="font-display text-base sm:text-lg font-bold text-[#141f18] mt-0.5">
                     <AnimatedCounter value={results.co2SavedKgYear} suffix=" kg" />
                   </p>
-                  <p className="text-[11px] text-[#1c4d38] dark:text-[#69c49b]">
+                  <p className="text-[11px] text-[#184431]">
                     ≈ {results.treesEquivalent} trees
                   </p>
                 </div>
@@ -409,8 +409,8 @@ export function CalculatorSection({ onUseQuoteInForm }) {
             </div>
 
             {/* Bottom CTA */}
-            <div className="pt-4 border-t border-[#d6ded7] dark:border-white/10 flex flex-wrap items-center justify-between gap-3">
-              <span className="text-xs text-[#435248] dark:text-[#9aa7b4]">
+            <div className="pt-4 border-t border-[#b4c2b7] flex flex-wrap items-center justify-between gap-3">
+              <span className="text-xs text-[#2c3b32]">
                 EMI modeled at 10% p.a. over 120 months
               </span>
               <MagneticButton

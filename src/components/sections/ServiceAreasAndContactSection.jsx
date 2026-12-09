@@ -114,7 +114,7 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
       {/* Single Branch Location & Interactive Map: Trimurti Nagar, Nagpur */}
       <section
         id="service-areas"
-        className="relative py-20 lg:py-24 bg-[#e7ebe7] dark:bg-[#0b1015] overflow-hidden transition-colors"
+        className="relative py-20 lg:py-24 bg-[#bcc8be] overflow-hidden transition-colors"
       >
         <div className="w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14">
           <SectionHeader
@@ -125,34 +125,34 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
           />
 
           <div className="grid lg:grid-cols-12 gap-6 items-stretch">
-            <div className="lg:col-span-5 flex flex-col justify-between p-6 sm:p-8 rounded-3xl bg-[#e9eeea] dark:bg-[#151e28] border border-[#b6c4b9] dark:border-white/10 hover:bg-[#dce9df] hover:border-[#2e7d5b] dark:hover:bg-[#13261e] dark:hover:border-[#4caf82] transition-all">
+            <div className="lg:col-span-5 flex flex-col justify-between p-6 sm:p-8 rounded-3xl bg-[#dde5de] border border-[#96a99a] hover:bg-[#c3dcc9] hover:border-[#2e7d5b] transition-all">
               <div className="space-y-4">
-                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-semibold uppercase tracking-wider bg-[#1c4d38] dark:bg-[#e2a84b] text-[#f4f6f4] dark:text-[#0b1015]">
+                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-semibold uppercase tracking-wider bg-[#1c4d38] text-white">
                   <MapPin className="w-3.5 h-3.5" />
                   {officeArea.badge}
                 </span>
 
-                <h3 className="font-display text-2xl font-bold text-[#141f18] dark:text-white">
+                <h3 className="font-display text-2xl font-bold text-[#141f18]">
                   {officeArea.name}
                 </h3>
 
-                <p className="text-sm text-[#435248] dark:text-[#9aa7b4] leading-relaxed">
+                <p className="text-sm text-[#2c3b32] leading-relaxed">
                   {officeArea.coverage}
                 </p>
 
-                <div className="pt-3 border-t border-[#c7d1c8] dark:border-white/10 space-y-2.5 text-sm">
-                  <div className="flex items-start gap-2.5 text-[#141f18] dark:text-slate-200">
-                    <UserCheck className="w-4 h-4 text-[#1c4d38] dark:text-[#e2a84b] shrink-0 mt-1" />
+                <div className="pt-3 border-t border-[#b4c2b7] space-y-2.5 text-sm">
+                  <div className="flex items-start gap-2.5 text-[#141f18]">
+                    <UserCheck className="w-4 h-4 text-[#184431] shrink-0 mt-1" />
                     <span>
                       <strong>{COMPANY_INFO.director}</strong> ({COMPANY_INFO.directorRole})
                     </span>
                   </div>
-                  <div className="flex items-start gap-2.5 text-[#141f18] dark:text-slate-200">
-                    <Clock className="w-4 h-4 text-[#1c4d38] dark:text-[#e2a84b] shrink-0 mt-1" />
+                  <div className="flex items-start gap-2.5 text-[#141f18]">
+                    <Clock className="w-4 h-4 text-[#184431] shrink-0 mt-1" />
                     <span>{COMPANY_INFO.hours} • {officeArea.responseTime}</span>
                   </div>
-                  <div className="flex items-start gap-2.5 text-[#141f18] dark:text-slate-200">
-                    <PhoneCall className="w-4 h-4 text-[#1c4d38] dark:text-[#e2a84b] shrink-0 mt-1" />
+                  <div className="flex items-start gap-2.5 text-[#141f18]">
+                    <PhoneCall className="w-4 h-4 text-[#184431] shrink-0 mt-1" />
                     <a href={COMPANY_INFO.phoneHref} className="font-semibold hover:underline">
                       {COMPANY_INFO.phoneDisplay} ({COMPANY_INFO.phoneRaw})
                     </a>
@@ -160,14 +160,14 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
                 </div>
               </div>
 
-              <div className="pt-6 mt-6 border-t border-[#c7d1c8] dark:border-white/10 flex flex-wrap gap-3">
+              <div className="pt-6 mt-6 border-t border-[#b4c2b7] flex flex-wrap gap-3">
                 <button
                   type="button"
                   onClick={() => {
                     setForm((prev) => ({ ...prev, city: 'Trimurti Nagar, Nagpur' }));
                     document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
                   }}
-                  className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full text-xs font-semibold bg-[#1c4d38] dark:bg-[#e2a84b] text-[#f4f6f4] dark:text-[#0b1015] hover:opacity-95 cursor-pointer"
+                  className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full text-xs font-semibold bg-[#1c4d38] text-white hover:opacity-95 cursor-pointer"
                 >
                   <span>Book Site Survey</span>
                   <ArrowRight className="w-3.5 h-3.5" />
@@ -176,7 +176,7 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
                   href={`https://www.google.com/maps/search/?api=1&query=${OFFICE_MAP_QUERY}`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full text-xs font-semibold border border-[#b6c4b9] dark:border-white/15 text-[#141f18] dark:text-[#e2a84b] hover:bg-black/5 dark:hover:bg-white/5"
+                  className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full text-xs font-semibold border border-[#96a99a] text-[#141f18] hover:bg-black/5"
                 >
                   <span>Directions</span>
                   <ExternalLink className="w-3.5 h-3.5" />
@@ -184,30 +184,30 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
               </div>
             </div>
 
-            <div className="lg:col-span-7 flex flex-col rounded-3xl overflow-hidden bg-[#e9eeea] dark:bg-[#151e28] border border-[#b6c4b9] dark:border-white/10 shadow-sm">
-              <div className="px-5 py-3.5 border-b border-[#c7d1c8] dark:border-white/10 flex flex-wrap items-center justify-between gap-3">
-                <div className="flex items-center gap-2 text-xs font-semibold text-[#141f18] dark:text-white">
-                  <MapPin className="w-4 h-4 text-[#1c4d38] dark:text-[#e2a84b]" />
+            <div className="lg:col-span-7 flex flex-col rounded-3xl overflow-hidden bg-[#dde5de] border border-[#96a99a] shadow-sm">
+              <div className="px-5 py-3.5 border-b border-[#b4c2b7] flex flex-wrap items-center justify-between gap-3">
+                <div className="flex items-center gap-2 text-xs font-semibold text-[#141f18]">
+                  <MapPin className="w-4 h-4 text-[#184431]" />
                   <span>{COMPANY_INFO.address}</span>
                 </div>
                 <a
                   href={`https://www.google.com/maps/search/?api=1&query=${OFFICE_MAP_QUERY}`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 text-xs font-semibold text-[#1c4d38] dark:text-[#e2a84b] hover:underline"
+                  className="inline-flex items-center gap-1 text-xs font-semibold text-[#184431] hover:underline"
                 >
                   <span>Open in Maps</span>
                   <ExternalLink className="w-3.5 h-3.5" />
                 </a>
               </div>
 
-              <div className="relative flex-1 min-h-[340px] sm:min-h-[380px] bg-[#d8dfd9] dark:bg-[#0b1015]">
+              <div className="relative flex-1 min-h-[340px] sm:min-h-[380px] bg-[#b0beb3]">
                 <iframe
                   title="Sun Dawn Power Solutions - Trimurti Nagar Nagpur Map"
                   src={`https://maps.google.com/maps?q=${OFFICE_MAP_QUERY}&t=&z=15&ie=UTF8&iwloc=&output=embed`}
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
-                  className="w-full h-full min-h-[340px] sm:min-h-[380px] border-0 dark:grayscale-[25%] dark:invert-[90%] dark:contrast-[92%]"
+                  className="w-full h-full min-h-[340px] sm:min-h-[380px] border-0"
                 />
               </div>
             </div>
@@ -218,7 +218,7 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
       {/* Contact & Free Solar Quote Section */}
       <section
         id="contact"
-        className="relative py-20 lg:py-28 bg-[#cdd7cf] dark:bg-[#101720] solar-glow-light dark:solar-glow-dark overflow-hidden transition-colors"
+        className="relative py-20 lg:py-28 bg-[#b0beb3] solar-glow-light overflow-hidden transition-colors"
       >
         <div className="w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14">
           <SectionHeader
@@ -314,11 +314,11 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
               <form
                 onSubmit={handleSubmit}
                 noValidate
-                className="p-6 sm:p-8 rounded-3xl bg-[#f4f6f4] dark:bg-[#151e28] border border-[#b6c4b9] dark:border-white/10 shadow-sm space-y-5"
+                className="p-6 sm:p-8 rounded-3xl bg-[#dde5de] border border-[#96a99a] shadow-sm space-y-5"
               >
                 {prefillData?.sourceLabel && (
-                  <div className="flex items-center justify-between gap-3 px-4 py-2.5 rounded-xl bg-[#e1ede4] dark:bg-white/[0.05] border border-[#b6c4b9] dark:border-white/10 text-xs">
-                    <span className="inline-flex items-center gap-2 font-medium text-[#1c4d38] dark:text-[#e2a84b]">
+                  <div className="flex items-center justify-between gap-3 px-4 py-2.5 rounded-xl bg-[#c3dcc9] border border-[#84a98f] text-xs">
+                    <span className="inline-flex items-center gap-2 font-medium text-[#184431]">
                       <Link2 className="w-3.5 h-3.5 shrink-0" />
                       Linked from: <strong>{prefillData.sourceLabel}</strong>
                     </span>
@@ -327,7 +327,7 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
                         type="button"
                         onClick={onClearPrefill}
                         aria-label="Clear linked selection"
-                        className="text-[#435248] dark:text-[#9aa7b4] hover:text-[#141f18] dark:hover:text-white cursor-pointer"
+                        className="text-[#2c3b32] hover:text-[#141f18] cursor-pointer"
                       >
                         <X className="w-3.5 h-3.5" />
                       </button>
@@ -338,8 +338,8 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
                 <div className="grid sm:grid-cols-2 gap-4">
                   {/* Full Name */}
                   <div>
-                    <label className="block text-xs font-semibold text-[#141f18] dark:text-[#cbd5e1] mb-1.5">
-                      Full Name <span className="text-rose-500">*</span>
+                    <label className="block text-xs font-semibold text-[#141f18] mb-1.5">
+                      Full Name <span className="text-rose-600">*</span>
                     </label>
                     <input
                       type="text"
@@ -347,10 +347,10 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
                       placeholder="e.g. Rahul Deshmukh"
                       value={form.fullName}
                       onChange={(e) => setForm({ ...form, fullName: e.target.value })}
-                      className="w-full px-4 py-3 rounded-xl text-sm bg-white dark:bg-[#0b1015] border border-[#cbd5e1] dark:border-white/15 text-[#141f18] dark:text-white placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-[#16a34a]"
+                      className="w-full px-4 py-3 rounded-xl text-sm bg-[#ecf1ed] border border-[#96a99a] text-[#141f18] placeholder:text-[#55665c] focus:outline-none focus:ring-2 focus:ring-[#16a34a]"
                     />
                     {errors.fullName && (
-                      <p className="mt-1 text-xs text-rose-500 flex items-center gap-1">
+                      <p className="mt-1 text-xs text-rose-600 flex items-center gap-1">
                         <AlertCircle className="w-3.5 h-3.5" />
                         {errors.fullName}
                       </p>
@@ -359,8 +359,8 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
 
                   {/* Phone Number */}
                   <div>
-                    <label className="block text-xs font-semibold text-[#141f18] dark:text-[#cbd5e1] mb-1.5">
-                      Phone Number <span className="text-rose-500">*</span>
+                    <label className="block text-xs font-semibold text-[#141f18] mb-1.5">
+                      Phone Number <span className="text-rose-600">*</span>
                     </label>
                     <input
                       type="tel"
@@ -368,10 +368,10 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
                       placeholder="10-digit mobile number"
                       value={form.mobile}
                       onChange={(e) => setForm({ ...form, mobile: e.target.value })}
-                      className="w-full px-4 py-3 rounded-xl text-sm bg-white dark:bg-[#0b1015] border border-[#cbd5e1] dark:border-white/15 text-[#141f18] dark:text-white placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-[#16a34a]"
+                      className="w-full px-4 py-3 rounded-xl text-sm bg-[#ecf1ed] border border-[#96a99a] text-[#141f18] placeholder:text-[#55665c] focus:outline-none focus:ring-2 focus:ring-[#16a34a]"
                     />
                     {errors.mobile && (
-                      <p className="mt-1 text-xs text-rose-500 flex items-center gap-1">
+                      <p className="mt-1 text-xs text-rose-600 flex items-center gap-1">
                         <AlertCircle className="w-3.5 h-3.5" />
                         {errors.mobile}
                       </p>
@@ -380,8 +380,8 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
 
                   {/* Email */}
                   <div>
-                    <label className="block text-xs font-semibold text-[#141f18] dark:text-[#cbd5e1] mb-1.5">
-                      Email <span className="text-rose-500">*</span>
+                    <label className="block text-xs font-semibold text-[#141f18] mb-1.5">
+                      Email <span className="text-rose-600">*</span>
                     </label>
                     <input
                       type="email"
@@ -389,10 +389,10 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
                       placeholder="you@example.com"
                       value={form.email}
                       onChange={(e) => setForm({ ...form, email: e.target.value })}
-                      className="w-full px-4 py-3 rounded-xl text-sm bg-white dark:bg-[#0b1015] border border-[#cbd5e1] dark:border-white/15 text-[#141f18] dark:text-white placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-[#16a34a]"
+                      className="w-full px-4 py-3 rounded-xl text-sm bg-[#ecf1ed] border border-[#96a99a] text-[#141f18] placeholder:text-[#55665c] focus:outline-none focus:ring-2 focus:ring-[#16a34a]"
                     />
                     {errors.email && (
-                      <p className="mt-1 text-xs text-rose-500 flex items-center gap-1">
+                      <p className="mt-1 text-xs text-rose-600 flex items-center gap-1">
                         <AlertCircle className="w-3.5 h-3.5" />
                         {errors.email}
                       </p>
@@ -401,8 +401,8 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
 
                   {/* City / Area */}
                   <div>
-                    <label className="block text-xs font-semibold text-[#141f18] dark:text-[#cbd5e1] mb-1.5">
-                      City / Area <span className="text-rose-500">*</span>
+                    <label className="block text-xs font-semibold text-[#141f18] mb-1.5">
+                      City / Area <span className="text-rose-600">*</span>
                     </label>
                     <input
                       type="text"
@@ -410,10 +410,10 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
                       placeholder="e.g. Manish Nagar, Nagpur"
                       value={form.city}
                       onChange={(e) => setForm({ ...form, city: e.target.value })}
-                      className="w-full px-4 py-3 rounded-xl text-sm bg-white dark:bg-[#0b1015] border border-[#cbd5e1] dark:border-white/15 text-[#141f18] dark:text-white placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-[#16a34a]"
+                      className="w-full px-4 py-3 rounded-xl text-sm bg-[#ecf1ed] border border-[#96a99a] text-[#141f18] placeholder:text-[#55665c] focus:outline-none focus:ring-2 focus:ring-[#16a34a]"
                     />
                     {errors.city && (
-                      <p className="mt-1 text-xs text-rose-500 flex items-center gap-1">
+                      <p className="mt-1 text-xs text-rose-600 flex items-center gap-1">
                         <AlertCircle className="w-3.5 h-3.5" />
                         {errors.city}
                       </p>
@@ -422,14 +422,14 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
 
                   {/* Service Required */}
                   <div>
-                    <label className="block text-xs font-semibold text-[#141f18] dark:text-[#cbd5e1] mb-1.5">
-                      Service Required <span className="text-rose-500">*</span>
+                    <label className="block text-xs font-semibold text-[#141f18] mb-1.5">
+                      Service Required <span className="text-rose-600">*</span>
                     </label>
                     <select
                       required
                       value={form.serviceRequired}
                       onChange={(e) => setForm({ ...form, serviceRequired: e.target.value })}
-                      className="w-full px-4 py-3 rounded-xl text-sm bg-white dark:bg-[#0b1015] border border-[#cbd5e1] dark:border-white/15 text-[#141f18] dark:text-white focus:outline-none focus:ring-2 focus:ring-[#16a34a]"
+                      className="w-full px-4 py-3 rounded-xl text-sm bg-[#ecf1ed] border border-[#96a99a] text-[#141f18] focus:outline-none focus:ring-2 focus:ring-[#16a34a]"
                     >
                       {SOLAR_SERVICES.map((svc) => (
                         <option key={svc.id} value={svc.title}>
@@ -438,7 +438,7 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
                       ))}
                     </select>
                     {errors.serviceRequired && (
-                      <p className="mt-1 text-xs text-rose-500 flex items-center gap-1">
+                      <p className="mt-1 text-xs text-rose-600 flex items-center gap-1">
                         <AlertCircle className="w-3.5 h-3.5" />
                         {errors.serviceRequired}
                       </p>
@@ -447,14 +447,14 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
 
                   {/* Monthly Electricity Bill */}
                   <div>
-                    <label className="block text-xs font-semibold text-[#141f18] dark:text-[#cbd5e1] mb-1.5">
-                      Monthly Electricity Bill <span className="text-rose-500">*</span>
+                    <label className="block text-xs font-semibold text-[#141f18] mb-1.5">
+                      Monthly Electricity Bill <span className="text-rose-600">*</span>
                     </label>
                     <select
                       required
                       value={form.monthlyBill}
                       onChange={(e) => setForm({ ...form, monthlyBill: e.target.value })}
-                      className="w-full px-4 py-3 rounded-xl text-sm bg-white dark:bg-[#0b1015] border border-[#cbd5e1] dark:border-white/15 text-[#141f18] dark:text-white focus:outline-none focus:ring-2 focus:ring-[#16a34a]"
+                      className="w-full px-4 py-3 rounded-xl text-sm bg-[#ecf1ed] border border-[#96a99a] text-[#141f18] focus:outline-none focus:ring-2 focus:ring-[#16a34a]"
                     >
                       <option value="">Select your average bill</option>
                       {BILL_OPTIONS.map((opt) => (
@@ -464,7 +464,7 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
                       ))}
                     </select>
                     {errors.monthlyBill && (
-                      <p className="mt-1 text-xs text-rose-500 flex items-center gap-1">
+                      <p className="mt-1 text-xs text-rose-600 flex items-center gap-1">
                         <AlertCircle className="w-3.5 h-3.5" />
                         {errors.monthlyBill}
                       </p>
@@ -474,15 +474,15 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
 
                 {/* Message (optional) */}
                 <div>
-                  <label className="block text-xs font-semibold text-[#141f18] dark:text-[#cbd5e1] mb-1.5">
-                    Message <span className="text-[#64748b] font-normal">(optional)</span>
+                  <label className="block text-xs font-semibold text-[#141f18] mb-1.5">
+                    Message <span className="text-[#3f5046] font-normal">(optional)</span>
                   </label>
                   <textarea
                     rows={4}
                     placeholder="Tell us about your site, load requirement or any questions"
                     value={form.message}
                     onChange={(e) => setForm({ ...form, message: e.target.value })}
-                    className="w-full px-4 py-3 rounded-xl text-sm bg-white dark:bg-[#0b1015] border border-[#cbd5e1] dark:border-white/15 text-[#141f18] dark:text-white placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-[#16a34a]"
+                    className="w-full px-4 py-3 rounded-xl text-sm bg-[#ecf1ed] border border-[#96a99a] text-[#141f18] placeholder:text-[#55665c] focus:outline-none focus:ring-2 focus:ring-[#16a34a]"
                   />
                 </div>
 
@@ -490,15 +490,15 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
                   <motion.div
                     initial={{ opacity: 0, y: 10 }}
                     animate={{ opacity: 1, y: 0 }}
-                    className="p-4 rounded-2xl bg-[#dcfce7] dark:bg-white/[0.06] border border-[#16a34a]/35 dark:border-white/15 space-y-2.5"
+                    className="p-4 rounded-2xl bg-[#c3dcc9] border border-[#16a34a]/40 space-y-2.5"
                   >
                     <div className="flex items-start gap-2.5">
-                      <CheckCircle2 className="w-5 h-5 text-[#15803d] dark:text-[#69c49b] shrink-0 mt-0.5" />
-                      <div className="text-xs sm:text-sm text-[#141f18] dark:text-white">
+                      <CheckCircle2 className="w-5 h-5 text-[#15803d] shrink-0 mt-0.5" />
+                      <div className="text-xs sm:text-sm text-[#141f18]">
                         <p className="font-bold">
                           Enquiry Ready (Frontend Demo Mode — {submittedPreview.timestamp})
                         </p>
-                        <p className="text-[#3f4e45] dark:text-[#cbd5e1] mt-0.5">
+                        <p className="text-[#2c3b32] mt-0.5">
                           This site has no backend server; click below to send your request directly to <strong>{COMPANY_INFO.name}</strong>:
                         </p>
                       </div>
@@ -515,7 +515,7 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
                       </a>
                       <a
                         href={buildMailtoUrl()}
-                        className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-semibold bg-[#1c4d38] dark:bg-[#e2a84b] text-white dark:text-[#0b1015]"
+                        className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-semibold bg-[#1c4d38] text-white"
                       >
                         <Mail className="w-4 h-4" />
                         Send via Email App

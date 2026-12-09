@@ -5,14 +5,14 @@
   :root {
     --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
     --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
-    /* Rich Cool-Grey & Sage-Green Day Mode (never washed-out white) */
-    --bg-primary: #d8dfd9;
-    --bg-secondary: #cdd7cf;
-    --bg-card: #e9eeea;
+    /* Rich Cool-Grey & Sage-Green Day Mode (2 shades deeper for grounded contrast) */
+    --bg-primary: #bcc8be;
+    --bg-secondary: #b0beb3;
+    --bg-card: #dde5de;
     --text-primary: #141f18;
-    --text-secondary: #3f4e45;
-    --accent-gold: #b87a1e;
-    --accent-green: #1c4d38;
+    --text-secondary: #2e3d34;
+    --accent-gold: #a66c14;
+    --accent-green: #184431;
   }
 
   .dark {

@@ -28,7 +28,7 @@ export function SubsidyTestimonialsFaqSection({ onEnquireSubsidy, onJumpToCalcul
       {/* Minimal Tabbed PM Surya Ghar Section */}
       <section
         id="subsidy"
-        className="relative py-20 lg:py-24 bg-[#e7ebe7] dark:bg-[#0b1015] overflow-hidden transition-colors"
+        className="relative py-20 lg:py-24 bg-[#bcc8be] overflow-hidden transition-colors"
       >
         <div className="w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14">
           <SectionHeader
@@ -47,8 +47,8 @@ export function SubsidyTestimonialsFaqSection({ onEnquireSubsidy, onJumpToCalcul
                   onClick={() => setSubsidyTab(tab.id)}
                   className={`px-4 py-2 rounded-full text-xs font-semibold transition-all cursor-pointer border ${
                     active
-                      ? 'bg-[#1c4d38] dark:bg-[#e2a84b] text-[#f4f6f4] dark:text-[#0b1015] border-transparent'
-                      : 'bg-[#f4f6f4] dark:bg-[#151e28] text-[#435248] dark:text-[#9aa7b4] border-[#c7d1c8] dark:border-white/10 hover:bg-[#e1ede4] hover:border-[#2e7d5b]'
+                      ? 'bg-[#1c4d38] text-white border-transparent'
+                      : 'bg-[#dde5de] text-[#2c3b32] border-[#96a99a] hover:bg-[#c3dcc9] hover:border-[#2e7d5b]'
                   }`}
                 >
                   {tab.label}
@@ -57,7 +57,7 @@ export function SubsidyTestimonialsFaqSection({ onEnquireSubsidy, onJumpToCalcul
             })}
           </div>
 
-          <div className="p-6 sm:p-8 rounded-3xl bg-[#f4f6f4] dark:bg-[#151e28] border border-[#c7d1c8] dark:border-white/10 hover:border-[#2e7d5b] dark:hover:border-[#4caf82] transition-colors shadow-sm">
+          <div className="p-6 sm:p-8 rounded-3xl bg-[#dde5de] border border-[#96a99a] hover:border-[#2e7d5b] transition-colors shadow-sm">
             <AnimatePresence mode="wait">
               {subsidyTab === 'slabs' && (
                 <motion.div
@@ -70,16 +70,16 @@ export function SubsidyTestimonialsFaqSection({ onEnquireSubsidy, onJumpToCalcul
                   {SUBSIDY_DATA.slabs.map((slab) => (
                     <div
                       key={slab.capacity}
-                      className="p-5 rounded-2xl bg-[#e7ebe7] dark:bg-[#0b1015]/60 border border-[#c7d1c8] dark:border-white/10 hover:bg-[#d8e8dc] hover:border-[#2e7d5b] dark:hover:bg-[#13261e] transition-colors text-center"
+                      className="p-5 rounded-2xl bg-[#ced8d0] border border-[#96a99a] hover:bg-[#c3dcc9] hover:border-[#2e7d5b] transition-colors text-center"
                     >
-                      <Landmark className="w-5 h-5 mx-auto text-[#1c4d38] dark:text-[#e2a84b] mb-2" />
-                      <p className="text-xs font-semibold uppercase tracking-wider text-[#1c4d38] dark:text-[#69c49b]">
+                      <Landmark className="w-5 h-5 mx-auto text-[#184431] mb-2" />
+                      <p className="text-xs font-semibold uppercase tracking-wider text-[#184431]">
                         {slab.capacity}
                       </p>
-                      <p className="font-display text-2xl sm:text-3xl font-bold text-[#141f18] dark:text-white mt-1">
+                      <p className="font-display text-2xl sm:text-3xl font-bold text-[#141f18] mt-1">
                         {slab.subsidy}
                       </p>
-                      <p className="mt-1.5 text-xs text-[#435248] dark:text-[#9aa7b4]">{slab.note}</p>
+                      <p className="mt-1.5 text-xs text-[#2c3b32]">{slab.note}</p>
                     </div>
                   ))}
                 </motion.div>
@@ -96,9 +96,9 @@ export function SubsidyTestimonialsFaqSection({ onEnquireSubsidy, onJumpToCalcul
                   {SUBSIDY_DATA.eligibility.map((item) => (
                     <li
                       key={item}
-                      className="flex items-start gap-2.5 text-sm text-[#435248] dark:text-[#cbd5e1]"
+                      className="flex items-start gap-2.5 text-sm text-[#2c3b32]"
                     >
-                      <CheckCircle2 className="w-4 h-4 text-[#1c4d38] dark:text-[#69c49b] shrink-0 mt-1" />
+                      <CheckCircle2 className="w-4 h-4 text-[#184431] shrink-0 mt-1" />
                       <span>{item}</span>
                     </li>
                   ))}
@@ -116,9 +116,9 @@ export function SubsidyTestimonialsFaqSection({ onEnquireSubsidy, onJumpToCalcul
                   {SUBSIDY_DATA.steps.map((step, i) => (
                     <li
                       key={step}
-                      className="flex items-start gap-3 text-sm text-[#435248] dark:text-[#cbd5e1]"
+                      className="flex items-start gap-3 text-sm text-[#2c3b32]"
                     >
-                      <span className="w-6 h-6 rounded-full bg-[#1c4d38] dark:bg-[#e2a84b] text-[#f4f6f4] dark:text-[#0b1015] text-xs font-bold flex items-center justify-center shrink-0">
+                      <span className="w-6 h-6 rounded-full bg-[#1c4d38] text-white text-xs font-bold flex items-center justify-center shrink-0">
                         {i + 1}
                       </span>
                       <span>{step}</span>
@@ -138,9 +138,9 @@ export function SubsidyTestimonialsFaqSection({ onEnquireSubsidy, onJumpToCalcul
                   {SUBSIDY_DATA.documents.map((doc) => (
                     <li
                       key={doc}
-                      className="flex items-start gap-2.5 text-sm text-[#435248] dark:text-[#cbd5e1]"
+                      className="flex items-start gap-2.5 text-sm text-[#2c3b32]"
                     >
-                      <FileText className="w-4 h-4 text-[#1c4d38] dark:text-[#e2a84b] shrink-0 mt-1" />
+                      <FileText className="w-4 h-4 text-[#184431] shrink-0 mt-1" />
                       <span>{doc}</span>
                     </li>
                   ))}
@@ -148,11 +148,11 @@ export function SubsidyTestimonialsFaqSection({ onEnquireSubsidy, onJumpToCalcul
               )}
             </AnimatePresence>
 
-            <div className="mt-6 pt-5 border-t border-[#d6ded7] dark:border-white/10 flex flex-wrap items-center justify-between gap-3">
+            <div className="mt-6 pt-5 border-t border-[#b4c2b7] flex flex-wrap items-center justify-between gap-3">
               <div className="flex items-center gap-3 flex-wrap">
                 <button
                   onClick={onEnquireSubsidy}
-                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs font-semibold bg-[#1c4d38] dark:bg-[#e2a84b] text-[#f4f6f4] dark:text-[#0b1015] cursor-pointer"
+                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs font-semibold bg-[#1c4d38] text-white cursor-pointer"
                 >
                   <span>Check Subsidy Eligibility</span>
                   <ArrowRight className="w-3.5 h-3.5" />
@@ -160,7 +160,7 @@ export function SubsidyTestimonialsFaqSection({ onEnquireSubsidy, onJumpToCalcul
                 {onJumpToCalculator && (
                   <button
                     onClick={onJumpToCalculator}
-                    className="text-xs font-semibold text-[#1c4d38] dark:text-[#e2a84b] hover:underline cursor-pointer"
+                    className="text-xs font-semibold text-[#184431] hover:underline cursor-pointer"
                   >
                     Estimate Subsidy in Calculator →
                   </button>
@@ -171,7 +171,7 @@ export function SubsidyTestimonialsFaqSection({ onEnquireSubsidy, onJumpToCalcul
                 href={SUBSIDY_DATA.officialPortal}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 text-xs font-medium text-[#435248] dark:text-[#9aa7b4] hover:text-[#141f18] dark:hover:text-white"
+                className="inline-flex items-center gap-1.5 text-xs font-medium text-[#2c3b32] hover:text-[#141f18]"
               >
                 <span>pmsuryaghar.gov.in</span>
                 <ExternalLink className="w-3.5 h-3.5" />
@@ -179,8 +179,8 @@ export function SubsidyTestimonialsFaqSection({ onEnquireSubsidy, onJumpToCalcul
             </div>
           </div>
 
-          <div className="mt-4 flex items-start gap-2.5 text-xs text-[#435248] dark:text-[#8e9ba8]">
-            <AlertTriangle className="w-4 h-4 text-[#b87a1e] dark:text-[#e2a84b] shrink-0 mt-0.5" />
+          <div className="mt-4 flex items-start gap-2.5 text-xs text-[#2c3b32]">
+            <AlertTriangle className="w-4 h-4 text-[#a66c14] shrink-0 mt-0.5" />
             <p>
               <strong>Disclaimer:</strong> CFA subsidy slabs and eligibility are governed by MNRE &amp; DISCOM rules; verify active rules on{' '}
               <a
@@ -200,7 +200,7 @@ export function SubsidyTestimonialsFaqSection({ onEnquireSubsidy, onJumpToCalcul
       {/* Minimal FAQ Accordion */}
       <section
         id="faqs"
-        className="relative py-20 lg:py-24 bg-[#cdd7cf] dark:bg-[#101720] overflow-hidden transition-colors"
+        className="relative py-20 lg:py-24 bg-[#b0beb3] overflow-hidden transition-colors"
       >
         <div className="w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14">
           <SectionHeader
@@ -216,20 +216,20 @@ export function SubsidyTestimonialsFaqSection({ onEnquireSubsidy, onJumpToCalcul
               return (
                 <div
                   key={item.q}
-                  className="rounded-2xl bg-[#f4f6f4] dark:bg-[#151e28] border border-[#c7d1c8] dark:border-white/10 overflow-hidden"
+                  className="rounded-2xl bg-[#dde5de] border border-[#96a99a] overflow-hidden"
                 >
                   <button
                     onClick={() => setOpenFaq(isOpen ? -1 : idx)}
                     aria-expanded={isOpen}
-                    className="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between gap-4 cursor-pointer hover:bg-[#e1ede4] dark:hover:bg-[#13261e] transition-colors"
+                    className="w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between gap-4 cursor-pointer hover:bg-[#c3dcc9] transition-colors"
                   >
-                    <span className="font-display font-semibold text-sm sm:text-base text-[#141f18] dark:text-white">
+                    <span className="font-display font-semibold text-sm sm:text-base text-[#141f18]">
                       {item.q}
                     </span>
                     <motion.span
                       animate={{ rotate: isOpen ? 180 : 0 }}
                       transition={{ duration: 0.2 }}
-                      className="text-[#435248] dark:text-[#e2a84b] shrink-0"
+                      className="text-[#184431] shrink-0"
                     >
                       <ChevronDown className="w-4 h-4" />
                     </motion.span>
@@ -244,7 +244,7 @@ export function SubsidyTestimonialsFaqSection({ onEnquireSubsidy, onJumpToCalcul
                         transition={{ duration: 0.22 }}
                         className="overflow-hidden"
                       >
-                        <div className="px-5 sm:px-6 pb-4 pt-1 text-sm text-[#435248] dark:text-[#9aa7b4] leading-relaxed border-t border-[#d6ded7] dark:border-white/10">
+                        <div className="px-5 sm:px-6 pb-4 pt-1 text-sm text-[#2c3b32] leading-relaxed border-t border-[#b4c2b7]">
                           {item.a}
                         </div>
                       </motion.div>

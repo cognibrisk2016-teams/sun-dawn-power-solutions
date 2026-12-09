@@ -64,7 +64,7 @@ export function SolutionsSection({ onSelectServiceEnquiry }) {
   return (
     <section
       id="solutions"
-      className="relative py-20 lg:py-28 bg-[#d8dfd9] dark:bg-[#0b1015] solar-glow-light dark:solar-glow-dark transition-colors"
+      className="relative py-20 lg:py-28 bg-[#bcc8be] solar-glow-light transition-colors"
     >
       <div className="w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14">
         <SectionHeader
@@ -115,36 +115,36 @@ export function SolutionsSection({ onSelectServiceEnquiry }) {
                   exit={{ opacity: 0, scale: 0.96 }}
                   whileHover={{ y: -3 }}
                   transition={{ type: 'spring', stiffness: 240, damping: 24, delay: idx * 0.02 }}
-                  className="group flex flex-col justify-between p-6 rounded-2xl bg-[#e9eeea] dark:bg-[#151e28] border border-[#b6c4b9] dark:border-white/10 hover:bg-[#cfe3d4] hover:border-[#2e7d5b] dark:hover:bg-[#13261e] dark:hover:border-[#4caf82] hover:shadow-[0_10px_28px_-12px_rgba(28,77,56,0.25)] transition-all"
+                  className="group flex flex-col justify-between p-6 rounded-2xl bg-[#dde5de] border border-[#96a99a] hover:bg-[#c3dcc9] hover:border-[#2e7d5b] hover:shadow-[0_10px_28px_-12px_rgba(28,77,56,0.28)] transition-all"
                 >
                   <div>
                     <div className="flex items-center justify-between gap-3 mb-4">
-                      <div className="w-10 h-10 rounded-xl bg-[#dde4de] dark:bg-white/[0.06] group-hover:bg-[#1c4d38] group-hover:text-white dark:group-hover:bg-[#4caf82] dark:group-hover:text-[#0b1015] text-[#1c4d38] dark:text-[#e2a84b] flex items-center justify-center transition-colors">
+                      <div className="w-10 h-10 rounded-xl bg-[#c9d6cc] group-hover:bg-[#1c4d38] group-hover:text-white text-[#184431] flex items-center justify-center transition-colors">
                         <IconComp className="w-5 h-5" />
                       </div>
-                      <span className="text-[11px] font-medium text-[#55645a] dark:text-[#8e9ba8]">
+                      <span className="text-[11px] font-medium text-[#2c3b32]">
                         {service.category}
                       </span>
                     </div>
 
-                    <h3 className="font-display text-lg font-bold text-[#141f18] dark:text-[#eef2f5] group-hover:text-[#16422e] dark:group-hover:text-[#7ee0b3] transition-colors">
+                    <h3 className="font-display text-lg font-bold text-[#141f18] group-hover:text-[#16422e] transition-colors">
                       {service.title}
                     </h3>
-                    <p className="mt-2 text-sm text-[#435248] dark:text-[#9aa7b4] leading-relaxed line-clamp-2">
+                    <p className="mt-2 text-sm text-[#2c3b32] leading-relaxed line-clamp-2">
                       {service.shortDesc}
                     </p>
                   </div>
 
-                  <div className="mt-5 pt-4 border-t border-[#d6ded7] dark:border-white/10 flex items-center justify-between text-xs font-semibold">
+                  <div className="mt-5 pt-4 border-t border-[#b4c2b7] flex items-center justify-between text-xs font-semibold">
                     <button
                       onClick={() => setActiveModalService(service)}
-                      className="text-[#4e5b53] dark:text-[#9aa7b4] hover:text-[#17211c] dark:hover:text-white cursor-pointer"
+                      className="text-[#2c3b32] hover:text-[#141f18] cursor-pointer"
                     >
                       View Details
                     </button>
                     <button
                       onClick={() => onSelectServiceEnquiry(service.title)}
-                      className="inline-flex items-center gap-1 text-[#1c4535] dark:text-[#e2a84b] hover:underline cursor-pointer"
+                      className="inline-flex items-center gap-1 text-[#184431] hover:underline cursor-pointer"
                     >
                       <span>Enquire</span>
                       <ArrowRight className="w-3.5 h-3.5" />
@@ -160,7 +160,7 @@ export function SolutionsSection({ onSelectServiceEnquiry }) {
           <div className="mt-8 text-center">
             <button
               onClick={() => setShowAll((v) => !v)}
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs font-semibold bg-[#f7f5f0] dark:bg-[#151e28] border border-[#d9d4c9] dark:border-white/15 text-[#17211c] dark:text-[#e2a84b] hover:border-[#b87a1e] transition-colors cursor-pointer"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs font-semibold bg-[#dde5de] border border-[#96a99a] text-[#141f18] hover:bg-[#c3dcc9] hover:border-[#2e7d5b] transition-colors cursor-pointer"
             >
               <span>{showAll ? 'Show Fewer Services' : `View All ${SOLAR_SERVICES.length} Services`}</span>
               <ChevronDown
@@ -187,7 +187,7 @@ export function SolutionsSection({ onSelectServiceEnquiry }) {
               exit={{ opacity: 0, scale: 0.94, y: 16 }}
               transition={{ type: 'spring', stiffness: 280, damping: 24 }}
               onClick={(e) => e.stopPropagation()}
-              className="relative w-full max-w-xl rounded-3xl overflow-hidden bg-[#f7f5f0] dark:bg-[#151e28] border border-[#d9d4c9] dark:border-white/15 shadow-2xl"
+              className="relative w-full max-w-xl rounded-3xl overflow-hidden bg-[#dde5de] border border-[#96a99a] shadow-2xl"
             >
               <div className="relative h-48">
                 <img

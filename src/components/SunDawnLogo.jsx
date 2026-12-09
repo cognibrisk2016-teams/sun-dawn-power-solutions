@@ -3,17 +3,17 @@ import { motion } from 'framer-motion';
 
 export function SunDawnLogo({ showText = true, size = 'md', lightOnDark = false, className = '' }) {
   const iconSizes = {
-    sm: 'w-9 h-9',
-    md: 'w-10 h-10',
-    lg: 'w-14 h-14',
+    sm: 'w-11 h-11',
+    md: 'w-12 h-12 sm:w-14 sm:h-14',
+    lg: 'w-16 h-16 sm:w-18 sm:h-18',
   };
 
   return (
-    <div className={`inline-flex items-center gap-3 select-none ${className}`}>
+    <div className={`inline-flex items-center gap-3.5 select-none ${className}`}>
       <motion.div
         whileHover={{ rotate: 5, scale: 1.05 }}
         transition={{ type: 'spring', stiffness: 320, damping: 20 }}
-        className={`${iconSizes[size]} relative shrink-0 rounded-xl overflow-hidden bg-white/95 dark:bg-[#131c26] p-1 shadow-sm ring-1 ring-slate-900/10 dark:ring-white/15 flex items-center justify-center`}
+        className={`${iconSizes[size]} relative shrink-0 rounded-2xl overflow-hidden bg-[#eef2ee] p-1 shadow-sm ring-1 ring-[#141f18]/15 flex items-center justify-center`}
       >
         <svg viewBox="0 0 120 120" className="w-full h-full" fill="none" aria-hidden="true">
           <path d="M60 8L63.8 26H56.2L60 8Z" fill="#E5A93B" />
@@ -46,15 +46,15 @@ export function SunDawnLogo({ showText = true, size = 'md', lightOnDark = false,
       {showText && (
         <div className="flex flex-col leading-none">
           <span
-            className={`font-display font-bold tracking-tight text-base sm:text-lg transition-colors ${
-              lightOnDark ? 'text-white' : 'text-[#141c24] dark:text-[#f3f6f9]'
+            className={`font-display font-bold tracking-tight text-lg sm:text-[21px] transition-colors ${
+              lightOnDark ? 'text-white' : 'text-[#141c24]'
             }`}
           >
             SUN DAWN
           </span>
           <span
-            className={`text-[10px] font-semibold tracking-[0.22em] uppercase mt-0.5 ${
-              lightOnDark ? 'text-[#f0c264]' : 'text-[#c98a22] dark:text-[#e5aa3d]'
+            className={`text-[10px] font-semibold tracking-[0.22em] uppercase mt-1 ${
+              lightOnDark ? 'text-[#f0c264]' : 'text-[#a86d14]'
             }`}
           >
             POWER SOLUTIONS

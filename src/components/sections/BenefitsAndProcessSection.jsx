@@ -70,7 +70,7 @@ export function BenefitsAndProcessSection({ onJumpToContact, onJumpToCalculator 
       {/* Why Choose Rooftop Solar — Interactive Infographic + Minimal Grid */}
       <section
         id="benefits"
-        className="relative py-20 lg:py-28 bg-[#d8dfd9] dark:bg-[#0b1015] overflow-hidden transition-colors"
+        className="relative py-20 lg:py-28 bg-[#bcc8be] overflow-hidden transition-colors"
       >
         <div className="w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14">
           <SectionHeader
@@ -84,7 +84,7 @@ export function BenefitsAndProcessSection({ onJumpToContact, onJumpToCalculator 
           <div className="grid lg:grid-cols-12 gap-8 items-center mb-12">
             {/* Visual House Diagram with Interactive Callouts */}
             <SolarReveal direction="right" className="lg:col-span-7">
-              <div className="relative rounded-3xl overflow-hidden border border-[#c7d1c8] dark:border-white/10 shadow-lg bg-[#14232c]">
+              <div className="relative rounded-3xl overflow-hidden border border-[#96a99a] shadow-lg bg-[#14232c]">
                 <img
                   src="/images/residential-solar.jpg"
                   alt="Why Choose Rooftop Solar diagram"
@@ -152,24 +152,24 @@ export function BenefitsAndProcessSection({ onJumpToContact, onJumpToCalculator 
                     onClick={() => setActivePillar(pillar)}
                     className={`text-left p-4 rounded-2xl border transition-all cursor-pointer flex items-start gap-3.5 ${
                       active
-                        ? 'bg-[#dce9df] dark:bg-[#13261e] border-[#2e7d5b] dark:border-[#4caf82]'
-                        : 'bg-[#f4f6f4] dark:bg-[#151e28] border-[#c7d1c8] dark:border-white/10 hover:bg-[#e4efe7] hover:border-[#2e7d5b] dark:hover:bg-[#13261e] dark:hover:border-[#4caf82]'
+                        ? 'bg-[#c3dcc9] border-[#2e7d5b]'
+                        : 'bg-[#dde5de] border-[#96a99a] hover:bg-[#cbe0d0] hover:border-[#2e7d5b]'
                     }`}
                   >
                     <div
                       className={`w-9 h-9 rounded-xl flex items-center justify-center shrink-0 transition-colors ${
                         active
-                          ? 'bg-[#1c4d38] text-white dark:bg-[#4caf82] dark:text-[#0b1015]'
-                          : 'bg-[#e6ebe7] dark:bg-white/[0.06] text-[#1c4d38] dark:text-[#e2a84b]'
+                          ? 'bg-[#1c4d38] text-white'
+                          : 'bg-[#c9d6cc] text-[#184431]'
                       }`}
                     >
                       <Icon className="w-4 h-4" />
                     </div>
                     <div>
-                      <h3 className="font-display font-bold text-sm sm:text-base text-[#141f18] dark:text-white">
+                      <h3 className="font-display font-bold text-sm sm:text-base text-[#141f18]">
                         {pillar.title}
                       </h3>
-                      <p className="text-xs text-[#435248] dark:text-[#9aa7b4] mt-1 leading-relaxed">
+                      <p className="text-xs text-[#2c3b32] mt-1 leading-relaxed">
                         {pillar.detail}
                       </p>
                     </div>
@@ -180,19 +180,19 @@ export function BenefitsAndProcessSection({ onJumpToContact, onJumpToCalculator 
           </div>
 
           {/* 8-Point Benefits Grid (Grey-Green cards turning rich green on hover) */}
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 border-t border-l border-[#c7d1c8] dark:border-white/10 rounded-2xl overflow-hidden bg-[#f4f6f4] dark:bg-[#151e28]">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 border-t border-l border-[#96a99a] rounded-2xl overflow-hidden bg-[#dde5de]">
             {BENEFITS_LIST.map((item) => {
               const Icon = BENEFIT_ICONS[item.iconName] || Sun;
               return (
                 <div
                   key={item.title}
-                  className="group p-6 border-r border-b border-[#c7d1c8] dark:border-white/10 hover:bg-[#e1ede4] dark:hover:bg-[#13261e] transition-colors"
+                  className="group p-6 border-r border-b border-[#96a99a] hover:bg-[#c3dcc9] transition-colors"
                 >
-                  <Icon className="w-5 h-5 text-[#1c4d38] dark:text-[#e2a84b] group-hover:text-[#155a3b] dark:group-hover:text-[#69c49b] mb-3 transition-colors" />
-                  <h3 className="font-display text-base font-bold text-[#141f18] dark:text-[#eef2f5] group-hover:text-[#143d2b] dark:group-hover:text-[#7ee0b3] transition-colors">
+                  <Icon className="w-5 h-5 text-[#184431] group-hover:text-[#143d2b] mb-3 transition-colors" />
+                  <h3 className="font-display text-base font-bold text-[#141f18] group-hover:text-[#143d2b] transition-colors">
                     {item.title}
                   </h3>
-                  <p className="mt-1.5 text-xs sm:text-sm text-[#435248] dark:text-[#9aa7b4] leading-relaxed">
+                  <p className="mt-1.5 text-xs sm:text-sm text-[#2c3b32] leading-relaxed">
                     {item.desc}
                   </p>
                 </div>
@@ -205,7 +205,7 @@ export function BenefitsAndProcessSection({ onJumpToContact, onJumpToCalculator 
       {/* Clean Minimal 7-Step Process */}
       <section
         id="process"
-        className="relative py-20 lg:py-24 bg-[#cdd7cf] dark:bg-[#101720] overflow-hidden transition-colors"
+        className="relative py-20 lg:py-24 bg-[#b0beb3] overflow-hidden transition-colors"
       >
         <div className="w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14">
           <SectionHeader
@@ -220,16 +220,16 @@ export function BenefitsAndProcessSection({ onJumpToContact, onJumpToCalculator 
               <SolarReveal
                 key={item.step}
                 delay={idx * 0.03}
-                className="group p-5 rounded-2xl bg-[#f4f6f4] dark:bg-[#151e28] border border-[#c7d1c8] dark:border-white/10 hover:bg-[#e1ede4] hover:border-[#2e7d5b] dark:hover:bg-[#13261e] dark:hover:border-[#4caf82] transition-all flex flex-col justify-between"
+                className="group p-5 rounded-2xl bg-[#dde5de] border border-[#96a99a] hover:bg-[#c3dcc9] hover:border-[#2e7d5b] transition-all flex flex-col justify-between"
               >
                 <div>
-                  <span className="font-display text-xs font-bold tracking-widest text-[#1c4d38] dark:text-[#e2a84b]">
+                  <span className="font-display text-xs font-bold tracking-widest text-[#184431]">
                     STEP {item.step}
                   </span>
-                  <h3 className="font-display text-base font-bold text-[#141f18] dark:text-white mt-1.5">
+                  <h3 className="font-display text-base font-bold text-[#141f18] mt-1.5">
                     {item.title}
                   </h3>
-                  <p className="mt-1.5 text-xs text-[#435248] dark:text-[#9aa7b4] leading-relaxed">
+                  <p className="mt-1.5 text-xs text-[#2c3b32] leading-relaxed">
                     {item.desc}
                   </p>
                 </div>
@@ -237,7 +237,7 @@ export function BenefitsAndProcessSection({ onJumpToContact, onJumpToCalculator 
                 {idx === 0 && onJumpToContact && (
                   <button
                     onClick={onJumpToContact}
-                    className="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-[#1c4d38] dark:text-[#e2a84b] hover:underline cursor-pointer"
+                    className="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-[#184431] hover:underline cursor-pointer"
                   >
                     <span>Book Step 01 Survey</span>
                     <ArrowRight className="w-3 h-3" />
@@ -246,7 +246,7 @@ export function BenefitsAndProcessSection({ onJumpToContact, onJumpToCalculator 
                 {idx === 1 && onJumpToCalculator && (
                   <button
                     onClick={onJumpToCalculator}
-                    className="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-[#1c4d38] dark:text-[#e2a84b] hover:underline cursor-pointer"
+                    className="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-[#184431] hover:underline cursor-pointer"
                   >
                     <span>Estimate in Calculator</span>
                     <ArrowRight className="w-3 h-3" />

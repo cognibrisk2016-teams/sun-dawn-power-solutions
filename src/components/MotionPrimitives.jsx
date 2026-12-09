@@ -181,20 +181,20 @@ export function SectionHeader({ badge, title, highlight, subtitle, align = 'cent
       }`}
     >
       {badge && (
-        <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-[11px] font-medium tracking-widest uppercase mb-3.5 bg-[#1c4535]/8 text-[#1c4535] dark:bg-white/[0.06] dark:text-[#e2a84b] border border-[#1c4535]/12 dark:border-white/10">
+        <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-[11px] font-semibold tracking-widest uppercase mb-3.5 bg-[#184431]/12 text-[#184431] border border-[#184431]/22">
           {badge}
         </span>
       )}
-      <h2 className="font-display text-3xl sm:text-4xl font-bold tracking-tight text-[#17211c] dark:text-[#eef2f5] leading-[1.16]">
+      <h2 className="font-display text-3xl sm:text-4xl font-bold tracking-tight text-[#141f18] leading-[1.16]">
         {title}{' '}
         {highlight && (
-          <span className="text-[#b87a1e] dark:text-[#e2a84b]">
+          <span className="text-[#965f0c]">
             {highlight}
           </span>
         )}
       </h2>
       {subtitle && (
-        <p className="mt-3.5 text-sm sm:text-base text-[#4e5b53] dark:text-[#9aa7b4] leading-relaxed">
+        <p className="mt-3.5 text-sm sm:text-base text-[#2c3b32] leading-relaxed">
           {subtitle}
         </p>
       )}

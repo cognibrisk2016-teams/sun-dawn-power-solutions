@@ -24,11 +24,11 @@ export function Footer() {
       <div className="w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14 py-14 lg:py-16">
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
           <div className="space-y-4">
-            <div className="inline-flex items-center gap-3 bg-white/[0.04] px-3 py-2 rounded-2xl border border-white/10">
-              <SunDawnLogo size="sm" showText={false} />
+            <div className="inline-flex items-center gap-3.5 bg-white/[0.04] px-3.5 py-2.5 rounded-2xl border border-white/10">
+              <SunDawnLogo size="md" showText={false} />
               <div className="leading-none">
-                <p className="font-display font-bold text-base text-white">SUN DAWN</p>
-                <p className="text-[10px] font-semibold tracking-[0.2em] text-[#e5aa3d] uppercase mt-0.5">
+                <p className="font-display font-bold text-lg text-white">SUN DAWN</p>
+                <p className="text-[10px] font-semibold tracking-[0.22em] text-[#e5aa3d] uppercase mt-1">
                   POWER SOLUTIONS
                 </p>
               </div>

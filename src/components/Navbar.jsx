@@ -68,8 +68,8 @@ export function Navbar() {
     <header
       className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${
         isOverHero
-          ? 'py-3.5 bg-gradient-to-b from-[#dde6de]/85 to-transparent'
-          : 'py-2.5 bg-[#d8dfd9]/94 backdrop-blur-xl border-b border-[#b3c2b6]'
+          ? 'py-3 bg-gradient-to-b from-[#c4d0c6]/90 to-transparent'
+          : 'py-2 bg-[#bcc8be]/95 backdrop-blur-xl border-b border-[#92a596]'
       }`}
     >
       <div className="w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14 flex items-center justify-between gap-4">
@@ -87,7 +87,7 @@ export function Navbar() {
         {/* Minimal Desktop Nav */}
         <nav
           aria-label="Primary Navigation"
-          className="hidden xl:flex items-center gap-1 px-2 py-1 rounded-full bg-[#f4f6f4]/85 backdrop-blur-md border border-[#c7d1c8]"
+          className="hidden xl:flex items-center gap-1 px-2 py-1 rounded-full bg-[#dde5de]/90 backdrop-blur-md border border-[#9aab9d]"
         >
           {NAV_ITEMS.map((item) => {
             const isActive = location.pathname === '/' && activeSection === item.id;
@@ -98,7 +98,7 @@ export function Navbar() {
                 className={`relative px-3.5 py-1.5 rounded-full text-[13px] font-medium transition-colors cursor-pointer ${
                   isActive
                     ? 'text-[#f4f6f4] font-semibold'
-                    : 'text-[#435248] hover:text-[#1c4d38]'
+                    : 'text-[#2c3b32] hover:text-[#184431]'
                 }`}
               >
                 {isActive && (
@@ -128,7 +128,7 @@ export function Navbar() {
             onClick={() => setMobileOpen((v) => !v)}
             aria-label="Toggle Menu"
             aria-expanded={mobileOpen}
-            className="xl:hidden w-9 h-9 rounded-full flex items-center justify-center border bg-[#f4f6f4] border-[#c7d1c8] text-[#141f18] cursor-pointer"
+            className="xl:hidden w-9 h-9 rounded-full flex items-center justify-center border bg-[#dde5de] border-[#9aab9d] text-[#141f18] cursor-pointer"
           >
             {mobileOpen ? <X className="w-4 h-4" /> : <Menu className="w-4 h-4" />}
           </motion.button>
@@ -143,7 +143,7 @@ export function Navbar() {
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }}
-            className="xl:hidden overflow-hidden bg-[#f4f6f4]/98 backdrop-blur-xl border-b border-[#c7d1c8]"
+            className="xl:hidden overflow-hidden bg-[#d4ded5]/98 backdrop-blur-xl border-b border-[#9aab9d]"
           >
             <div className="w-full max-w-[1600px] mx-auto px-4 sm:px-6 py-4 flex flex-col gap-1">
               {NAV_ITEMS.map((item, idx) => {
