@@ -26,9 +26,9 @@ export function Footer() {
           <div className="space-y-4">
             <div className="inline-flex items-center gap-3.5 bg-white/[0.04] px-3.5 py-2.5 rounded-2xl border border-white/10">
               <SunDawnLogo size="md" showText={false} />
-              <div className="leading-none">
-                <p className="font-display font-bold text-lg text-white">SUN DAWN</p>
-                <p className="text-[10px] font-semibold tracking-[0.22em] text-[#e5aa3d] uppercase mt-1">
+              <div className="leading-[1.1]">
+                <p className="font-display font-bold text-base sm:text-lg text-white">SUN DAWN</p>
+                <p className="font-display font-bold text-base sm:text-lg tracking-tight text-[#e5aa3d] uppercase">
                   POWER SOLUTIONS
                 </p>
               </div>

@@ -26,7 +26,7 @@ export function HeroSection({ onJumpToContact, onJumpToCalculator }) {
       <div className="relative z-10 w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14 pt-1 pb-3 lg:py-4 my-auto">
         <div className="grid lg:grid-cols-12 gap-5 xl:gap-8 items-center">
           {/* Left Editorial Copy */}
-          <div className="lg:col-span-5 xl:col-span-6 min-w-0 space-y-3.5 xl:space-y-5 z-20">
+          <div className="lg:col-span-5 xl:col-span-5 min-w-0 space-y-3.5 xl:space-y-5 z-20">
             <motion.div
               initial={shouldReduceMotion ? {} : { opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
@@ -98,7 +98,7 @@ export function HeroSection({ onJumpToContact, onJumpToCalculator }) {
           </div>
 
           {/* Right: 3D Black-Panel Solar House Diorama */}
-          <div className="lg:col-span-7 xl:col-span-6 min-w-0 relative flex items-center justify-center">
+          <div className="lg:col-span-7 xl:col-span-7 min-w-0 relative flex items-center justify-center">
             <motion.div
               initial={shouldReduceMotion ? {} : { opacity: 0, y: 20, scale: 0.96 }}
               animate={
@@ -119,11 +119,11 @@ export function HeroSection({ onJumpToContact, onJumpToCalculator }) {
                       y: { duration: 6, repeat: Infinity, ease: 'easeInOut' },
                     }
               }
-              className="w-full max-w-[560px] xl:max-w-[700px] 2xl:max-w-[780px] select-none"
+              className="w-full max-w-[650px] xl:max-w-[820px] 2xl:max-w-[920px] select-none"
             >
               <svg
-                viewBox="415 245 615 365"
-                className="w-full h-auto"
+                viewBox="0 0 1018 570"
+                className="w-full h-auto drop-shadow-sm"
                 role="img"
                 aria-label="Modern solar home with sleek black rooftop solar panels"
               >
@@ -134,13 +134,13 @@ export function HeroSection({ onJumpToContact, onJumpToCalculator }) {
                     <stop offset="100%" stopColor="rgba(0,0,0,0)" />
                   </radialGradient>
                 </defs>
-                <ellipse cx="725" cy="545" rx="285" ry="48" fill="url(#islandShadow)" />
+                <ellipse cx="509" cy="518" rx="465" ry="42" fill="url(#islandShadow)" />
                 <image
                   href="/images/hero-solar-island.png"
                   x="0"
                   y="0"
-                  width="1024"
-                  height="650"
+                  width="1018"
+                  height="535"
                 />
               </svg>
             </motion.div>

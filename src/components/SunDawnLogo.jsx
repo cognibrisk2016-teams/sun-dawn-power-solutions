@@ -44,17 +44,17 @@ export function SunDawnLogo({ showText = true, size = 'md', lightOnDark = false,
       </motion.div>
 
       {showText && (
-        <div className="flex flex-col leading-none">
+        <div className="flex flex-col leading-[1.08]">
           <span
-            className={`font-display font-bold tracking-tight text-lg sm:text-[21px] transition-colors ${
-              lightOnDark ? 'text-white' : 'text-[#141c24]'
+            className={`font-display font-bold tracking-tight text-base sm:text-lg transition-colors ${
+              lightOnDark ? 'text-white' : 'text-[#141f18]'
             }`}
           >
             SUN DAWN
           </span>
           <span
-            className={`text-[10px] font-semibold tracking-[0.22em] uppercase mt-1 ${
-              lightOnDark ? 'text-[#f0c264]' : 'text-[#a86d14]'
+            className={`font-display font-bold tracking-tight text-base sm:text-lg uppercase ${
+              lightOnDark ? 'text-[#f0c264]' : 'text-[#9e640e]'
             }`}
           >
             POWER SOLUTIONS
