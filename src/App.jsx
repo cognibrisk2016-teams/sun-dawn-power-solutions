@@ -52,7 +52,7 @@ export default function App() {
         <BrowserRouter>
           <Preloader />
           <ScrollProgressBar />
-          <div className="min-h-screen flex flex-col bg-[#dbe7f4] overflow-x-clip transition-colors duration-300">
+          <div className="w-full max-w-full min-h-screen flex flex-col bg-[#dbe7f4] overflow-x-clip transition-colors duration-300">
             <Navbar />
             <div className="flex-1">
               <Routes>

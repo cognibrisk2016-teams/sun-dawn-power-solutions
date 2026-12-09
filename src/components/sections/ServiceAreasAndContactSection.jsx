@@ -124,8 +124,8 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
             subtitle="Sun Dawn Power Solutions operates from our single office in Trimurti Nagar, serving residential, commercial, and industrial rooftops across Nagpur."
           />
 
-          <div className="grid lg:grid-cols-12 gap-6 items-stretch">
-            <div className="lg:col-span-5 flex flex-col justify-between p-6 sm:p-8 rounded-3xl bg-[#f3f7fc] border border-[#b6cbe2] hover:bg-[#e1eefb] hover:border-[#1078e8] transition-all">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch [&>*]:min-w-0">
+            <div className="lg:col-span-5 min-w-0 flex flex-col justify-between p-5 sm:p-8 rounded-3xl bg-[#f3f7fc] border border-[#b6cbe2] hover:bg-[#e1eefb] hover:border-[#1078e8] transition-all">
               <div className="space-y-4">
                 <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-semibold uppercase tracking-wider bg-[#1078e8] text-white">
                   <MapPin className="w-3.5 h-3.5" />
@@ -228,10 +228,10 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
             subtitle="Fill in your details below and our Nagpur solar engineering team will reach out with a tailored proposal."
           />
 
-          <div className="grid lg:grid-cols-12 gap-8 items-start">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start [&>*]:min-w-0">
             {/* Left Direct Contact Card */}
-            <SolarReveal direction="right" className="lg:col-span-5">
-              <div className="p-6 sm:p-8 rounded-3xl bg-[#0f243d] text-white border border-[#1d395b] shadow-lg space-y-6">
+            <SolarReveal direction="right" className="lg:col-span-5 min-w-0">
+              <div className="p-5 sm:p-8 rounded-3xl bg-[#0f243d] text-white border border-[#1d395b] shadow-lg space-y-6">
                 <div>
                   <span className="text-[11px] font-semibold uppercase tracking-widest text-[#60a5fa]">
                     Direct Contact
@@ -314,7 +314,7 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
               <form
                 onSubmit={handleSubmit}
                 noValidate
-                className="p-6 sm:p-8 rounded-3xl bg-[#f3f7fc] border border-[#b6cbe2] shadow-sm space-y-5"
+                className="p-5 sm:p-8 rounded-3xl bg-[#f3f7fc] border border-[#b6cbe2] shadow-sm space-y-5"
               >
                 {prefillData?.sourceLabel && (
                   <div className="flex items-center justify-between gap-3 px-4 py-2.5 rounded-xl bg-[#e1eefb] border border-[#9cc2ea] text-xs">

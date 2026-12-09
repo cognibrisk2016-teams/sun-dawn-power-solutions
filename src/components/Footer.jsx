@@ -22,7 +22,7 @@ export function Footer() {
   return (
     <footer className="bg-[#0b131b] dark:bg-[#060a0f] text-white border-t border-slate-800/80">
       <div className="w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14 py-14 lg:py-16">
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 [&>*]:min-w-0">
           <div className="space-y-4">
             <SunDawnLogo size="md" lightOnDark />
             <p className="text-sm text-slate-300/85 leading-relaxed">

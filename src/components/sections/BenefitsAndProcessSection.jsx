@@ -81,7 +81,7 @@ export function BenefitsAndProcessSection({ onJumpToContact, onJumpToCalculator 
           />
 
           {/* Interactive Visual Infographic Split (Inspired by uploaded WHY CHOOSE ROOFTOP SOLAR image) */}
-          <div className="grid lg:grid-cols-12 gap-8 items-center mb-12">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center mb-12 [&>*]:min-w-0">
             {/* Visual House Diagram with Interactive Callouts */}
             <SolarReveal direction="right" className="lg:col-span-7">
               <div className="relative rounded-3xl overflow-hidden border border-[#b6cbe2] shadow-lg bg-[#0f243d]">
@@ -140,7 +140,7 @@ export function BenefitsAndProcessSection({ onJumpToContact, onJumpToCalculator 
             </SolarReveal>
 
             {/* Right Interactive Pillar Cards (Turns green on hover!) */}
-            <SolarReveal direction="left" className="lg:col-span-5 grid sm:grid-cols-2 lg:grid-cols-1 gap-3">
+            <SolarReveal direction="left" className="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-3 [&>*]:min-w-0">
               {INFOGRAPHIC_PILLARS.map((pillar) => {
                 const Icon = pillar.icon;
                 const active = activePillar.id === pillar.id;
@@ -180,7 +180,7 @@ export function BenefitsAndProcessSection({ onJumpToContact, onJumpToCalculator 
           </div>
 
           {/* 8-Point Benefits Grid (Cool slate cards turning vibrant sky-blue on hover) */}
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 border-t border-l border-[#b6cbe2] rounded-2xl overflow-hidden bg-[#f3f7fc]">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border-t border-l border-[#b6cbe2] rounded-2xl overflow-hidden bg-[#f3f7fc] [&>*]:min-w-0">
             {BENEFITS_LIST.map((item) => {
               const Icon = BENEFIT_ICONS[item.iconName] || Sun;
               return (
@@ -215,7 +215,7 @@ export function BenefitsAndProcessSection({ onJumpToContact, onJumpToCalculator 
             subtitle="Structured milestones from roof survey to commissioning—interconnected with our estimator and survey booking."
           />
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 [&>*]:min-w-0">
             {PROCESS_STEPS.map((item, idx) => (
               <SolarReveal
                 key={item.step}

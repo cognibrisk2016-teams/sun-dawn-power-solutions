@@ -53,7 +53,7 @@ export function ProjectsAndProductsSection({ onEnquireProduct, onEnquireProject 
           />
 
           {/* Top Featured 3-Column Row (First 3 Real Images) */}
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 [&>*]:min-w-0">
             {PROJECTS_SHOWCASE.map((project, idx) => (
               <motion.div
                 key={project.id}
@@ -208,7 +208,7 @@ export function ProjectsAndProductsSection({ onEnquireProduct, onEnquireProject 
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -12 }}
               transition={{ duration: 0.22 }}
-              className="grid lg:grid-cols-12 gap-6 items-center p-5 sm:p-8 rounded-3xl bg-[#f3f7fc] border border-[#b6cbe2] hover:bg-[#e9f2fc] hover:border-[#1078e8] shadow-sm transition-colors"
+              className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center p-4 sm:p-8 rounded-3xl bg-[#f3f7fc] border border-[#b6cbe2] hover:bg-[#e9f2fc] hover:border-[#1078e8] shadow-sm transition-colors [&>*]:min-w-0"
             >
               <div className="lg:col-span-5 h-60 sm:h-72 rounded-2xl overflow-hidden">
                 <img
@@ -231,7 +231,7 @@ export function ProjectsAndProductsSection({ onEnquireProduct, onEnquireProject 
                   </p>
                 </div>
 
-                <div className="grid sm:grid-cols-3 gap-3 pt-2 border-t border-[#d0e0f0]">
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2 border-t border-[#d0e0f0]">
                   {currentProduct.specs.map((sp) => (
                     <div key={sp.label} className="p-3 rounded-xl bg-[#e4edf8]">
                       <p className="text-[11px] text-[#374c63]">{sp.label}</p>

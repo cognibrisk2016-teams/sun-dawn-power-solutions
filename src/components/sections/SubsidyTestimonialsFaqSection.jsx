@@ -65,7 +65,7 @@ export function SubsidyTestimonialsFaqSection({ onEnquireSubsidy, onJumpToCalcul
                   initial={{ opacity: 0, y: 10 }}
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, y: -10 }}
-                  className="grid sm:grid-cols-3 gap-4"
+                  className="grid grid-cols-1 sm:grid-cols-3 gap-4 [&>*]:min-w-0"
                 >
                   {SUBSIDY_DATA.slabs.map((slab) => (
                     <div
@@ -210,7 +210,7 @@ export function SubsidyTestimonialsFaqSection({ onEnquireSubsidy, onJumpToCalcul
             subtitle="Concise answers on costs, subsidies, net metering, warranties, and maintenance."
           />
 
-          <div className="grid lg:grid-cols-2 gap-4 items-start">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 items-start [&>*]:min-w-0">
             {FAQ_ITEMS.map((item, idx) => {
               const isOpen = openFaq === idx;
               return (

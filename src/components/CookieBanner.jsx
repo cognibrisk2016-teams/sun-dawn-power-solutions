@@ -10,8 +10,19 @@ export function CookieBanner() {
     try {
       const consent = localStorage.getItem('sundawn-cookie-consent');
       if (!consent) {
-        const timer = setTimeout(() => setOpen(true), 2200);
-        return () => clearTimeout(timer);
+        const show = () => setOpen(true);
+        const timer = setTimeout(show, 6000);
+        const onScroll = () => {
+          if (window.scrollY > 140) {
+            show();
+            window.removeEventListener('scroll', onScroll);
+          }
+        };
+        window.addEventListener('scroll', onScroll, { passive: true });
+        return () => {
+          clearTimeout(timer);
+          window.removeEventListener('scroll', onScroll);
+        };
       }
     } catch {
       // ignore
@@ -35,7 +46,7 @@ export function CookieBanner() {
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0, y: 24 }}
           transition={{ type: 'spring', stiffness: 220, damping: 24 }}
-          className="fixed bottom-4 left-4 right-4 sm:left-1/2 sm:-translate-x-1/2 sm:right-auto sm:bottom-5 sm:w-full sm:max-w-sm z-40 p-3.5 rounded-2xl bg-[#f3f7fc]/95 backdrop-blur-xl border border-[#b6cbe2] shadow-lg"
+          className="fixed bottom-16 left-4 right-4 sm:left-1/2 sm:-translate-x-1/2 sm:right-auto sm:bottom-5 sm:w-full sm:max-w-sm z-40 p-3.5 rounded-2xl bg-[#f3f7fc]/95 backdrop-blur-xl border border-[#b6cbe2] shadow-lg"
         >
           <div className="flex items-start gap-3">
             <div className="w-8 h-8 rounded-lg bg-[#1078e8]/15 text-[#1078e8] flex items-center justify-center shrink-0">

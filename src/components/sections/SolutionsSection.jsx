@@ -102,7 +102,7 @@ export function SolutionsSection({ onSelectServiceEnquiry }) {
         </div>
 
         {/* Minimal Architectural Cards Grid */}
-        <motion.div layout className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <motion.div layout className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 [&>*]:min-w-0">
           <AnimatePresence mode="popLayout">
             {visibleServices.map((service, idx) => {
               const IconComp = ICON_MAP[service.iconName] || Zap;

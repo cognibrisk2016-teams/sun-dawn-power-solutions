@@ -34,6 +34,7 @@ export function MagneticButton({
 
   const handleMouseMove = (e) => {
     if (shouldReduceMotion || !ref.current) return;
+    if (typeof window !== 'undefined' && !window.matchMedia('(hover: hover)').matches) return;
     const rect = ref.current.getBoundingClientRect();
     const x = (e.clientX - (rect.left + rect.width / 2)) * strength;
     const y = (e.clientY - (rect.top + rect.height / 2)) * strength;
@@ -75,15 +76,14 @@ export function BouncyCard({ children, className = '', delay = 0 }) {
 
   return (
     <motion.div
-      initial={shouldReduceMotion ? { opacity: 1 } : { opacity: 0, y: 18 }}
+      initial={shouldReduceMotion ? { opacity: 1 } : { opacity: 0, y: 12 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.02 }}
-      whileHover={shouldReduceMotion ? {} : { y: -3, transition: { type: 'spring', stiffness: 300, damping: 24 } }}
+      whileHover={shouldReduceMotion ? {} : { y: -3, transition: { duration: 0.2 } }}
       transition={{
-        type: 'spring',
-        stiffness: 140,
-        damping: 24,
-        delay,
+        duration: 0.35,
+        ease: [0.22, 1, 0.36, 1],
+        delay: Math.min(delay, 0.12),
       }}
       className={className}
     >
@@ -92,27 +92,18 @@ export function BouncyCard({ children, className = '', delay = 0 }) {
   );
 }
 
-export function SolarReveal({ children, className = '', delay = 0, direction = 'up' }) {
+export function SolarReveal({ children, className = '', delay = 0 }) {
   const shouldReduceMotion = useReducedMotion();
-  const offset =
-    direction === 'up'
-      ? { y: 18, x: 0 }
-      : direction === 'left'
-      ? { x: 18, y: 0 }
-      : direction === 'right'
-      ? { x: -18, y: 0 }
-      : { x: 0, y: 0 };
 
   return (
     <motion.div
-      initial={shouldReduceMotion ? { opacity: 1 } : { opacity: 0, ...offset }}
-      whileInView={{ opacity: 1, x: 0, y: 0 }}
+      initial={shouldReduceMotion ? { opacity: 1 } : { opacity: 0, y: 14 }}
+      whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.02 }}
       transition={{
-        type: 'spring',
-        stiffness: 140,
-        damping: 24,
-        delay,
+        duration: 0.38,
+        ease: [0.22, 1, 0.36, 1],
+        delay: Math.min(delay, 0.12),
       }}
       className={className}
     >

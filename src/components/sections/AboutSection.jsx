@@ -17,7 +17,7 @@ export function AboutSection({ onEnquire }) {
           subtitle="Headquartered in Trimurti Nagar, Nagpur, we deliver transparent rooftop solar engineering for homes, institutions, and industries across Vidarbha."
         />
 
-        <div className="grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center [&>*]:min-w-0">
           {/* Clean Editorial Photo */}
           <SolarReveal direction="right" className="lg:col-span-6">
             <div className="relative rounded-3xl overflow-hidden border border-[#b6cbe2] shadow-md group">
@@ -91,7 +91,7 @@ export function AboutSection({ onEnquire }) {
         </div>
 
         {/* Minimal 4-Column Benchmark Strip */}
-        <div className="mt-14 pt-8 border-t border-[#b6cbe2] grid grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="mt-14 pt-8 border-t border-[#b6cbe2] grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 [&>*]:min-w-0">
           {ABOUT_COUNTERS.map((counter) => (
             <div key={counter.id}>
               <div className="font-display text-2xl sm:text-3xl font-bold text-[#0f1f33]">

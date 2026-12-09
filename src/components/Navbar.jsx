@@ -72,14 +72,14 @@ export function Navbar() {
           : 'py-2.5 bg-[#dbe7f4]/94 backdrop-blur-xl border-b border-[#b6cbe2] shadow-sm'
       }`}
     >
-      <div className="w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14 flex items-center justify-between gap-4">
+      <div className="w-full max-w-[1600px] mx-auto px-3.5 sm:px-6 lg:px-10 xl:px-14 flex items-center justify-between gap-2 sm:gap-4">
         <a
           href="#home"
           onClick={(e) => {
             e.preventDefault();
             handleNavClick('home');
           }}
-          className="focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1078e8] rounded-xl"
+          className="min-w-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1078e8] rounded-xl"
         >
           <SunDawnLogo size="md" lightOnDark={isOverHero} />
         </a>

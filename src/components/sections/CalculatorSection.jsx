@@ -142,11 +142,11 @@ export function CalculatorSection({ onUseQuoteInForm }) {
           subtitle="Minimal, transparent estimate of your required solar kW capacity, net cost after subsidy, payback, and savings."
         />
 
-        <div className="grid lg:grid-cols-12 gap-6 items-stretch">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch [&>*]:min-w-0">
           {/* Left Minimal Inputs Card */}
           <SolarReveal
             direction="right"
-            className="lg:col-span-5 p-6 sm:p-7 rounded-3xl bg-[#f3f7fc] border border-[#b6cbe2] hover:border-[#1078e8] transition-colors flex flex-col justify-between space-y-6"
+            className="lg:col-span-5 min-w-0 p-4 sm:p-7 rounded-3xl bg-[#f3f7fc] border border-[#b6cbe2] hover:border-[#1078e8] transition-colors flex flex-col justify-between space-y-6"
           >
             <div className="space-y-6">
               {/* Property Type */}
@@ -154,7 +154,7 @@ export function CalculatorSection({ onUseQuoteInForm }) {
                 <span className="block text-[11px] font-semibold uppercase tracking-wider text-[#374c63] mb-2.5">
                   Property Type
                 </span>
-                <div className="grid grid-cols-3 gap-1.5 p-1 rounded-2xl bg-[#e1ecf8] border border-[#b6cbe2]">
+                <div className="grid grid-cols-3 gap-1 p-1 rounded-2xl bg-[#e1ecf8] border border-[#b6cbe2]">
                   {PROPERTY_TYPES.map((pt) => {
                     const Icon = pt.icon;
                     const active = propertyType === pt.id;
@@ -167,14 +167,14 @@ export function CalculatorSection({ onUseQuoteInForm }) {
                           if (pt.id === 'home' && monthlyBill > 20000) setMonthlyBill(5000);
                           if (pt.id !== 'home' && monthlyBill < 15000) setMonthlyBill(50000);
                         }}
-                        className={`flex items-center justify-center gap-1.5 py-2.5 px-2 rounded-xl text-xs font-semibold transition-all cursor-pointer ${
+                        className={`flex items-center justify-center gap-1 sm:gap-1.5 py-2.5 px-1 sm:px-2 rounded-xl text-[11px] sm:text-xs font-semibold transition-all cursor-pointer min-w-0 ${
                           active
                             ? 'bg-[#1078e8] text-white shadow-sm'
                             : 'text-[#374c63] hover:text-[#0f1f33]'
                         }`}
                       >
-                        <Icon className="w-3.5 h-3.5" />
-                        <span>{pt.label}</span>
+                        <Icon className="w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0" />
+                        <span className="truncate">{pt.label}</span>
                       </button>
                     );
                   })}
@@ -240,7 +240,7 @@ export function CalculatorSection({ onUseQuoteInForm }) {
 
               {/* Per-Unit Rate */}
               <div className="pt-4 border-t border-[#d0e0f0]">
-                <div className="flex items-center justify-between gap-2 mb-2">
+                <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
                   <span className="text-[11px] font-semibold uppercase tracking-wider text-[#374c63]">
                     Per-Unit Rate
                   </span>
@@ -300,7 +300,7 @@ export function CalculatorSection({ onUseQuoteInForm }) {
           {/* Right Standard Executive Summary Card */}
           <SolarReveal
             direction="left"
-            className="lg:col-span-7 p-6 sm:p-8 rounded-3xl bg-[#f3f7fc] border border-[#b6cbe2] hover:border-[#1078e8] transition-colors flex flex-col justify-between"
+            className="lg:col-span-7 min-w-0 p-4 sm:p-8 rounded-3xl bg-[#f3f7fc] border border-[#b6cbe2] hover:border-[#1078e8] transition-colors flex flex-col justify-between"
           >
             <div>
               {/* Top Recommendation Row */}

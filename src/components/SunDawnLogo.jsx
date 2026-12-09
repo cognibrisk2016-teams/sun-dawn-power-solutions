@@ -8,13 +8,13 @@ export function SunDawnLogo({
   className = '',
 }) {
   const iconSizes = {
-    sm: 'w-11 h-11',
-    md: 'w-13 h-13 sm:w-15 sm:h-15',
-    lg: 'w-16 h-16 sm:w-18 sm:h-18',
+    sm: 'w-10 h-10',
+    md: 'w-10 h-10 sm:w-14 sm:h-14',
+    lg: 'w-14 h-14 sm:w-18 sm:h-18',
   };
 
   return (
-    <div className={`inline-flex items-center gap-3 select-none ${className}`}>
+    <div className={`inline-flex items-center gap-2.5 sm:gap-3 select-none min-w-0 ${className}`}>
       <motion.div
         whileHover={{ rotate: 5, scale: 1.06 }}
         transition={{ type: 'spring', stiffness: 320, damping: 20 }}
@@ -64,14 +64,14 @@ export function SunDawnLogo({
           }`}
         >
           <span
-            className={`font-display font-extrabold tracking-tight text-lg sm:text-[21px] transition-colors ${
+            className={`font-display font-extrabold tracking-tight text-[15px] sm:text-[21px] transition-colors ${
               lightOnDark ? 'text-white' : 'text-[#0b1f38]'
             }`}
           >
             SUN DAWN
           </span>
           <span
-            className={`font-display font-extrabold tracking-tight text-lg sm:text-[21px] uppercase transition-colors ${
+            className={`font-display font-extrabold tracking-tight text-[15px] sm:text-[21px] uppercase transition-colors ${
               lightOnDark ? 'text-[#FCD34D]' : 'text-[#1078e8]'
             }`}
           >

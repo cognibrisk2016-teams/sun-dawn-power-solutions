@@ -54,24 +54,24 @@ export function HeroSection({ onJumpToContact, onJumpToCalculator }) {
 
   return (
     <>
-    <section
-      id="home"
-      className="relative min-h-[680px] h-screen max-h-[920px] w-full flex flex-col justify-between pt-20 sm:pt-24 pb-5 sm:pb-7 overflow-hidden bg-[#1b3654]"
-    >
+      <section
+        id="home"
+        className="relative min-h-[100dvh] sm:min-h-[680px] sm:h-screen sm:max-h-[920px] w-full flex flex-col justify-between pt-20 sm:pt-24 pb-5 sm:pb-7 overflow-hidden bg-[#1b3654]"
+      >
         {/* Full-Bleed Architectural Solar Background Carousel */}
         <AnimatePresence mode="sync">
           <motion.div
             key={currentSlide.id}
-            initial={{ opacity: 0, scale: shouldReduceMotion ? 1 : 1.03 }}
-            animate={{ opacity: 1, scale: 1 }}
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
+            transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
             className="absolute inset-0 z-0"
           >
             <img
               src={currentSlide.bgImage}
               alt={currentSlide.bgAlt}
-              className="w-full h-full object-cover object-center"
+              className="w-full h-full object-cover object-[70%_center] sm:object-center"
             />
             {/* Balanced Sky + Text Readability Scrim */}
             <div
@@ -79,74 +79,74 @@ export function HeroSection({ onJumpToContact, onJumpToCalculator }) {
               className="absolute inset-0"
               style={{
                 background:
-                  'linear-gradient(90deg, rgba(10, 28, 52, 0.52) 0%, rgba(12, 34, 62, 0.22) 48%, rgba(12, 34, 62, 0.04) 100%), linear-gradient(180deg, rgba(10, 28, 52, 0.14) 0%, rgba(10, 28, 52, 0.0) 45%, rgba(11, 24, 20, 0.45) 100%)',
+                  'linear-gradient(90deg, rgba(10, 28, 52, 0.58) 0%, rgba(12, 34, 62, 0.28) 55%, rgba(12, 34, 62, 0.08) 100%), linear-gradient(180deg, rgba(10, 28, 52, 0.18) 0%, rgba(10, 28, 52, 0.05) 45%, rgba(11, 24, 20, 0.52) 100%)',
               }}
             />
           </motion.div>
         </AnimatePresence>
 
-        {/* Center-Left Editorial Typography (Matches Reference Composition) */}
-        <div className="relative z-10 w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14 my-auto py-3 sm:py-5">
-          <div className="max-w-3xl space-y-4">
+        {/* Center-Left Editorial Typography (Responsive without Horizontal Overflow) */}
+        <div className="relative z-10 w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14 my-auto py-4 sm:py-5">
+          <div className="w-full max-w-full sm:max-w-3xl min-w-0 space-y-3.5 sm:space-y-4">
             <motion.div
               initial={shouldReduceMotion ? {} : { opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ type: 'spring', stiffness: 150, damping: 22 }}
-              className="inline-flex max-w-full items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-[#0f243d]/55 backdrop-blur-md border border-white/25 text-white shadow-md text-[11px] sm:text-xs font-semibold tracking-wide"
+              transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
+              className="inline-flex max-w-full items-center gap-2 px-3 sm:px-3.5 py-1.5 rounded-full bg-[#0f243d]/60 backdrop-blur-md border border-white/25 text-white shadow-md text-[11px] sm:text-xs font-semibold tracking-wide overflow-hidden"
             >
               <span className="w-2 h-2 rounded-full bg-[#FCD34D] shrink-0" />
               <span className="truncate">
-                SUN DAWN POWER SOLUTIONS • Nagpur’s Trusted Solar EPC
+                SUN DAWN POWER SOLUTIONS • Nagpur Solar EPC
               </span>
             </motion.div>
 
             <AnimatePresence mode="wait">
               <motion.div
                 key={currentSlide.id}
-                initial={shouldReduceMotion ? {} : { opacity: 0, y: 14 }}
+                initial={shouldReduceMotion ? {} : { opacity: 0, y: 10 }}
                 animate={{ opacity: 1, y: 0 }}
-                exit={shouldReduceMotion ? {} : { opacity: 0, y: -10 }}
-                transition={{ duration: 0.35 }}
-                className="space-y-3"
+                exit={shouldReduceMotion ? {} : { opacity: 0, y: -8 }}
+                transition={{ duration: 0.3 }}
+                className="space-y-2.5 sm:space-y-3"
               >
-                <h1 className="font-display text-3xl sm:text-5xl lg:text-[3.35rem] xl:text-[3.9rem] font-semibold tracking-tight leading-[1.08] text-white drop-shadow-[0_4px_24px_rgba(7,20,38,0.45)]">
+                <h1 className="font-display text-[2rem] leading-[1.1] sm:text-5xl lg:text-[3.35rem] xl:text-[3.9rem] font-semibold tracking-tight text-white drop-shadow-[0_4px_24px_rgba(7,20,38,0.45)] break-words">
                   {currentSlide.title}
                   <br />
                   {currentSlide.titleLine2}
                 </h1>
 
-                <p className="text-sm sm:text-base xl:text-lg leading-relaxed max-w-lg text-white/92 drop-shadow-[0_2px_10px_rgba(7,20,38,0.45)]">
+                <p className="text-[13px] sm:text-base xl:text-lg leading-relaxed max-w-full sm:max-w-lg text-white/95 drop-shadow-[0_2px_10px_rgba(7,20,38,0.45)] break-words">
                   {currentSlide.subtitle}
                 </p>
               </motion.div>
             </AnimatePresence>
 
             <motion.div
-              initial={shouldReduceMotion ? {} : { opacity: 0, y: 12 }}
+              initial={shouldReduceMotion ? {} : { opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ type: 'spring', stiffness: 140, damping: 22, delay: 0.12 }}
-              className="flex flex-wrap items-center gap-3 pt-1"
+              transition={{ duration: 0.35, delay: 0.08 }}
+              className="flex flex-wrap items-center gap-2.5 sm:gap-3 pt-1"
             >
               <MagneticButton
                 onClick={onJumpToContact}
-                className="inline-flex items-center gap-3 pl-5 pr-2 py-2 rounded-full font-semibold text-sm bg-white text-[#10233a] hover:bg-[#eef5fd] shadow-lg transition-colors cursor-pointer"
+                className="inline-flex items-center gap-2.5 sm:gap-3 pl-4 sm:pl-5 pr-1.5 sm:pr-2 py-1.5 sm:py-2 rounded-full font-semibold text-xs sm:text-sm bg-white text-[#10233a] hover:bg-[#eef5fd] shadow-lg transition-colors cursor-pointer"
               >
                 <span>Start Today</span>
-                <span className="w-8 h-8 rounded-full bg-[#1078e8] text-white flex items-center justify-center">
+                <span className="w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-[#1078e8] text-white flex items-center justify-center">
                   <ArrowRight className="w-4 h-4" />
                 </span>
               </MagneticButton>
 
               <MagneticButton
                 onClick={onJumpToCalculator}
-                className="inline-flex items-center gap-2 px-5 py-3 rounded-full font-semibold text-sm border border-white/45 bg-white/15 backdrop-blur-md text-white hover:bg-white/25 transition-colors cursor-pointer"
+                className="inline-flex items-center gap-2 px-4 sm:px-5 py-2.5 sm:py-3 rounded-full font-semibold text-xs sm:text-sm border border-white/45 bg-white/15 backdrop-blur-md text-white hover:bg-white/25 transition-colors cursor-pointer"
               >
                 <Calculator className="w-4 h-4" />
                 <span>Calculate Savings</span>
               </MagneticButton>
             </motion.div>
 
-            <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs sm:text-sm text-white/90 drop-shadow-sm">
+            <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs sm:text-sm text-white/92 drop-shadow-sm">
               <span>Directed by {COMPANY_INFO.director}</span>
               <span className="opacity-55">•</span>
               <a
@@ -160,15 +160,15 @@ export function HeroSection({ onJumpToContact, onJumpToCalculator }) {
           </div>
         </div>
 
-        {/* Bottom Controls Bar: Left Slider Arrows + Right "Discover Our Recent Project" Card */}
-        <div className="relative z-10 w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14 flex items-end justify-between gap-4">
+        {/* Bottom Controls Bar: Left Slider Arrows + Mobile/Desktop Project Preview */}
+        <div className="relative z-10 w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14 flex items-end justify-between gap-3 pb-1 sm:pb-0">
           {/* Bottom-Left Slide Navigation */}
-          <div className="flex items-center gap-2.5">
+          <div className="flex items-center gap-2">
             <button
               type="button"
               onClick={prevSlide}
               aria-label="Previous hero slide"
-              className="w-10 h-10 rounded-full bg-white text-[#10233a] hover:bg-[#1078e8] hover:text-white shadow-lg flex items-center justify-center transition-colors cursor-pointer"
+              className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white text-[#10233a] hover:bg-[#1078e8] hover:text-white shadow-lg flex items-center justify-center transition-colors cursor-pointer"
             >
               <ChevronLeft className="w-4 h-4" />
             </button>
@@ -176,18 +176,28 @@ export function HeroSection({ onJumpToContact, onJumpToCalculator }) {
               type="button"
               onClick={nextSlide}
               aria-label="Next hero slide"
-              className="w-10 h-10 rounded-full bg-white text-[#10233a] hover:bg-[#1078e8] hover:text-white shadow-lg flex items-center justify-center transition-colors cursor-pointer"
+              className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-white text-[#10233a] hover:bg-[#1078e8] hover:text-white shadow-lg flex items-center justify-center transition-colors cursor-pointer"
             >
               <ChevronRight className="w-4 h-4" />
             </button>
+
+            {/* Compact Mobile Recent Project Pill (Clears Bottom-Right WhatsApp FAB) */}
+            <button
+              type="button"
+              onClick={scrollToProjects}
+              className="sm:hidden inline-flex items-center gap-1.5 px-3 py-2 rounded-full bg-[#0f243d]/80 backdrop-blur-md border border-white/30 text-white text-[11px] font-medium shadow-md"
+            >
+              <span>Recent Projects</span>
+              <ArrowUpRight className="w-3.5 h-3.5 text-[#93c5fd]" />
+            </button>
           </div>
 
-          {/* Bottom-Right Floating Frosted Project Preview Card */}
+          {/* Desktop/Tablet Floating Frosted Project Preview Card */}
           <motion.button
             type="button"
             onClick={scrollToProjects}
             whileHover={{ y: -3, scale: 1.01 }}
-            transition={{ type: 'spring', stiffness: 260, damping: 22 }}
+            transition={{ duration: 0.2 }}
             className="hidden sm:block group w-60 md:w-68 mb-11 rounded-2xl p-2.5 bg-[#1d2c27]/76 backdrop-blur-xl border border-white/25 hover:border-white/50 text-left text-white shadow-2xl cursor-pointer transition-all"
           >
             <div className="relative h-24 w-full rounded-xl overflow-hidden mb-2.5">
@@ -214,10 +224,10 @@ export function HeroSection({ onJumpToContact, onJumpToCalculator }) {
 
       {/* Clean Sky-Slate Metrics Strip Seamlessly Bridging Hero to Content */}
       <div className="border-y border-[#b6cbe2] bg-[#cedceb] text-[#0f1f33]">
-        <div className="w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14 py-4 grid grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="w-full max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14 py-4 grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
           {HERO_STATS.map((stat) => (
             <div key={stat.label} className="flex flex-col">
-              <div className="font-display text-2xl sm:text-[1.75rem] font-bold text-[#0f1f33]">
+              <div className="font-display text-xl sm:text-[1.75rem] font-bold text-[#0f1f33]">
                 <AnimatedCounter
                   value={stat.value}
                   prefix={stat.prefix || ''}
