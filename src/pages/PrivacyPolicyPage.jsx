@@ -26,44 +26,79 @@ export function PrivacyPolicyPage() {
               <Shield className="w-6 h-6" />
             </div>
             <div>
-              <h1 className="font-display text-3xl font-bold">Privacy Policy</h1>
+              <h1 className="font-display text-3xl font-bold text-[#0f1f33]">Privacy Policy</h1>
               <p className="text-xs text-[#374c63]">
-                Effective Date: December 2026 • {COMPANY_INFO.name}
+                Effective Date: December 2026 • {COMPANY_INFO.name} (DPDP Rules 2025 Aligned)
               </p>
             </div>
           </div>
 
-          <section className="space-y-3 text-sm sm:text-base text-[#374c63] leading-relaxed">
-            <h2 className="font-display text-xl font-bold text-[#0f2417] dark:text-white">
-              1. Information Overview
+          <section className="space-y-4 text-sm sm:text-base text-[#374c63] leading-relaxed">
+            <h2 className="font-display text-xl font-bold text-[#0f1f33]">
+              1. Information Overview &amp; Notice (Rule 3)
             </h2>
             <p>
-              This website for <strong>{COMPANY_INFO.name}</strong> operates as a client-side informational and solar savings estimation interface. We do not run hidden tracking profiles or sell visitor information.
+              This website for <strong>{COMPANY_INFO.name}</strong> operates as a client-side informational, solar savings estimator, and consultation interface. We do not run hidden tracking profiles, third-party ad trackers, or sell visitor information. When you use our quote form, we clearly ask only for your name, mobile number, email address, city/area, solar service preference, and monthly electricity bill tier solely to prepare your solar rooftop assessment and quotation.
             </p>
 
-            <h2 className="font-display text-xl font-bold text-[#0f2417] dark:text-white pt-3">
+            <h2 className="font-display text-xl font-bold text-[#0f1f33] pt-3">
               2. Browser Local Storage
             </h2>
             <p>
-              Your browser stores only your selected Day/Night theme preference (<code>sundawn-theme</code>) and cookie banner choice (<code>sundawn-cookie-consent</code>) locally on your device.
+              Your browser stores only your cookie banner preference (<code>sundawn-cookie-consent</code>) locally on your device. No personal form submissions or calculation history are saved to a remote server database.
             </p>
 
-            <h2 className="font-display text-xl font-bold text-[#0f2417] dark:text-white pt-3">
-              3. Enquiry &amp; Direct Communication
+            <h2 className="font-display text-xl font-bold text-[#0f1f33] pt-3">
+              3. Direct Communication &amp; Safeguards (Rules 6 &amp; 7)
             </h2>
             <p>
-              When you choose to send a solar consultation request via WhatsApp, phone ({COMPANY_INFO.phoneDisplay}), or email ({COMPANY_INFO.email}), your contact details and electricity bill estimates are shared solely so our engineering team can prepare your solar site survey and quotation.
+              Because this site runs strictly in your browser without a backend database or user accounts, form inputs stay locally on your device until you explicitly choose to dispatch your enquiry via WhatsApp, phone (
+              <a href={COMPANY_INFO.phoneHref} className="underline text-[#1078e8] font-medium">
+                {COMPANY_INFO.phoneDisplay}
+              </a>
+              ), or email (
+              <a href={COMPANY_INFO.emailHref} className="underline text-[#1078e8] font-medium">
+                {COMPANY_INFO.email}
+              </a>
+              ). Any communication sent directly to our team is handled using access-controlled business devices solely for your solar quotation and project support.
             </p>
 
-            <h2 className="font-display text-xl font-bold text-[#0f2417] dark:text-white pt-3">
-              4. Contact Controller
+            <h2 className="font-display text-xl font-bold text-[#0f1f33] pt-3">
+              4. Data Retention &amp; Erasure (Rule 8)
             </h2>
             <p>
-              Questions regarding privacy may be directed to {COMPANY_INFO.director} at{' '}
-              <a href={COMPANY_INFO.emailHref} className="underline text-emerald-700 dark:text-lime-300">
+              The website itself maintains zero remote server logs or visitor databases. Local browser consent preferences remain on your device until cleared in browser settings. Direct consultation details shared via WhatsApp or email are retained only for as long as needed to deliver your quotation, installation, warranty support, or statutory compliance, and can be erased promptly upon request.
+            </p>
+
+            <h2 className="font-display text-xl font-bold text-[#0f1f33] pt-3">
+              5. How to Exercise Your Rights &amp; Raise a Grievance (Rule 14)
+            </h2>
+            <p>
+              You may request access to, correction of, or deletion of enquiry details you directly shared with us—or withdraw consent and raise a privacy grievance—by emailing{' '}
+              <a href={COMPANY_INFO.emailHref} className="underline text-[#1078e8] font-medium">
                 {COMPANY_INFO.email}
               </a>{' '}
-              or {COMPANY_INFO.address}.
+              or calling{' '}
+              <a href={COMPANY_INFO.phoneHref} className="underline text-[#1078e8] font-medium">
+                {COMPANY_INFO.phoneDisplay}
+              </a>{' '}
+              with the subject line <strong>&ldquo;DPDP Privacy Request / Grievance&rdquo;</strong>. Our leadership team reviews and responds to all such requests promptly.
+            </p>
+
+            <h2 className="font-display text-xl font-bold text-[#0f1f33] pt-3">
+              6. Privacy &amp; Grievance Contact (Rule 9)
+            </h2>
+            <p>
+              Questions, deletion requests, or privacy grievances may be directed to{' '}
+              <strong>{COMPANY_INFO.director}</strong> (Director) at{' '}
+              <a href={COMPANY_INFO.emailHref} className="underline text-[#1078e8] font-medium">
+                {COMPANY_INFO.email}
+              </a>
+              , phone{' '}
+              <a href={COMPANY_INFO.phoneHref} className="underline text-[#1078e8] font-medium">
+                {COMPANY_INFO.phoneDisplay}
+              </a>
+              , or office address: {COMPANY_INFO.address}.
             </p>
           </section>
         </div>

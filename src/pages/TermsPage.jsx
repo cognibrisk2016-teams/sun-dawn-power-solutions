@@ -34,21 +34,21 @@ export function TermsPage() {
           </div>
 
           <section className="space-y-3 text-sm sm:text-base text-[#374c63] leading-relaxed">
-            <h2 className="font-display text-xl font-bold text-[#0f2417] dark:text-white">
+            <h2 className="font-display text-xl font-bold text-[#0f1f33]">
               1. Indicative Calculator Estimates
             </h2>
             <p>
               All savings projections, payback periods, roof-area guidelines, and CO₂ offset metrics produced by the Solar Savings Calculator are indicative estimates for informational planning only. Actual solar output depends on roof tilt, shading, panel orientation, local weather, and utility tariff revisions.
             </p>
 
-            <h2 className="font-display text-xl font-bold text-[#0f2417] dark:text-white pt-3">
+            <h2 className="font-display text-xl font-bold text-[#0f1f33] pt-3">
               2. Government Subsidies &amp; Net Metering
             </h2>
             <p>
               Central Financial Assistance (CFA) under PM Surya Ghar: Muft Bijli Yojana and MSEDCL net-metering approvals are governed strictly by prevailing MNRE and state DISCOM regulations. Final eligibility and disbursement remain subject to official inspection and portal compliance.
             </p>
 
-            <h2 className="font-display text-xl font-bold text-[#0f2417] dark:text-white pt-3">
+            <h2 className="font-display text-xl font-bold text-[#0f1f33] pt-3">
               3. Quotations &amp; Warranties
             </h2>
             <p>

@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import {
   AlertCircle,
@@ -12,6 +13,7 @@ import {
   MessageCircle,
   PhoneCall,
   Send,
+  ShieldCheck,
   UserCheck,
   X,
 } from 'lucide-react';
@@ -523,6 +525,18 @@ export function ServiceAreasAndContactSection({ prefillData, onClearPrefill }) {
                     </div>
                   </motion.div>
                 )}
+
+                {/* DPDP Rule 3 Clear Pre-Collection Data Notice */}
+                <div className="p-3.5 rounded-2xl bg-[#e4edf8] border border-[#b6cbe2] flex items-start gap-2.5 text-[11px] sm:text-xs text-[#374c63] leading-relaxed">
+                  <ShieldCheck className="w-4 h-4 text-[#1078e8] shrink-0 mt-0.5" />
+                  <p>
+                    <strong className="text-[#0f1f33]">Data Notice (DPDP Rule 3):</strong> Your name, phone number, email, city, service type, and electricity bill are collected solely to prepare your solar site survey and quotation. Nothing is stored in a remote database—details stay on your device until you choose WhatsApp or Email. You can review retention, erasure, and rights in our{' '}
+                    <Link to="/privacy-policy" className="font-semibold text-[#1078e8] underline">
+                      Privacy Policy
+                    </Link>
+                    .
+                  </p>
+                </div>
 
                 {/* Full-Width Electric Blue Submit Button Synced to Reference */}
                 <MagneticButton
