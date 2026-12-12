@@ -3,6 +3,7 @@ export const COMPANY_INFO = {
   shortName: 'SUN DAWN',
   tagline: 'POWER SOLUTIONS',
   director: 'Ashish Deshpande',
+  coDirector: 'Harshita Deshpande',
   directorRole: 'Director',
   phoneDisplay: '+91 75175 01951',
   phoneRaw: '7517501951',

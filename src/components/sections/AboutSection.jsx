@@ -14,7 +14,7 @@ const DIRECTORS = [
   },
   {
     id: 'leadership-director',
-    name: 'Company Director',
+    name: COMPANY_INFO.coDirector,
     role: 'Director • Operations & Client Care',
     image: '/images/director-leadership.jpg',
     bio: 'Guides homeowner and business consultations, PM Surya Ghar subsidy coordination, documentation clarity, and responsive after-sales support.',
