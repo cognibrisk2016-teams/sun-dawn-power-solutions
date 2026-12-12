@@ -1,28 +1,31 @@
-import React from 'react';
-import { ArrowRight, MapPin, PhoneCall, ShieldCheck } from 'lucide-react';
+import React, { useState } from 'react';
+import { ArrowRight, Compass, HeartHandshake, MapPin, PhoneCall, ShieldCheck } from 'lucide-react';
 import { ABOUT_COUNTERS, COMPANY_INFO } from '../../data/solarData';
-import { AnimatedCounter, SectionHeader, SolarReveal } from '../MotionPrimitives';
+import { AnimatedCounter, MagneticButton, SectionHeader, SolarReveal } from '../MotionPrimitives';
 
 const DIRECTORS = [
   {
-    id: 'ashish-deshpande',
+    id: 'ashish',
     name: COMPANY_INFO.director,
     role: 'Director • Engineering & Projects',
+    shortRole: 'Engineering & EPC',
     image: '/images/director-ashish.jpg',
-    bio: 'Leads rooftop solar architecture, shadow-free system sizing, MSEDCL net metering approvals, and turnkey installation quality across Nagpur & Vidarbha.',
-    showPhone: true,
+    bio: 'Leads rooftop solar architecture, shadow-free kW sizing, MSEDCL net metering approvals, and turnkey installation quality across Nagpur & Vidarbha.',
+    icon: Compass,
   },
   {
-    id: 'leadership-director',
+    id: 'harshita',
     name: COMPANY_INFO.coDirector,
     role: 'Director • Operations & Client Care',
+    shortRole: 'Operations & Client Care',
     image: '/images/director-leadership.jpg',
-    bio: 'Guides homeowner and business consultations, PM Surya Ghar subsidy coordination, documentation clarity, and responsive after-sales support.',
-    showPhone: false,
+    bio: 'Guides homeowner and business consultations, PM Surya Ghar subsidy coordination, clear project documentation, and dedicated post-installation care.',
+    icon: HeartHandshake,
   },
 ];
 
 export function AboutSection({ onEnquire }) {
+  const [activeDirector, setActiveDirector] = useState('ashish');
   return (
     <section
       id="about"
@@ -109,82 +112,146 @@ export function AboutSection({ onEnquire }) {
           </SolarReveal>
         </div>
 
-        {/* Leadership & Directors Showcase */}
+        {/* Executive Leadership Showcase — Both Portraits Left, Narrative & Credentials Right */}
         <div id="directors" className="mt-16 pt-12 border-t border-[#b6cbe2]">
-          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
-            <div>
-              <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-[11px] font-semibold tracking-widest uppercase mb-2.5 bg-[#1078e8]/12 text-[#1078e8] border border-[#1078e8]/25">
-                <ShieldCheck className="w-3.5 h-3.5" />
-                Leadership
-              </span>
-              <h3 className="font-display text-2xl sm:text-3xl font-bold text-[#0f1f33]">
-                Meet Our <span className="text-[#1078e8]">Directors</span>
-              </h3>
-            </div>
-            <p className="text-xs sm:text-sm text-[#374c63] max-w-md">
-              Direct leadership accountability from rooftop site survey to net-metering commissioning and lifelong maintenance.
-            </p>
-          </div>
+          <div className="p-5 sm:p-8 lg:p-10 rounded-[2rem] bg-[#f3f7fc] border border-[#b6cbe2] shadow-lg">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center [&>*]:min-w-0">
+              {/* Left Column: Side-by-Side Dual Executive Portraits */}
+              <SolarReveal className="lg:col-span-6 min-w-0">
+                <div className="relative p-3 sm:p-4 rounded-3xl bg-gradient-to-br from-[#0d223b] via-[#122e50] to-[#09182b] border border-[#2a4f7c]/70 shadow-xl overflow-hidden">
+                  {/* Subtle Atmospheric Sapphire Glow */}
+                  <div
+                    aria-hidden="true"
+                    className="absolute -top-16 -left-16 w-48 h-48 rounded-full bg-[#1078e8]/25 blur-3xl pointer-events-none"
+                  />
+                  <div
+                    aria-hidden="true"
+                    className="absolute -bottom-16 -right-16 w-48 h-48 rounded-full bg-[#38bdf8]/15 blur-3xl pointer-events-none"
+                  />
 
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 [&>*]:min-w-0">
-            {DIRECTORS.map((person, idx) => (
-              <SolarReveal
-                key={person.id}
-                delay={idx * 0.06}
-                className="group rounded-3xl bg-[#f3f7fc] border border-[#b6cbe2] hover:bg-[#e1eefb] hover:border-[#1078e8] p-5 sm:p-6 shadow-sm hover:shadow-xl transition-all"
-              >
-                <div className="flex flex-col sm:flex-row items-center sm:items-stretch gap-5">
-                  <div className="w-full max-w-[240px] sm:w-44 md:w-48 aspect-[4/4.5] shrink-0 rounded-2xl overflow-hidden border border-[#b6cbe2] bg-[#dbe7f4]">
-                    <img
-                      src={person.image}
-                      alt={`${person.name} - ${person.role}`}
-                      loading="lazy"
-                      className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-104"
-                    />
-                  </div>
-
-                  <div className="flex-1 min-w-0 flex flex-col justify-between text-center sm:text-left space-y-4">
-                    <div>
-                      <span className="inline-flex items-center px-3 py-1 rounded-full text-[11px] font-semibold tracking-wider uppercase bg-[#1078e8]/12 text-[#1078e8]">
-                        {person.role}
-                      </span>
-                      <h4 className="font-display text-xl sm:text-2xl font-bold text-[#0f1f33] mt-2.5">
-                        {person.name}
-                      </h4>
-                      <p className="mt-2 text-xs sm:text-sm text-[#374c63] leading-relaxed">
-                        {person.bio}
-                      </p>
-                    </div>
-
-                    <div className="pt-3 border-t border-[#d0e0f0] flex flex-wrap items-center justify-center sm:justify-between gap-3 text-xs font-semibold">
-                      {person.showPhone ? (
-                        <a
-                          href={COMPANY_INFO.phoneHref}
-                          className="inline-flex items-center gap-1.5 text-[#0f1f33] hover:text-[#1078e8] transition-colors"
+                  <div className="relative z-10 grid grid-cols-2 gap-3 sm:gap-4 items-start">
+                    {DIRECTORS.map((person, idx) => {
+                      const isActive = activeDirector === person.id;
+                      return (
+                        <div
+                          key={person.id}
+                          onMouseEnter={() => setActiveDirector(person.id)}
+                          onClick={() => setActiveDirector(person.id)}
+                          className={`group relative rounded-2xl overflow-hidden border transition-all duration-300 cursor-pointer ${
+                            idx === 1 ? 'mt-4 sm:mt-7' : ''
+                          } ${
+                            isActive
+                              ? 'border-[#60a5fa] shadow-[0_14px_30px_-10px_rgba(16,120,232,0.55)] -translate-y-0.5'
+                              : 'border-white/15 hover:border-[#60a5fa]/70'
+                          }`}
                         >
-                          <PhoneCall className="w-3.5 h-3.5 text-[#1078e8]" />
-                          {COMPANY_INFO.phoneDisplay}
-                        </a>
-                      ) : (
-                        <span className="inline-flex items-center gap-1.5 text-[#374c63]">
-                          <MapPin className="w-3.5 h-3.5 text-[#1078e8]" />
-                          Trimurti Nagar, Nagpur
-                        </span>
-                      )}
+                          <div className="aspect-[3/3.75] bg-[#0f243d] overflow-hidden">
+                            <img
+                              src={person.image}
+                              alt={`${person.name} — ${person.role}`}
+                              loading="lazy"
+                              className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
+                            />
+                          </div>
 
-                      <button
-                        type="button"
-                        onClick={onEnquire}
-                        className="inline-flex items-center gap-1 text-[#1078e8] hover:underline cursor-pointer"
-                      >
-                        <span>Consult With Us</span>
-                        <ArrowRight className="w-3.5 h-3.5" />
-                      </button>
-                    </div>
+                          <div className="absolute inset-0 bg-gradient-to-t from-[#061221]/92 via-[#061221]/20 to-transparent pointer-events-none" />
+
+                          <div className="absolute bottom-1.5 left-1.5 right-1.5 sm:bottom-3 sm:left-3 sm:right-3 p-2 sm:p-3 rounded-xl bg-[#09182b]/78 backdrop-blur-md border border-white/15 text-white">
+                            <p className="text-[9px] sm:text-[11px] font-semibold uppercase tracking-wider text-[#60a5fa] leading-tight">
+                              {person.shortRole}
+                            </p>
+                            <p className="font-display font-bold text-[11px] sm:text-base leading-tight mt-0.5">
+                              {person.name}
+                            </p>
+                          </div>
+                        </div>
+                      );
+                    })}
                   </div>
                 </div>
               </SolarReveal>
-            ))}
+
+              {/* Right Column: Leadership Story, Dual Profiles & Direct Action */}
+              <SolarReveal className="lg:col-span-6 min-w-0 space-y-5 sm:space-y-6">
+                <div>
+                  <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-[11px] font-semibold tracking-widest uppercase mb-3 bg-[#1078e8]/12 text-[#1078e8] border border-[#1078e8]/25">
+                    <ShieldCheck className="w-3.5 h-3.5" />
+                    Sun Dawn Leadership
+                  </span>
+                  <h3 className="font-display text-2xl sm:text-3xl lg:text-[2.1rem] font-bold text-[#0f1f33] leading-[1.15]">
+                    Meet Our <span className="text-[#1078e8]">Directors</span>
+                  </h3>
+                  <p className="mt-2.5 text-sm sm:text-base text-[#374c63] leading-relaxed">
+                    Every residential, commercial, and industrial solar project at Sun Dawn Power Solutions is personally overseen by our directors—combining technical rigor with warm, dependable customer care.
+                  </p>
+                </div>
+
+                <div className="space-y-3">
+                  {DIRECTORS.map((person) => {
+                    const Icon = person.icon;
+                    const isActive = activeDirector === person.id;
+                    return (
+                      <div
+                        key={person.id}
+                        onMouseEnter={() => setActiveDirector(person.id)}
+                        onClick={() => setActiveDirector(person.id)}
+                        className={`p-4 sm:p-5 rounded-2xl border transition-all cursor-pointer ${
+                          isActive
+                            ? 'bg-[#e1eefb] border-[#1078e8] shadow-sm'
+                            : 'bg-[#e9f1fb]/70 border-[#c4d6ea] hover:bg-[#e1eefb] hover:border-[#1078e8]/60'
+                        }`}
+                      >
+                        <div className="flex items-start gap-3.5">
+                          <div
+                            className={`w-10 h-10 rounded-xl flex items-center justify-center shrink-0 transition-colors ${
+                              isActive ? 'bg-[#1078e8] text-white' : 'bg-[#d4e4f7] text-[#1078e8]'
+                            }`}
+                          >
+                            <Icon className="w-5 h-5" />
+                          </div>
+                          <div className="min-w-0 flex-1">
+                            <div className="flex flex-wrap items-center justify-between gap-2">
+                              <h4 className="font-display text-base sm:text-lg font-bold text-[#0f1f33]">
+                                {person.name}
+                              </h4>
+                              <span className="text-[11px] font-semibold uppercase tracking-wider text-[#1078e8]">
+                                {person.role}
+                              </span>
+                            </div>
+                            <p className="mt-1.5 text-xs sm:text-sm text-[#374c63] leading-relaxed">
+                              {person.bio}
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+                    );
+                  })}
+                </div>
+
+                <div className="pt-2 flex flex-wrap items-center gap-3">
+                  <MagneticButton
+                    onClick={onEnquire}
+                    className="inline-flex items-center gap-2 px-5 py-3 rounded-full text-xs sm:text-sm font-semibold bg-[#1078e8] hover:bg-[#0b5ec2] text-white shadow-md transition-colors cursor-pointer"
+                  >
+                    <span>Book Leadership Consultation</span>
+                    <ArrowRight className="w-4 h-4" />
+                  </MagneticButton>
+
+                  <a
+                    href={COMPANY_INFO.phoneHref}
+                    className="inline-flex items-center gap-2 px-4 py-3 rounded-full text-xs sm:text-sm font-semibold bg-[#e4edf8] border border-[#b6cbe2] text-[#0f1f33] hover:border-[#1078e8] hover:bg-[#d8e8fa] transition-colors"
+                  >
+                    <PhoneCall className="w-4 h-4 text-[#1078e8]" />
+                    <span>{COMPANY_INFO.phoneDisplay}</span>
+                  </a>
+
+                  <span className="inline-flex items-center gap-1.5 text-xs font-medium text-[#4e657d] sm:ml-auto">
+                    <MapPin className="w-3.5 h-3.5 text-[#1078e8]" />
+                    Trimurti Nagar, Nagpur
+                  </span>
+                </div>
+              </SolarReveal>
+            </div>
           </div>
         </div>
 
